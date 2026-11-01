@@ -1,0 +1,3530 @@
+# cs_CZ translation of dayslot.
+msgid ""
+msgstr ""
+"Project-Id-Version: dayslot\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Domain: dayslot\n"
+
+msgid "Dayslot requires WooCommerce to be installed and active."
+msgstr "Dayslot vyžaduje nainstalovaný a aktivní WooCommerce."
+
+msgid "Calendar"
+msgstr "Kalendář"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "The delivery price has been updated for your choice. Please check the total and place the order again."
+msgstr "Cena doručení byla upravena podle vaší volby. Zkontrolujte prosím celkovou částku a odešlete objednávku znovu."
+
+msgid "Basic"
+msgstr "Základ"
+
+msgid "Time choice"
+msgstr "Výběr času"
+
+msgid "Step \"time\" at checkout with time windows, exact times and night. Off = customers choose only a date; the price comes from the first row of the price table."
+msgstr "Krok „čas“ v pokladně s časovými okny, přesnými časy a nocí. Vypnuto = zákazníci volí jen datum; cena se bere z prvního řádku ceníku."
+
+msgid "Delivery price (own shipping method)"
+msgstr "Cena doručení (vlastní způsob dopravy)"
+
+msgid "The price table becomes the WooCommerce shipping cost. Off = keep your own WooCommerce shipping methods and prices."
+msgstr "Ceník se stane poštovným ve WooCommerce. Vypnuto = ponechat vlastní způsoby dopravy a ceny WooCommerce."
+
+msgid "Admin calendar"
+msgstr "Kalendář v administraci"
+
+msgid "Month / week / day view of orders with drag & drop and blocking."
+msgstr "Měsíční / týdenní / denní pohled na objednávky s přetahováním a blokováním."
+
+msgid "Calendar export (.ics)"
+msgstr "Export kalendáře (.ics)"
+
+msgid "Private link for Google Calendar, iPhone and Outlook."
+msgstr "Soukromý odkaz pro Google Kalendář, iPhone a Outlook."
+
+msgid "Manual placement"
+msgstr "Ruční umístění"
+
+msgid "Shortcode [dayslot_checkout_field], Gutenberg block and Elementor widget."
+msgstr "Shortcode [dayslot_checkout_field], blok Gutenberg a widget Elementor."
+
+msgid "Column in the orders list"
+msgstr "Sloupec v seznamu objednávek"
+
+msgid "Delivery date and time next to each order."
+msgstr "Datum a čas doručení u každé objednávky."
+
+msgid "Features"
+msgstr "Funkce"
+
+msgid "Choose what your shop needs. Switched-off features are not loaded at all, so they don't slow the site down. Your settings are kept and come back when you switch a feature on again."
+msgstr "Vyberte, co váš obchod potřebuje. Vypnuté funkce se vůbec nenačítají, takže web nezpomalují. Vaše nastavení zůstanou uložená a vrátí se, když funkci znovu zapnete."
+
+msgid "On"
+msgstr "Zapnuto"
+
+msgid "Delivery calendar"
+msgstr "Kalendář doručení"
+
+msgid "Remove all rows?"
+msgstr "Odstranit všechny řádky?"
+
+msgid "Copied"
+msgstr "Zkopírováno"
+
+msgid "Pickup"
+msgstr "Osobní odběr"
+
+msgid "free"
+msgstr "zdarma"
+
+msgid "General"
+msgstr "Obecné"
+
+msgid "Delivery options & prices"
+msgstr "Možnosti doručení a ceny"
+
+msgid "Checkout"
+msgstr "Pokladna"
+
+msgid "Appearance"
+msgstr "Vzhled"
+
+msgid "Calendar sync"
+msgstr "Synchronizace kalendáře"
+
+msgid "Delivery calendar – settings"
+msgstr "Kalendář doručení – nastavení"
+
+msgid "Maximum deliveries per day"
+msgstr "Maximum doručení za den"
+
+msgid "When a day reaches this number, customers can no longer pick it. 0 = no limit. Limits per time window are in \"Delivery options & prices\"."
+msgstr "Když den dosáhne tohoto počtu, zákazníci ho už nemohou vybrat. 0 = bez limitu. Limity pro časová okna jsou v „Možnosti doručení a ceny“."
+
+msgid "Preparation time"
+msgstr "Doba přípravy"
+
+msgid "days from today"
+msgstr "dní od dneška"
+
+msgid "Earliest date a customer can choose. 0 = today, 2 = the day after tomorrow."
+msgstr "Nejbližší datum, které může zákazník vybrat. 0 = dnes, 2 = pozítří."
+
+msgid "Book ahead up to"
+msgstr "Rezervace dopředu až na"
+
+msgid "days"
+msgstr "dní"
+
+msgid "Working days"
+msgstr "Pracovní dny"
+
+msgid "Untick days when you don't work."
+msgstr "Odškrtněte dny, kdy nepracujete."
+
+msgid "Days off (blocked dates)"
+msgstr "Volné dny (blokovaná data)"
+
+msgid "No orders at all on these dates. One date per line, YYYY-MM-DD. You can also block a day with one click in the calendar."
+msgstr "V tyto dny žádné objednávky. Jedno datum na řádek, RRRR-MM-DD. Den můžete zablokovat i jedním kliknutím v kalendáři."
+
+msgid "Holidays (Sunday prices)"
+msgstr "Svátky (nedělní ceny)"
+
+msgid "Only my list below"
+msgstr "Jen můj seznam níže"
+
+msgid "Public holidays in Poland (automatic) + my list"
+msgstr "Státní svátky v Polsku (automaticky) + můj seznam"
+
+msgid "Deliveries are possible on holidays, at the holiday price (by default the same as Sunday). To close a holiday, add it to \"Days off\" too."
+msgstr "O svátcích lze doručovat za sváteční cenu (výchozí stejná jako v neděli). Chcete-li mít o svátku zavřeno, přidejte ho i do „Volné dny“."
+
+msgid "Order statuses that occupy a date"
+msgstr "Stavy objednávek, které obsazují datum"
+
+msgid "Only these orders count toward limits. Cancelled and refunded orders free the date again."
+msgstr "Do limitů se počítají jen tyto objednávky. Zrušené a vrácené objednávky datum opět uvolní."
+
+msgid "Changing the date of an order"
+msgstr "Změna data objednávky"
+
+msgid "\"Email the customer\" is ticked by default"
+msgstr "„Poslat zákazníkovi e-mail“ zaškrtnuto ve výchozím stavu"
+
+msgid "What the customer can choose in the \"time\" step and what it costs. The price depends on the day: Monday–Saturday, Sunday or holiday. It becomes the shipping cost of the order (method \"Delivery by date\" in WooCommerce → Settings → Shipping)."
+msgstr "Co může zákazník vybrat v kroku „čas“ a kolik to stojí. Cena závisí na dni: pondělí–sobota, neděle nebo svátek. Stane se poštovným objednávky (způsob „Doručení na datum“ ve WooCommerce → Nastavení → Doprava)."
+
+msgid "+ Add delivery kind"
+msgstr "+ Přidat druh doručení"
+
+msgid "The customer first chooses one of these kinds (in this order), then a time of that kind. Drag a block or use ↑ ↓ to change the order. Empty holiday price = same as Sunday."
+msgstr "Zákazník nejprve vybere jeden z těchto druhů (v tomto pořadí), pak čas daného druhu. Pořadí změníte přetažením bloku nebo pomocí ↑ ↓. Prázdná sváteční cena = jako v neděli."
+
+msgid "Minimum notice"
+msgstr "Minimální předstih"
+
+msgid "minutes"
+msgstr "minut"
+
+msgid "A time disappears when it starts sooner than this. Example: 120 = at 9:00 the earliest time offered is 11:00."
+msgstr "Čas zmizí, pokud začíná dříve než za tuto dobu. Příklad: 120 = v 9:00 je nejbližší nabízený čas 11:00."
+
+msgid "Blocked time windows"
+msgstr "Blokovaná časová okna"
+
+msgid "One per line: a date or a weekday (mon … sun), then the window. Easier: click the lock next to a window in the calendar (day view)."
+msgstr "Jedno na řádek: datum nebo den v týdnu (mon … sun), pak okno. Jednodušší: klikněte na zámek u okna v kalendáři (denní pohled)."
+
+msgid "Shipping method name"
+msgstr "Název způsobu dopravy"
+
+msgid "Other shipping methods"
+msgstr "Jiné způsoby dopravy"
+
+msgid "Hide other WooCommerce shipping methods (this plugin replaces them)"
+msgstr "Skrýt ostatní způsoby dopravy WooCommerce (tento plugin je nahrazuje)"
+
+msgid "Time windows (e.g. 10:00–12:00)"
+msgstr "Časová okna (např. 10:00–12:00)"
+
+msgid "Exact time"
+msgstr "Přesný čas"
+
+msgid "Night — exact time over midnight"
+msgstr "Noc — přesný čas přes půlnoc"
+
+msgid "Delivery kind"
+msgstr "Druh doručení"
+
+msgid "Drag to change the order"
+msgstr "Přetažením změníte pořadí"
+
+msgid "New delivery kind"
+msgstr "Nový druh doručení"
+
+msgid "Move up"
+msgstr "Posunout nahoru"
+
+msgid "Move down"
+msgstr "Posunout dolů"
+
+msgid "Remove"
+msgstr "Odstranit"
+
+msgid "Name for customers"
+msgstr "Název pro zákazníky"
+
+msgid "Kind"
+msgstr "Druh"
+
+msgid "Text under the name (optional)"
+msgstr "Text pod názvem (volitelné)"
+
+msgid "e.g. the courier calls 15 minutes before"
+msgstr "např. kurýr zavolá 15 minut předem"
+
+msgid "From"
+msgstr "Od"
+
+msgid "To"
+msgstr "Do"
+
+msgid "Window length (min)"
+msgstr "Délka okna (min)"
+
+msgid "Step (min)"
+msgstr "Krok (min)"
+
+msgid "120 = 08:00–10:00, 10:00–12:00 …"
+msgstr "120 = 08:00–10:00, 10:00–12:00 …"
+
+msgid "15 = 02:00, 02:15, 02:30 …"
+msgstr "15 = 02:00, 02:15, 02:30 …"
+
+msgid "Max orders per window"
+msgstr "Max. objednávek na okno"
+
+msgid "Max orders at the same time"
+msgstr "Max. objednávek ve stejný čas"
+
+msgid "Max orders per night"
+msgstr "Max. objednávek za noc"
+
+msgid "0 = no limit"
+msgstr "0 = bez limitu"
+
+msgid "Price Mon–Sat (%s)"
+msgstr "Cena po–so (%s)"
+
+msgid "Price Sunday (%s)"
+msgstr "Cena neděle (%s)"
+
+msgid "Price holiday (%s)"
+msgstr "Cena svátek (%s)"
+
+msgid "= Sunday"
+msgstr "= neděle"
+
+msgid "The customer picks one window. Exact-time orders also take a place in the window they fall into."
+msgstr "Zákazník vybere jedno okno. Objednávky na přesný čas zabírají místo i v okně, do kterého spadají."
+
+msgid "The customer picks an exact time between From and To."
+msgstr "Zákazník vybere přesný čas mezi Od a Do."
+
+msgid "The customer picks an exact time between From and To over midnight (e.g. 21:00–08:00, 02:15). Times after midnight belong to the night after the chosen date."
+msgstr "Zákazník vybere přesný čas mezi Od a Do přes půlnoc (např. 21:00–08:00, 02:15). Časy po půlnoci patří k noci po zvoleném datu."
+
+msgid "Before the address"
+msgstr "Před adresou"
+
+msgid "After the address (recommended)"
+msgstr "Za adresou (doporučeno)"
+
+msgid "Before the order notes"
+msgstr "Před poznámkou k objednávce"
+
+msgid "After the order notes"
+msgstr "Za poznámkou k objednávce"
+
+msgid "Where on the checkout"
+msgstr "Kde v pokladně"
+
+msgid "Works in the classic checkout and the Checkout block. To place it yourself, use the \"Delivery date & time\" block, the Elementor widget or the shortcode"
+msgstr "Funguje v klasické pokladně i v bloku Pokladna. Pro vlastní umístění použijte blok „Datum a čas doručení“, widget Elementor nebo shortcode"
+
+msgid "When the checkout page contains one of them, the automatic insertion is switched off."
+msgstr "Když stránka pokladny obsahuje některý z nich, automatické vložení se vypne."
+
+msgid "Behaviour"
+msgstr "Chování"
+
+msgid "Date and time are required"
+msgstr "Datum a čas jsou povinné"
+
+msgid "Pre-select the first available date and time"
+msgstr "Předvybrat první volné datum a čas"
+
+msgid "Hide the picker when the cart has only virtual products"
+msgstr "Skrýt výběr, když košík obsahuje jen virtuální produkty"
+
+msgid "Step 1 title"
+msgstr "Nadpis kroku 1"
+
+msgid "Button: delivery"
+msgstr "Tlačítko: doručení"
+
+msgid "Step 2 title (date)"
+msgstr "Nadpis kroku 2 (datum)"
+
+msgid "Step 3 title (time)"
+msgstr "Nadpis kroku 3 (čas)"
+
+msgid "Message: date missing"
+msgstr "Hláška: chybí datum"
+
+msgid "Message: date not available"
+msgstr "Hláška: datum není dostupné"
+
+msgid "Message: time missing"
+msgstr "Hláška: chybí čas"
+
+msgid "Message: time not available"
+msgstr "Hláška: čas není dostupný"
+
+msgid "Main colour (selected day, active button)"
+msgstr "Hlavní barva (vybraný den, aktivní tlačítko)"
+
+msgid "Text on the main colour"
+msgstr "Text na hlavní barvě"
+
+msgid "Background"
+msgstr "Pozadí"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Borders"
+msgstr "Okraje"
+
+msgid "Unavailable days"
+msgstr "Nedostupné dny"
+
+msgid "Mark of days with a higher price"
+msgstr "Označení dnů s vyšší cenou"
+
+msgid "Ready-made looks"
+msgstr "Hotové vzhledy"
+
+msgid "Reset to default (theme colours)"
+msgstr "Obnovit výchozí (barvy šablony)"
+
+msgid "Colours"
+msgstr "Barvy"
+
+msgid "Empty = take it from your theme."
+msgstr "Prázdné = převzít ze šablony."
+
+msgid "theme"
+msgstr "šablona"
+
+msgid "Shape and size"
+msgstr "Tvar a velikost"
+
+msgid "Rounded corners — everything (px)"
+msgstr "Zaoblené rohy — vše (px)"
+
+msgid "Buttons: delivery / pickup, kinds, times"
+msgstr "Tlačítka: doručení / odběr, druhy, časy"
+
+msgid "Calendar days"
+msgstr "Dny kalendáře"
+
+msgid "Boxes: calendar, time list"
+msgstr "Rámečky: kalendář, seznam časů"
+
+msgid "Fields and drop-downs"
+msgstr "Pole a rozbalovací seznamy"
+
+msgid "Font size (px)"
+msgstr "Velikost písma (px)"
+
+msgid "Spacing (px)"
+msgstr "Mezery (px)"
+
+msgid "as above"
+msgstr "jako výše"
+
+msgid "Square"
+msgstr "Hranaté"
+
+msgid "Rounded"
+msgstr "Zaoblené"
+
+msgid "Pill"
+msgstr "Pilulka"
+
+msgid "Layout"
+msgstr "Rozvržení"
+
+msgid "Delivery / pickup buttons"
+msgstr "Tlačítka doručení / odběr"
+
+msgid "Switch"
+msgstr "Přepínač"
+
+msgid "Cards with icons"
+msgstr "Karty s ikonami"
+
+msgid "Plain buttons"
+msgstr "Obyčejná tlačítka"
+
+msgid "Times"
+msgstr "Časy"
+
+msgid "List"
+msgstr "Seznam"
+
+msgid "Grid of buttons"
+msgstr "Mřížka tlačítek"
+
+msgid "Drop-down"
+msgstr "Rozbalovací seznam"
+
+msgid "Custom CSS"
+msgstr "Vlastní CSS"
+
+msgid "For advanced users. Loaded only on pages with the picker."
+msgstr "Pro pokročilé. Načítá se jen na stránkách s výběrem."
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Computer"
+msgstr "Počítač"
+
+msgid "Preview"
+msgstr "Náhled"
+
+msgid "Delivery by date (Dayslot)"
+msgstr "Doručení na datum (Dayslot)"
+
+msgid "Price comes from the time option the customer chooses and the day type (Delivery calendar → Settings → Delivery options). Pickup is free."
+msgstr "Cena vychází z časové možnosti, kterou zákazník zvolí, a z typu dne (Kalendář doručení → Nastavení → Možnosti doručení). Osobní odběr je zdarma."
+
+msgid "Name at checkout"
+msgstr "Název v pokladně"
+
+msgid "%s (price after choosing the date and time)"
+msgstr "%s (cena po výběru data a času)"
+
+msgid "Price"
+msgstr "Cena"
+
+msgid "Please choose how you want to receive the order."
+msgstr "Vyberte prosím, jak chcete objednávku převzít."
+
+msgid "— choose time —"
+msgstr "— vyberte čas —"
+
+msgid "Choose a date first"
+msgstr "Nejprve vyberte datum"
+
+msgid "full"
+msgstr "plno"
+
+msgid "left: %d"
+msgstr "zbývá: %d"
+
+msgid "Loading…"
+msgstr "Načítání…"
+
+msgid "No free times on this day. Please choose another date."
+msgstr "V tento den nejsou volné časy. Vyberte prosím jiné datum."
+
+msgid "Previous month"
+msgstr "Předchozí měsíc"
+
+msgid "Next month"
+msgstr "Další měsíc"
+
+msgid "Higher price on this day"
+msgstr "Vyšší cena v tento den"
+
+msgid "not available"
+msgstr "nedostupné"
+
+msgid "selected"
+msgstr "vybráno"
+
+msgid "Choose time"
+msgstr "Vyberte čas"
+
+msgid "Choose the kind of delivery"
+msgstr "Vyberte druh doručení"
+
+msgid "Delivery date & time"
+msgstr "Datum a čas doručení"
+
+msgid "%1$s (night delivery, %2$s)"
+msgstr "%1$s (noční doručení, %2$s)"
+
+msgid "%s (night)"
+msgstr "%s (noc)"
+
+msgid "Delivery price"
+msgstr "Cena doručení"
+
+msgid "Email the customer if the date or time changes"
+msgstr "Poslat zákazníkovi e-mail, když se změní datum nebo čas"
+
+msgid "Delivery date changed: %1$s → %2$s"
+msgstr "Datum doručení změněno: %1$s → %2$s"
+
+msgid "Your delivery date has changed"
+msgstr "Datum vašeho doručení se změnilo"
+
+msgid "[%1$s] New delivery date for order #%2$s"
+msgstr "[%1$s] Nové datum doručení objednávky č. %2$s"
+
+msgid "Hi %s,"
+msgstr "Dobrý den %s,"
+
+msgid "The delivery date for your order #%s has been changed:"
+msgstr "Datum doručení vaší objednávky č. %s bylo změněno:"
+
+msgid "If this doesn't suit you, just reply to this email."
+msgstr "Pokud vám to nevyhovuje, stačí odpovědět na tento e-mail."
+
+msgid "Customer notified about the new delivery date."
+msgstr "Zákazník byl informován o novém datu doručení."
+
+msgid "Could not email the customer about the new delivery date."
+msgstr "Zákazníkovi se nepodařilo poslat e-mail o novém datu doručení."
+
+msgid "Delivery"
+msgstr "Doručení"
+
+msgid "Please enable JavaScript to choose the delivery date."
+msgstr "Pro výběr data doručení prosím zapněte JavaScript."
+
+msgid "Put this widget on your checkout page (inside or next to the Checkout widget). Options, prices and texts are in Delivery calendar → Settings."
+msgstr "Umístěte tento widget na stránku pokladny (do widgetu Pokladna nebo vedle něj). Možnosti, ceny a texty najdete v Kalendář doručení → Nastavení."
+
+msgid "Colours and shape"
+msgstr "Barvy a tvar"
+
+msgid "Main colour"
+msgstr "Hlavní barva"
+
+msgid "Days with a higher price"
+msgstr "Dny s vyšší cenou"
+
+msgid "Rounded corners"
+msgstr "Zaoblené rohy"
+
+msgid "Font size"
+msgstr "Velikost písma"
+
+msgid "Spacing"
+msgstr "Mezery"
+
+msgid "The delivery method, date and time picker appears here on the checkout page."
+msgstr "Zde se na stránce pokladny zobrazí výběr způsobu, data a času doručení."
+
+msgid "Mon–Sat"
+msgstr "Po–So"
+
+msgid "Sunday"
+msgstr "Neděle"
+
+msgid "Holiday"
+msgstr "Svátek"
+
+msgid "%s (after midnight)"
+msgstr "%s (po půlnoci)"
+
+msgid "You are not allowed to do this."
+msgstr "Nemáte oprávnění to udělat."
+
+msgid "Total"
+msgstr "Celkem"
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "Note"
+msgstr "Poznámka"
+
+msgid "orders"
+msgstr "objednávek"
+
+msgid "New link created. The old link no longer works — add the new one to your calendar."
+msgstr "Nový odkaz vytvořen. Starý odkaz už nefunguje — přidejte nový do svého kalendáře."
+
+msgid "Orders → your calendar"
+msgstr "Objednávky → váš kalendář"
+
+msgid "Copy link"
+msgstr "Kopírovat odkaz"
+
+msgid "The current link will stop working. Continue?"
+msgstr "Současný odkaz přestane fungovat. Pokračovat?"
+
+msgid "Create new link"
+msgstr "Vytvořit nový odkaz"
+
+msgid "Google Calendar: Other calendars → + → From URL → paste the link."
+msgstr "Google Kalendář: Další kalendáře → + → Z adresy URL → vložte odkaz."
+
+msgid "iPhone / Mac: Calendar → File (or Settings → Accounts) → New Calendar Subscription → paste the link."
+msgstr "iPhone / Mac: Kalendář → Soubor (nebo Nastavení → Účty) → Nový odběr kalendáře → vložte odkaz."
+
+msgid "Outlook: Add calendar → Subscribe from web."
+msgstr "Outlook: Přidat kalendář → Přihlásit se k odběru z webu."
+
+msgid "The link contains customer data — do not share it. If it leaks, create a new link."
+msgstr "Odkaz obsahuje údaje zákazníků — nesdílejte ho. Pokud unikne, vytvořte nový odkaz."
+
+msgid "Google refreshes subscribed calendars on its own schedule (usually every few hours)."
+msgstr "Google obnovuje odebírané kalendáře podle vlastního plánu (obvykle každých několik hodin)."
+
+msgid "2-hour window"
+msgstr "2hodinové okno"
+
+msgid "Night"
+msgstr "Noc"
+
+msgid "Delivery method"
+msgstr "Způsob doručení"
+
+msgid "Delivery date"
+msgstr "Datum doručení"
+
+msgid "Delivery time"
+msgstr "Čas doručení"
+
+msgid "Please choose the delivery date."
+msgstr "Vyberte prosím datum doručení."
+
+msgid "Sorry, this date is not available. Please choose another one."
+msgstr "Toto datum bohužel není dostupné. Vyberte prosím jiné."
+
+msgid "Please choose the delivery time."
+msgstr "Vyberte prosím čas doručení."
+
+msgid "Sorry, this time is no longer available. Please choose another one."
+msgstr "Tento čas už bohužel není dostupný. Vyberte prosím jiný."
+
+msgid "Light"
+msgstr "Světlý"
+
+msgid "Dark"
+msgstr "Tmavý"
+
+msgid "Minimal"
+msgstr "Minimální"
+
+msgid "Soft"
+msgstr "Jemný"
+
+msgid "Picker"
+msgstr "Výběr"
+
+msgid "Prices and day types"
+msgstr "Ceny a typy dnů"
+
+msgid "Messages"
+msgstr "Hlášky"
+
+msgid "Emails"
+msgstr "E-maily"
+
+msgid "Texts"
+msgstr "Texty"
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Language of the plugin (checkout, emails, settings)"
+msgstr "Jazyk pluginu (pokladna, e-maily, nastavení)"
+
+msgid "Automatic — like WordPress (%s)"
+msgstr "Automaticky — jako WordPress (%s)"
+
+msgid "By default the plugin speaks the language of your WordPress. Choose a language here only if you want a different one. Any single text can still be changed below."
+msgstr "Ve výchozím stavu plugin mluví jazykem vašeho WordPressu. Jazyk zde vyberte jen tehdy, pokud chcete jiný. Každý jednotlivý text můžete i tak změnit níže."
+
+msgid "Change any text your customers see. Leave a field empty to keep the standard text. Keep the placeholders that start with a percent sign — they are replaced with dates, numbers and names."
+msgstr "Změňte libovolný text, který vidí vaši zákazníci. Ponechte pole prázdné pro standardní text. Zachovejte zástupné znaky začínající znakem procenta — nahrazují se daty, čísly a jmény."
+
+msgid "Step titles, button names and error messages of the checkout are on the \"Checkout\" tab; names of delivery options on \"Delivery options & prices\"."
+msgstr "Nadpisy kroků, názvy tlačítek a chybové hlášky pokladny jsou na kartě „Pokladna“; názvy možností doručení v „Možnosti doručení a ceny“."
+
+msgid "Standard text"
+msgstr "Standardní text"
+
+msgid "Your text"
+msgstr "Váš text"
+
+msgid "The calendar needs JavaScript."
+msgstr "Kalendář potřebuje JavaScript."
+
+msgid "Month"
+msgstr "Měsíc"
+
+msgid "Week"
+msgstr "Týden"
+
+msgid "Day"
+msgstr "Den"
+
+msgid "Today"
+msgstr "Dnes"
+
+msgid "Previous"
+msgstr "Předchozí"
+
+msgid "Next"
+msgstr "Další"
+
+msgid "Open order"
+msgstr "Otevřít objednávku"
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Change date / time"
+msgstr "Změnit datum / čas"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Notify the customer by email?"
+msgstr "Informovat zákazníka e-mailem?"
+
+msgid "Save and email the customer"
+msgstr "Uložit a poslat zákazníkovi e-mail"
+
+msgid "Save without email"
+msgstr "Uložit bez e-mailu"
+
+msgid "Move %1$s to %2$s?"
+msgstr "Přesunout %1$s na %2$s?"
+
+msgid "Block day"
+msgstr "Zablokovat den"
+
+msgid "Unblock day"
+msgstr "Odblokovat den"
+
+msgid "Block"
+msgstr "Zablokovat"
+
+msgid "Unblock"
+msgstr "Odblokovat"
+
+msgid "Blocked"
+msgstr "Zablokováno"
+
+msgid "Closed"
+msgstr "Zavřeno"
+
+msgid "Full"
+msgstr "Plno"
+
+msgid "Customer"
+msgstr "Zákazník"
+
+msgid "Address"
+msgstr "Adresa"
+
+msgid "Products"
+msgstr "Produkty"
+
+msgid "Time"
+msgstr "Čas"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Order total"
+msgstr "Celkem za objednávku"
+
+msgid "Nothing planned."
+msgstr "Nic naplánováno."
+
+msgid "Something went wrong. Please reload the page."
+msgstr "Něco se pokazilo. Načtěte prosím stránku znovu."
+
+msgid "Time windows"
+msgstr "Časová okna"
+
+msgid "No time"
+msgstr "Bez času"
+
+msgid "Own entry"
+msgstr "Vlastní záznam"
+
+msgid "External calendar"
+msgstr "Externí kalendář"
+
+msgid "Tip: drag an order to another day or time."
+msgstr "Tip: přetáhněte objednávku na jiný den nebo čas."
+
+msgid "Order not found."
+msgstr "Objednávka nenalezena."
+
+msgid "Please choose a valid date and time."
+msgstr "Vyberte prosím platné datum a čas."
+
+msgid "Modules"
+msgstr "Moduly"
+
+msgid "Customers"
+msgstr "Zákazníci"
+
+msgid "More"
+msgstr "Více"
+
+msgid "Settings sections"
+msgstr "Sekce nastavení"
+
+msgid "Days and limits"
+msgstr "Dny a limity"
+
+msgid "Delivery times and prices"
+msgstr "Časy a ceny doručení"
+
+msgid "Place and look"
+msgstr "Umístění a vzhled"
+
+msgid "Ready"
+msgstr "Hotovo"
+
+msgid "Setup wizard"
+msgstr "Průvodce nastavením"
+
+msgid "A few short steps and your shop takes delivery dates. Everything can be changed later in the settings; a skipped step changes nothing."
+msgstr "Pár krátkých kroků a váš obchod přijímá termíny doručení. Vše lze později změnit v nastavení; přeskočený krok nic nemění."
+
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "Krok %1$d z %2$d: %3$s"
+
+msgid "Back"
+msgstr "Zpět"
+
+msgid "Skip this step"
+msgstr "Přeskočit tento krok"
+
+msgid "Save and continue"
+msgstr "Uložit a pokračovat"
+
+msgid "On which days do you deliver?"
+msgstr "Ve které dny doručujete?"
+
+msgid "How many days do you need to prepare an order?"
+msgstr "Kolik dní potřebujete na přípravu objednávky?"
+
+msgid "0 = orders for today, 1 = from tomorrow, 2 = from the day after tomorrow."
+msgstr "0 = objednávky na dnešek, 1 = od zítřka, 2 = od pozítří."
+
+msgid "How far ahead can customers book?"
+msgstr "Jak dlouho dopředu mohou zákazníci rezervovat?"
+
+msgid "How many deliveries can you do in one day?"
+msgstr "Kolik doručení zvládnete za jeden den?"
+
+msgid "When a day is full, customers can't choose it. 0 = no limit."
+msgstr "Když je den plný, zákazníci ho nemohou vybrat. 0 = bez limitu."
+
+msgid "The customer picks a time window, e.g. 10:00–12:00."
+msgstr "Zákazník vybere časové okno, např. 10:00–12:00."
+
+msgid "The customer picks an exact time, e.g. 14:15."
+msgstr "Zákazník vybere přesný čas, např. 14:15."
+
+msgid "An exact time over midnight, e.g. 02:15 — for surprises at night."
+msgstr "Přesný čas přes půlnoc, např. 02:15 — pro noční překvapení."
+
+msgid "Which kinds of delivery do you offer, and what do they cost?"
+msgstr "Jaké druhy doručení nabízíte a kolik stojí?"
+
+msgid "The price becomes the shipping cost of the order. Lengths of time windows, steps and limits are in the settings (Delivery options & prices)."
+msgstr "Cena se stane poštovným objednávky. Délky oken, kroky a limity jsou v nastavení (Možnosti doručení a ceny)."
+
+msgid "Public holidays in Poland count as Sundays (price and limits)"
+msgstr "Státní svátky v Polsku se počítají jako neděle (cena a limity)"
+
+msgid "Where should the delivery box appear on the checkout?"
+msgstr "Kde se má v pokladně zobrazit blok doručení?"
+
+msgid "With Elementor, FunnelKit or another checkout builder the box finds its place by itself; it can also be placed exactly with a block, a widget or a shortcode."
+msgstr "S Elementorem, FunnelKit nebo jiným tvůrcem pokladny si blok najde místo sám; lze ho také umístit přesně blokem, widgetem nebo shortcodem."
+
+msgid "Look"
+msgstr "Vzhled"
+
+msgid "Like my theme (colours of the site)"
+msgstr "Jako moje šablona (barvy webu)"
+
+msgid "Colours, corners and sizes one by one, with a live preview: Settings → Appearance."
+msgstr "Barvy, rohy a velikosti jednotlivě, s živým náhledem: Nastavení → Vzhled."
+
+msgid "Ready! Here is what is set up"
+msgstr "Hotovo! Tohle je nastaveno"
+
+msgid "Last step: place a test order"
+msgstr "Poslední krok: udělejte testovací objednávku"
+
+msgid "add any product to the cart and go to the checkout as a customer would. Then you'll see the order in the delivery calendar."
+msgstr "vložte libovolný produkt do košíku a projděte pokladnou jako zákazník. Pak uvidíte objednávku v kalendáři doručení."
+
+msgid "Go to the settings"
+msgstr "Přejít do nastavení"
+
+msgid "Open the shop and test"
+msgstr "Otevřít obchod a vyzkoušet"
+
+msgid "The \"Delivery by date\" method is in a WooCommerce shipping zone"
+msgstr "Způsob „Doručení na datum“ je v zóně dopravy WooCommerce"
+
+msgid "Add it in WooCommerce → Shipping"
+msgstr "Přidejte ho ve WooCommerce → Doprava"
+
+msgid "Working days are set"
+msgstr "Pracovní dny jsou nastaveny"
+
+msgid "Choose the days"
+msgstr "Vybrat dny"
+
+msgid "At least one kind of delivery with a price"
+msgstr "Alespoň jeden druh doručení s cenou"
+
+msgid "Set times and prices"
+msgstr "Nastavit časy a ceny"
+
+msgid "The shop has a checkout page"
+msgstr "Obchod má stránku pokladny"
+
+msgid "Choose it in WooCommerce → Advanced"
+msgstr "Vyberte ji ve WooCommerce → Pokročilé"
+
+msgid "A first order with a delivery date (a test order is enough)"
+msgstr "První objednávka s datem doručení (stačí testovací)"
+
+msgid "Quick start: %1$d of %2$d done"
+msgstr "Rychlý start: hotovo %1$d z %2$d"
+
+msgid "not done yet"
+msgstr "zatím nehotovo"
+
+msgid "Run the setup wizard"
+msgstr "Spustit průvodce nastavením"
+
+msgid "Help"
+msgstr "Nápověda"
+
+msgid "On which days you deliver, how many days you need to prepare, how many deliveries fit in a day, days off."
+msgstr "Ve které dny doručujete, kolik dní potřebujete na přípravu, kolik doručení se vejde do dne, volné dny."
+
+msgid "Delivery → General"
+msgstr "Doručení → Obecné"
+
+msgid "Time windows, exact times and night: hours, step, limits and three prices (Monday–Saturday, Sunday, holiday). The price becomes the shipping cost."
+msgstr "Časová okna, přesné časy a noc: hodiny, krok, limity a tři ceny (pondělí–sobota, neděle, svátek). Cena se stane poštovným."
+
+msgid "Delivery → Delivery options & prices"
+msgstr "Doručení → Možnosti doručení a ceny"
+
+msgid "Place on the checkout"
+msgstr "Místo v pokladně"
+
+msgid "Before or after the address, or exactly where you want with the block, the Elementor widget or the [dayslot_checkout_field] shortcode. FunnelKit and other builders are found automatically."
+msgstr "Před nebo za adresou, nebo přesně tam, kde chcete — blokem, widgetem Elementor nebo shortcodem [dayslot_checkout_field]. FunnelKit a další tvůrci se rozpoznají sami."
+
+msgid "Checkout → Checkout"
+msgstr "Pokladna → Pokladna"
+
+msgid "Colours, corners, sizes and ready-made looks, with a live preview on a phone and a computer."
+msgstr "Barvy, rohy, velikosti a hotové vzhledy, s živým náhledem na telefonu i počítači."
+
+msgid "Checkout → Appearance"
+msgstr "Pokladna → Vzhled"
+
+msgid "Texts and language"
+msgstr "Texty a jazyk"
+
+msgid "The plugin speaks the language of your WordPress. Any text customers see can be changed."
+msgstr "Plugin mluví jazykem vašeho WordPressu. Každý text, který zákazníci vidí, lze změnit."
+
+msgid "More → Texts"
+msgstr "Více → Texty"
+
+msgid "Calendar and your phone"
+msgstr "Kalendář a váš telefon"
+
+msgid "All orders in a month / week / day view; a private link puts them into Google Calendar, iPhone or Outlook."
+msgstr "Všechny objednávky v pohledu měsíc / týden / den; soukromý odkaz je přenese do Google Kalendáře, iPhonu nebo Outlooku."
+
+msgid "Calendar → Calendar sync"
+msgstr "Kalendář → Synchronizace kalendáře"
+
+msgid "Pickup, delivery zone and km"
+msgstr "Osobní odběr, zóna doručení a km"
+
+msgid "Free pickup with its own hours; a zone for your city and a price per km outside it (your own Google key)."
+msgstr "Bezplatný osobní odběr s vlastní otevírací dobou; zóna pro vaše město a cena za km mimo ni (váš vlastní klíč Google)."
+
+msgid "Delivery → Pickup"
+msgstr "Doručení → Osobní odběr"
+
+msgid "Delivery → Delivery zone"
+msgstr "Doručení → Zóna doručení"
+
+msgid "Checkout and My Account in your design"
+msgstr "Pokladna a Můj účet ve vašem vzhledu"
+
+msgid "The whole checkout and My Account in the same look as the delivery box; customers change the date themselves."
+msgstr "Celá pokladna a Můj účet ve stejném vzhledu jako blok doručení; zákazníci si termín mění sami."
+
+msgid "Checkout → Checkout design"
+msgstr "Pokladna → Vzhled pokladny"
+
+msgid "Customers → My Account"
+msgstr "Zákazníci → Můj účet"
+
+msgid "The delivery box does not show on the checkout."
+msgstr "Blok doručení se v pokladně nezobrazuje."
+
+msgid "Check the Quick start list above: the \"Delivery by date\" method must be in a WooCommerce shipping zone that covers the customer's address. With a page builder, put the \"Delivery date & time\" widget or block on the checkout page. Products that don't need shipping (virtual) don't show it."
+msgstr "Zkontrolujte seznam Rychlý start výše: způsob „Doručení na datum“ musí být v zóně dopravy WooCommerce, která pokrývá adresu zákazníka. S tvůrcem stránek dejte na stránku pokladny widget nebo blok „Datum a čas doručení“. Produkty bez dopravy (virtuální) ho nezobrazují."
+
+msgid "A day can't be chosen."
+msgstr "Den nelze vybrat."
+
+msgid "It is a day off, too early (preparation time) or full: the daily limit or all time windows are taken. The admin calendar shows how many places are used (e.g. 2/5)."
+msgstr "Je to volný den, příliš brzy (doba přípravy) nebo je plno: denní limit nebo všechna okna jsou obsazená. Kalendář v administraci ukazuje, kolik míst je obsazeno (např. 2/5)."
+
+msgid "A time shows \"full\"."
+msgstr "Čas ukazuje „plno“."
+
+msgid "The limit of that time window (or of the night) is reached. Change it in Delivery options & prices, field \"Max orders\"; 0 = no limit."
+msgstr "Limit tohoto okna (nebo noci) je naplněn. Změňte ho v Možnosti doručení a ceny, pole „Max. objednávek“; 0 = bez limitu."
+
+msgid "The price does not change on Sunday or a holiday."
+msgstr "Cena se v neděli nebo o svátku nemění."
+
+msgid "Fill in the Sunday price of each delivery kind; an empty holiday price is the same as Sunday. Polish holidays are counted automatically when chosen in General."
+msgstr "Vyplňte nedělní cenu každého druhu doručení; prázdná sváteční cena = jako v neděli. Polské svátky se počítají samy, když to zvolíte v Obecné."
+
+msgid "Kilometres are not counted."
+msgstr "Kilometry se nepočítají."
+
+msgid "A delivery zone must be saved (Delivery zone tab: find your city, \"Use this boundary\", Save) and a Google API key added. Without the key only the city name is checked."
+msgstr "Musí být uložena zóna doručení (karta Zóna doručení: najděte město, „Použít tuto hranici“, Uložit) a přidán klíč Google API. Bez klíče se kontroluje jen název města."
+
+msgid "How do I move an order to another day?"
+msgstr "Jak přesunout objednávku na jiný den?"
+
+msgid "In the admin calendar drag the order to another day or time, or change it on the order page. You are asked whether to e-mail the customer."
+msgstr "V kalendáři v administraci přetáhněte objednávku na jiný den nebo čas, nebo ji změňte na stránce objednávky. Budete dotázáni, zda poslat zákazníkovi e-mail."
+
+msgid "Can I switch off what I don't need?"
+msgstr "Můžu vypnout, co nepotřebuji?"
+
+msgid "Yes: More → Modules. A switched-off module isn't loaded at all, so it doesn't slow the site down. Your settings stay and come back when you switch it on."
+msgstr "Ano: Více → Moduly. Vypnutý modul se vůbec nenačítá, takže web nezpomaluje. Nastavení zůstanou a po zapnutí se vrátí."
+
+msgid "Does it slow down my shop?"
+msgstr "Zpomaluje to můj obchod?"
+
+msgid "No: on the home page, the catalogue and product pages the plugin loads no files and makes no database queries. On the checkout it adds about 10 KB."
+msgstr "Ne: na úvodní stránce, v katalogu a na stránkách produktů plugin nenačítá žádné soubory a nedělá dotazy do databáze. V pokladně přidá asi 10 KB."
+
+msgid "Customers choose delivery or pickup, a date and a time at checkout; the price depends on the kind of delivery and the day. Here is what to set and where."
+msgstr "Zákazníci v pokladně volí doručení nebo odběr, datum a čas; cena závisí na druhu doručení a dni. Tady je, co a kde nastavit."
+
+msgid "Quick start"
+msgstr "Rychlý start"
+
+msgid "Guide with pictures and videos"
+msgstr "Návod s obrázky a videi"
+
+msgid "What to set and where"
+msgstr "Co a kde nastavit"
+
+msgid "Questions"
+msgstr "Otázky"
+
+msgid "January"
+msgstr "Leden"
+
+msgid "February"
+msgstr "Únor"
+
+msgid "March"
+msgstr "Březen"
+
+msgid "April"
+msgstr "Duben"
+
+msgid "May"
+msgstr "Květen"
+
+msgid "June"
+msgstr "Červen"
+
+msgid "July"
+msgstr "Červenec"
+
+msgid "August"
+msgstr "Srpen"
+
+msgid "September"
+msgstr "Září"
+
+msgid "October"
+msgstr "Říjen"
+
+msgid "November"
+msgstr "Listopad"
+
+msgid "December"
+msgstr "Prosinec"
+
+msgid "%d January"
+msgstr "%d. ledna"
+
+msgid "%d February"
+msgstr "%d. února"
+
+msgid "%d March"
+msgstr "%d. března"
+
+msgid "%d April"
+msgstr "%d. dubna"
+
+msgid "%d May"
+msgstr "%d. května"
+
+msgid "%d June"
+msgstr "%d. června"
+
+msgid "%d July"
+msgstr "%d. července"
+
+msgid "%d August"
+msgstr "%d. srpna"
+
+msgid "%d September"
+msgstr "%d. září"
+
+msgid "%d October"
+msgstr "%d. října"
+
+msgid "%d November"
+msgstr "%d. listopadu"
+
+msgid "%d December"
+msgstr "%d. prosince"
+
+msgid "Monday"
+msgstr "Pondělí"
+
+msgid "Tuesday"
+msgstr "Úterý"
+
+msgid "Wednesday"
+msgstr "Středa"
+
+msgid "Thursday"
+msgstr "Čtvrtek"
+
+msgid "Friday"
+msgstr "Pátek"
+
+msgid "Saturday"
+msgstr "Sobota"
+
+msgid "Sun"
+msgstr "Ne"
+
+msgid "Mon"
+msgstr "Po"
+
+msgid "Tue"
+msgstr "Út"
+
+msgid "Wed"
+msgstr "St"
+
+msgid "Thu"
+msgstr "Čt"
+
+msgid "Fri"
+msgstr "Pá"
+
+msgid "Sat"
+msgstr "So"
+
+msgid "e.g. 2-hour window"
+msgstr "např. 2hodinové okno"
+
+msgid "Dayslot PRO needs the free plugin \"Dayslot for WooCommerce\". Please install and activate it."
+msgstr "Dayslot PRO potřebuje bezplatný plugin „Dayslot for WooCommerce“. Nainstalujte a aktivujte ho prosím."
+
+msgid "Calendar entries"
+msgstr "Záznamy v kalendáři"
+
+msgid "Please choose a valid date."
+msgstr "Vyberte prosím platné datum."
+
+msgid "Entry"
+msgstr "Záznam"
+
+msgid "+ Add entry"
+msgstr "+ Přidat záznam"
+
+msgid "New calendar entry"
+msgstr "Nový záznam v kalendáři"
+
+msgid "Edit entry"
+msgstr "Upravit záznam"
+
+msgid "Title (e.g. \"Order by phone – Anna\")"
+msgstr "Název (např. „Objednávka po telefonu – Anna“)"
+
+msgid "To (optional)"
+msgstr "Do (volitelné)"
+
+msgid "Takes a place (counts toward the day and time-window limits)"
+msgstr "Zabírá místo (počítá se do limitů dne a časového okna)"
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Delete this entry?"
+msgstr "Smazat tento záznam?"
+
+msgid "yes"
+msgstr "ano"
+
+msgid "no"
+msgstr "ne"
+
+msgid "Pickup date"
+msgstr "Datum odběru"
+
+msgid "Pickup time"
+msgstr "Čas odběru"
+
+msgid "Please choose pickup."
+msgstr "Vyberte prosím osobní odběr."
+
+msgid "Pickup address"
+msgstr "Adresa odběru"
+
+msgid "Customers can choose delivery or pickup"
+msgstr "Zákazníci si mohou vybrat doručení nebo osobní odběr"
+
+msgid "Pickup only (no delivery)"
+msgstr "Jen osobní odběr (bez doručení)"
+
+msgid "Pickup is free. The customer chooses an exact time."
+msgstr "Osobní odběr je zdarma. Zákazník vybírá přesný čas."
+
+msgid "Opening hours"
+msgstr "Otevírací doba"
+
+msgid "every"
+msgstr "každých"
+
+msgid "min"
+msgstr "min"
+
+msgid "Closed for pickup on:"
+msgstr "Odběr zavřený ve dny:"
+
+msgid "Limits"
+msgstr "Limity"
+
+msgid "Max pickups per day"
+msgstr "Max. odběrů za den"
+
+msgid "Max pickups at the same time"
+msgstr "Max. odběrů ve stejný čas"
+
+msgid "0 = no limit. Pickups don't use up delivery places."
+msgstr "0 = bez limitu. Odběry nezabírají místa pro doručení."
+
+msgid "Button: pickup"
+msgstr "Tlačítko: osobní odběr"
+
+msgid "Text under the button"
+msgstr "Text pod tlačítkem"
+
+msgid "Price text"
+msgstr "Text ceny"
+
+msgid "Date title for pickup"
+msgstr "Nadpis data pro odběr"
+
+msgid "Time title for pickup"
+msgstr "Nadpis času pro odběr"
+
+msgid "We can't take delivery orders to this address online. Please contact us and we'll find a solution."
+msgstr "Doručení na tuto adresu nemůžeme přijmout online. Kontaktujte nás prosím, najdeme řešení."
+
+msgid "Zone"
+msgstr "Zóna"
+
+msgid "mi"
+msgstr "mi"
+
+msgid "km"
+msgstr "km"
+
+msgid "Outside the zone: %1$d %2$s × %3$s"
+msgstr "Mimo zónu: %1$d %2$s × %3$s"
+
+msgid "Your address is in our delivery zone (%s)."
+msgstr "Vaše adresa je v naší zóně doručení (%s)."
+
+msgid "%1$s = %2$s is added to the delivery price."
+msgstr "K ceně doručení se připočítá %1$s = %2$s."
+
+msgid "We couldn't find this address on the map. Please check it — otherwise we'll confirm the delivery price with you."
+msgstr "Tuto adresu jsme nenašli na mapě. Zkontrolujte ji prosím — jinak vám cenu doručení potvrdíme."
+
+msgid "We couldn't calculate the distance automatically right now. You can place the order — we'll confirm the delivery price with you."
+msgstr "Vzdálenost se teď nepodařilo spočítat automaticky. Můžete objednat — cenu doručení vám potvrdíme."
+
+msgid "Distance could not be calculated automatically — check the delivery price manually."
+msgstr "Vzdálenost se nepodařilo spočítat automaticky — zkontrolujte cenu doručení ručně."
+
+msgid "Check the distance manually: it could not be calculated automatically for this address."
+msgstr "Zkontrolujte vzdálenost ručně: pro tuto adresu ji nebylo možné spočítat automaticky."
+
+msgid "Distance outside the zone"
+msgstr "Vzdálenost mimo zónu"
+
+msgid "%1$d %2$s (%3$s %2$s by road from the zone border)"
+msgstr "%1$d %2$s (%3$s %2$s po silnici od hranice zóny)"
+
+msgid "Delivery zone"
+msgstr "Zóna doručení"
+
+msgid "Distance"
+msgstr "Vzdálenost"
+
+msgid "check manually"
+msgstr "zkontrolovat ručně"
+
+msgid "Type a city name."
+msgstr "Napište název města."
+
+msgid "No city boundary found. Try \"City, Country\" or draw your own zone."
+msgstr "Hranice města nenalezena. Zkuste „Město, Země“ nebo nakreslete vlastní zónu."
+
+msgid "Address not found."
+msgstr "Adresa nenalezena."
+
+msgid "Paste the key first."
+msgstr "Nejprve vložte klíč."
+
+msgid "Geocoding API: "
+msgstr "Geocoding API: "
+
+msgid "Geocoding works, but Routes API: "
+msgstr "Geokódování funguje, ale Routes API: "
+
+msgid "The key works: found \"%s\" and calculated a test route."
+msgstr "Klíč funguje: nalezeno „%s“ a spočítána testovací trasa."
+
+msgid "City (OpenStreetMap boundary)"
+msgstr "Město (hranice OpenStreetMap)"
+
+msgid "Own zone (draw on the map)"
+msgstr "Vlastní zóna (kreslení na mapě)"
+
+msgid "Radius around the shop"
+msgstr "Poloměr kolem obchodu"
+
+msgid "Zone name"
+msgstr "Název zóny"
+
+msgid "Extra price in this zone"
+msgstr "Příplatek v této zóně"
+
+msgid "Find boundary"
+msgstr "Najít hranici"
+
+msgid "Update boundary"
+msgstr "Aktualizovat hranici"
+
+msgid "Use this boundary"
+msgstr "Použít tuto hranici"
+
+msgid "Edit on the map"
+msgstr "Upravit na mapě"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Remove zone"
+msgstr "Odstranit zónu"
+
+msgid "+ Add zone"
+msgstr "+ Přidat zónu"
+
+msgid "Radius"
+msgstr "Poloměr"
+
+msgid "Centre: shop address"
+msgstr "Střed: adresa obchodu"
+
+msgid "Find address"
+msgstr "Najít adresu"
+
+msgid "Click the map to add points, drag points to move them, double-click a point to delete it."
+msgstr "Kliknutím na mapu přidáte body, přetažením je posunete, dvojklikem na bod ho smažete."
+
+msgid "Searching…"
+msgstr "Hledání…"
+
+msgid "%d points"
+msgstr "%d bodů"
+
+msgid "No zones yet. Add the first one."
+msgstr "Zatím žádné zóny. Přidejte první."
+
+msgid "Don't forget to save the changes."
+msgstr "Nezapomeňte uložit změny."
+
+msgid "Testing…"
+msgstr "Testování…"
+
+msgid "Remove this zone?"
+msgstr "Odstranit tuto zónu?"
+
+msgid "No delivery zone is saved yet, so the distance surcharge is not calculated."
+msgstr "Zatím není uložena žádná zóna doručení, takže se příplatek za vzdálenost nepočítá."
+
+msgid "Add a zone below (for a city: type its name, click \"Find boundary\", then \"Use this boundary\") and click \"Save Changes\"."
+msgstr "Přidejte níže zónu (pro město: napište jeho název, klikněte na „Najít hranici“, pak na „Použít tuto hranici“) a klikněte na „Uložit změny“."
+
+msgid "Without a Google API key only the city name is checked and the distance can't be measured."
+msgstr "Bez klíče Google API se kontroluje jen název města a vzdálenost nelze změřit."
+
+msgid "Where you deliver at the table price. Outside the zone the road distance from its border to the address is added: rounded up × the price per km. This works for any city or country."
+msgstr "Kam doručujete za cenu z ceníku. Mimo zónu se připočítá vzdálenost po silnici od její hranice k adrese: zaokrouhlená nahoru × cena za km. Funguje pro jakékoli město nebo zemi."
+
+msgid "Distance surcharge"
+msgstr "Příplatek za vzdálenost"
+
+msgid "Check the address against the delivery zones at checkout"
+msgstr "Ověřit adresu v pokladně podle zón doručení"
+
+msgid "Zones"
+msgstr "Zóny"
+
+msgid "Zones are checked from the top. The first zone that contains the address wins. Map data © OpenStreetMap contributors."
+msgstr "Zóny se kontrolují odshora. Platí první zóna, která adresu obsahuje. Mapová data © přispěvatelé OpenStreetMap."
+
+msgid "Price outside the zone"
+msgstr "Cena mimo zónu"
+
+msgid "Price per distance unit"
+msgstr "Cena za jednotku vzdálenosti"
+
+msgid "mile"
+msgstr "míle"
+
+msgid "One way, by road, from the nearest point of the zone border. The distance is rounded up (7.2 → 8)."
+msgstr "Jedna cesta, po silnici, od nejbližšího bodu hranice zóny. Vzdálenost se zaokrouhluje nahoru (7,2 → 8)."
+
+msgid "Maximum distance"
+msgstr "Maximální vzdálenost"
+
+msgid "Further than this, delivery can't be ordered online and the customer sees the message below. 0 = no maximum."
+msgstr "Dál už doručení nelze objednat online a zákazník uvidí hlášku níže. 0 = bez maxima."
+
+msgid "Message \"please contact us\""
+msgstr "Hláška „kontaktujte nás“"
+
+msgid "Shop address"
+msgstr "Adresa obchodu"
+
+msgid "Centre of a radius zone and the start point of the calculator map."
+msgstr "Střed zóny s poloměrem a výchozí bod mapy kalkulačky."
+
+msgid "Google API key"
+msgstr "Klíč Google API"
+
+msgid "Key"
+msgstr "Klíč"
+
+msgid "Check that the key works"
+msgstr "Ověřit, že klíč funguje"
+
+msgid "Used only on your server — it never appears in the pages customers see. Without a key the distance surcharge is off: addresses whose city matches a \"City\" zone get the table price, all others see the \"contact us\" message."
+msgstr "Používá se jen na vašem serveru — nikdy se neobjeví na stránkách, které vidí zákazníci. Bez klíče je příplatek za vzdálenost vypnutý: adresy, jejichž město odpovídá zóně „Město“, dostanou cenu z ceníku, ostatní uvidí hlášku „kontaktujte nás“."
+
+msgid "How to get a key (about 10 minutes)"
+msgstr "Jak získat klíč (asi 10 minut)"
+
+msgid "Open console.cloud.google.com and sign in with a Google account."
+msgstr "Otevřete console.cloud.google.com a přihlaste se účtem Google."
+
+msgid "Create a project (top bar → Select a project → New project), e.g. \"Delivery\"."
+msgstr "Vytvořte projekt (horní lišta → Vybrat projekt → Nový projekt), např. „Doručení“."
+
+msgid "Billing → link a billing account (a card is required; Google gives a free monthly allowance — a small shop normally pays nothing)."
+msgstr "Fakturace → propojte fakturační účet (je potřeba karta; Google dává bezplatný měsíční limit — malý obchod obvykle nic neplatí)."
+
+msgid "APIs & Services → Library: enable \"Geocoding API\" and \"Routes API\"."
+msgstr "Rozhraní API a služby → Knihovna: zapněte „Geocoding API“ a „Routes API“."
+
+msgid "APIs & Services → Credentials → Create credentials → API key. Copy it."
+msgstr "Rozhraní API a služby → Přihlašovací údaje → Vytvořit přihlašovací údaje → Klíč API. Zkopírujte ho."
+
+msgid "Click the new key → Application restrictions: \"IP addresses\" → add your server's IP (ask your hosting). API restrictions: \"Restrict key\" → tick Geocoding API and Routes API. Save."
+msgstr "Klikněte na nový klíč → Omezení aplikací: „IP adresy“ → přidejte IP vašeho serveru (zeptejte se hostingu). Omezení API: „Omezit klíč“ → zaškrtněte Geocoding API a Routes API. Uložte."
+
+msgid "Billing → Budgets & alerts: set a small monthly budget (e.g. 10) with email alerts."
+msgstr "Fakturace → Rozpočty a upozornění: nastavte malý měsíční rozpočet (např. 10) s upozorněním e-mailem."
+
+msgid "Paste the key here, click \"Check that the key works\" and save."
+msgstr "Vložte sem klíč, klikněte na „Ověřit, že klíč funguje“ a uložte."
+
+msgid "Your server IP (as seen by this site): %s"
+msgstr "IP vašeho serveru (jak ji vidí tento web): %s"
+
+msgid "Protection against abuse"
+msgstr "Ochrana proti zneužití"
+
+msgid "new addresses per hour from one visitor (IP). Known addresses come from the cache and don't count."
+msgstr "nových adres za hodinu od jednoho návštěvníka (IP). Známé adresy jdou z mezipaměti a nepočítají se."
+
+msgid "Rules"
+msgstr "Pravidla"
+
+msgid "Cut-off times"
+msgstr "Uzávěrky objednávek"
+
+msgid "Same-day orders until"
+msgstr "Objednávky na dnešek do"
+
+msgid "After this time today can't be chosen. Needs \"Preparation time\" = 0 in General. Empty = no cut-off."
+msgstr "Po této hodině už nelze vybrat dnešek. Vyžaduje „Doba přípravy“ = 0 v Obecné. Prázdné = bez uzávěrky."
+
+msgid "Next-day orders until"
+msgstr "Objednávky na zítřek do"
+
+msgid "After this time tomorrow can't be chosen. Example: 18:00."
+msgstr "Po této hodině už nelze vybrat zítřek. Příklad: 18:00."
+
+msgid "Extra preparation time by category"
+msgstr "Delší doba přípravy podle kategorie"
+
+msgid "For products that take longer — e.g. balloon arches need 3 days. The longest time in the cart wins."
+msgstr "Pro produkty, které trvají déle — např. balónkové oblouky potřebují 3 dny. Platí nejdelší doba v košíku."
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Earliest date (days from today)"
+msgstr "Nejbližší datum (dní od dneška)"
+
+msgid "Categories without a date"
+msgstr "Kategorie bez data"
+
+msgid "If every product in the cart is in these categories (gift cards, shipped items…), the date field is hidden."
+msgstr "Pokud jsou všechny produkty v košíku v těchto kategoriích (dárkové poukazy, zasílané zboží…), pole data se skryje."
+
+msgid "Customers can choose free pickup with an exact time."
+msgstr "Zákazníci si mohou vybrat bezplatný osobní odběr na přesný čas."
+
+msgid "Delivery zones and distance surcharge"
+msgstr "Zóny doručení a příplatek za vzdálenost"
+
+msgid "Zone (city / polygon / radius) and price per km outside it (Google API key)."
+msgstr "Zóna (město / polygon / poloměr) a cena za km mimo ni (klíč Google API)."
+
+msgid "Delivery cost calculator"
+msgstr "Kalkulačka ceny doručení"
+
+msgid "Admin page: address → price, route on a map, text for the customer."
+msgstr "Stránka v administraci: adresa → cena, trasa na mapě, text pro zákazníka."
+
+msgid "Own calendar entries"
+msgstr "Vlastní záznamy v kalendáři"
+
+msgid "Orders by phone / Instagram and personal things in the calendar; can take a place."
+msgstr "Objednávky po telefonu / Instagramu a soukromé věci v kalendáři; mohou zabírat místo."
+
+msgid "Extra checkout fields"
+msgstr "Další pole v pokladně"
+
+msgid "Field builder: text, list, checkbox, phone, time, photo upload, prices and conditions."
+msgstr "Tvůrce polí: text, seznam, zaškrtávací pole, telefon, čas, nahrání fotky, ceny a podmínky."
+
+msgid "Ordering rules"
+msgstr "Pravidla objednávek"
+
+msgid "Cut-off times, extra preparation days per category, categories without a date."
+msgstr "Uzávěrky, další dny přípravy podle kategorie, kategorie bez data."
+
+msgid "Rescheduling in My Account"
+msgstr "Změna termínu v Můj účet"
+
+msgid "Customers change the date of their order themselves."
+msgstr "Zákazníci si sami mění datum objednávky."
+
+msgid "Reminders and daily plan"
+msgstr "Připomínky a denní plán"
+
+msgid "Reminder emails to customers and the plan of the day for you."
+msgstr "Připomínkové e-maily zákazníkům a denní plán pro vás."
+
+msgid "Orders filter"
+msgstr "Filtr objednávek"
+
+msgid "Filter the orders list by delivery date."
+msgstr "Filtrovat seznam objednávek podle data doručení."
+
+msgid "Availability widget"
+msgstr "Widget dostupnosti"
+
+msgid "[dayslot_availability] shortcode and a calendar on product pages."
+msgstr "Shortcode [dayslot_availability] a kalendář na stránkách produktů."
+
+msgid "Import of external calendars"
+msgstr "Import externích kalendářů"
+
+msgid "Busy days from Google / Apple calendars."
+msgstr "Obsazené dny z kalendářů Google / Apple."
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Needs: %s."
+msgstr "Vyžaduje: %s."
+
+msgid "Details"
+msgstr "Podrobnosti"
+
+msgid "Long text"
+msgstr "Dlouhý text"
+
+msgid "Number"
+msgstr "Číslo"
+
+msgid "Choice from a list"
+msgstr "Výběr ze seznamu"
+
+msgid "Checkbox"
+msgstr "Zaškrtávací pole"
+
+msgid "Photo upload"
+msgstr "Nahrání fotky"
+
+msgid "Uploading…"
+msgstr "Nahrávání…"
+
+msgid "The photo is too big."
+msgstr "Fotka je příliš velká."
+
+msgid "(optional)"
+msgstr "(volitelné)"
+
+msgid "Please upload the photo for \"%s\" again."
+msgstr "Nahrajte prosím znovu fotku pro „%s“."
+
+msgid "Please fill in: %s"
+msgstr "Vyplňte prosím: %s"
+
+msgid "Please reload the page and try again."
+msgstr "Načtěte prosím stránku znovu a zkuste to znovu."
+
+msgid "Too many uploads. Please try again later."
+msgstr "Příliš mnoho nahrávání. Zkuste to prosím později."
+
+msgid "Upload failed."
+msgstr "Nahrání se nezdařilo."
+
+msgid "Only photos (JPG, PNG, WebP, GIF) can be uploaded."
+msgstr "Nahrát lze jen fotky (JPG, PNG, WebP, GIF)."
+
+msgid "Extra fields"
+msgstr "Další pole"
+
+msgid "Label"
+msgstr "Popisek"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Show at step"
+msgstr "Zobrazit v kroku"
+
+msgid "1 – after the method"
+msgstr "1 – po způsobu"
+
+msgid "2 – after the date"
+msgstr "2 – po datu"
+
+msgid "3 – after the time"
+msgstr "3 – po čase"
+
+msgid "4 – \"Details\" at the end"
+msgstr "4 – „Podrobnosti“ na konci"
+
+msgid "Hint under the field"
+msgstr "Nápověda pod polem"
+
+msgid "List options — one per line, optional price after \"|\" (e.g. \"Upper floor without lift | 20\")"
+msgstr "Možnosti seznamu — jedna na řádek, volitelná cena za „|“ (např. „Horní patro bez výtahu | 20“)"
+
+msgid "Price and conditions"
+msgstr "Cena a podmínky"
+
+msgid "Adds a price (%s) when filled / ticked"
+msgstr "Přidá cenu (%s), když je vyplněno / zaškrtnuto"
+
+msgid "Show for"
+msgstr "Zobrazit pro"
+
+msgid "Delivery and pickup"
+msgstr "Doručení i odběr"
+
+msgid "Delivery only"
+msgstr "Jen doručení"
+
+msgid "Pickup only"
+msgstr "Jen osobní odběr"
+
+msgid "Only for product categories"
+msgstr "Jen pro kategorie produktů"
+
+msgid "Only for delivery options"
+msgstr "Jen pro možnosti doručení"
+
+msgid "Nothing selected = no condition. Hold Ctrl / Cmd to select several."
+msgstr "Nic nevybráno = bez podmínky. Pro výběr více položek držte Ctrl / Cmd."
+
+msgid "Required"
+msgstr "Povinné"
+
+msgid "Extra questions in the delivery box at checkout. The order here is the order on the checkout: drag a row by ⋮⋮ or use ↑ ↓. \"Show at step\" decides where a field appears (after the method, the date, the time, or in \"Details\" at the end). Click \"Save Changes\" afterwards."
+msgstr "Další otázky v bloku doručení v pokladně. Pořadí zde je pořadí v pokladně: přetáhněte řádek za ⋮⋮ nebo použijte ↑ ↓. „Zobrazit v kroku“ určuje, kde se pole objeví (po způsobu, datu, čase nebo v „Podrobnosti“ na konci). Pak klikněte na „Uložit změny“."
+
+msgid "+ Add field"
+msgstr "+ Přidat pole"
+
+msgid "Add example fields"
+msgstr "Přidat ukázková pole"
+
+msgid "Title of step 4"
+msgstr "Nadpis kroku 4"
+
+msgid "Maximum photo size"
+msgstr "Maximální velikost fotky"
+
+msgid "Only images (JPG, PNG, WebP, GIF) are accepted; the file is checked and renamed, and the folder can't run scripts."
+msgstr "Přijímají se jen obrázky (JPG, PNG, WebP, GIF); soubor se zkontroluje a přejmenuje a složka nemůže spouštět skripty."
+
+msgid "Cost calculator"
+msgstr "Kalkulačka ceny"
+
+msgid "Calculating…"
+msgstr "Počítám…"
+
+msgid "Copied — paste it into Messenger, Instagram or SMS."
+msgstr "Zkopírováno — vložte do Messengeru, Instagramu nebo SMS."
+
+msgid "Added to the calendar."
+msgstr "Přidáno do kalendáře."
+
+msgid "Open the calendar"
+msgstr "Otevřít kalendář"
+
+msgid "Zone border"
+msgstr "Hranice zóny"
+
+msgid "Set up your delivery zone first:"
+msgstr "Nejprve nastavte zónu doručení:"
+
+msgid "Settings → Delivery zone"
+msgstr "Nastavení → Zóna doručení"
+
+msgid "Delivery address"
+msgstr "Adresa doručení"
+
+msgid "Delivery option and time"
+msgstr "Možnost a čas doručení"
+
+msgid "Customer (for the calendar, optional)"
+msgstr "Zákazník (pro kalendář, volitelné)"
+
+msgid "Phone (optional)"
+msgstr "Telefon (volitelné)"
+
+msgid "Calculate"
+msgstr "Spočítat"
+
+msgid "Final price (you can change it)"
+msgstr "Konečná cena (lze změnit)"
+
+msgid "Text for the customer"
+msgstr "Text pro zákazníka"
+
+msgid "Copy price for the customer"
+msgstr "Kopírovat cenu pro zákazníka"
+
+msgid "Add to calendar"
+msgstr "Přidat do kalendáře"
+
+msgid "Recent calculations"
+msgstr "Poslední výpočty"
+
+msgid "Use"
+msgstr "Použít"
+
+msgid "Nothing yet."
+msgstr "Zatím nic."
+
+msgid "Text template for customers:"
+msgstr "Šablona textu pro zákazníky:"
+
+msgid "Please fill in the address, date and time."
+msgstr "Vyplňte prosím adresu, datum a čas."
+
+msgid "Inside the delivery zone"
+msgstr "V zóně doručení"
+
+msgid "Outside the delivery zone"
+msgstr "Mimo zónu doručení"
+
+msgid "Too far for online orders"
+msgstr "Příliš daleko pro online objednávky"
+
+msgid "Not in a zone (no Google key — only city names are checked)"
+msgstr "V žádné zóně (bez klíče Google — kontrolují se jen názvy měst)"
+
+msgid "Could not calculate — check the address"
+msgstr "Nepodařilo se spočítat — zkontrolujte adresu"
+
+msgid "Not enough address details"
+msgstr "Nedostatek údajů v adrese"
+
+msgid "No delivery zone saved yet — the distance is not calculated. Open Settings → Delivery zone, find your city boundary, click \"Use this boundary\" and save."
+msgstr "Zatím není uložena žádná zóna doručení — vzdálenost se nepočítá. Otevřete Nastavení → Zóna doručení, najděte hranici svého města, klikněte na „Použít tuto hranici“ a uložte."
+
+msgid "Calculator: text for customers"
+msgstr "Kalkulačka: text pro zákazníky"
+
+msgid "Placeholders: {date} {time} {address} {total} {breakdown}"
+msgstr "Zástupné znaky: {date} {time} {address} {total} {breakdown}"
+
+msgid "Any delivery date"
+msgstr "Jakékoli datum doručení"
+
+msgid "Delivery today"
+msgstr "Doručení dnes"
+
+msgid "Delivery tomorrow"
+msgstr "Doručení zítra"
+
+msgid "Delivery in the next 7 days"
+msgstr "Doručení v příštích 7 dnech"
+
+msgid "All upcoming deliveries"
+msgstr "Všechna nadcházející doručení"
+
+msgid "Delivery on…"
+msgstr "Doručení dne…"
+
+msgid "See you soon!"
+msgstr "Brzy na viděnou!"
+
+msgid "Your delivery is coming"
+msgstr "Vaše doručení se blíží"
+
+msgid "[%1$s] Reminder about order #%2$s"
+msgstr "[%1$s] Připomínka objednávky č. %2$s"
+
+msgid "A quick reminder about picking up your order:"
+msgstr "Krátká připomínka k vyzvednutí vaší objednávky:"
+
+msgid "A quick reminder about the delivery of your order:"
+msgstr "Krátká připomínka k doručení vaší objednávky:"
+
+msgid "If anything has changed, just reply to this email."
+msgstr "Pokud se něco změnilo, stačí odpovědět na tento e-mail."
+
+msgid "Delivery reminder sent to the customer."
+msgstr "Připomínka doručení odeslána zákazníkovi."
+
+msgid "Plan for %1$s — %2$d orders"
+msgstr "Plán na %1$s — %2$d objednávek"
+
+msgid "No deliveries or pickups today."
+msgstr "Dnes žádná doručení ani odběry."
+
+msgid "Busy"
+msgstr "Obsazeno"
+
+msgid "Your calendar → busy days on the website"
+msgstr "Váš kalendář → obsazené dny na webu"
+
+msgid "Calendars synced."
+msgstr "Kalendáře synchronizovány."
+
+msgid "Paste iCal links of calendars where you note orders taken by phone, Instagram etc. One per line."
+msgstr "Vložte iCal odkazy kalendářů, kam si zapisujete objednávky po telefonu, z Instagramu atd. Jeden na řádek."
+
+msgid "Google Calendar: calendar settings → Integrate calendar → Secret address in iCal format."
+msgstr "Google Kalendář: nastavení kalendáře → Integrovat kalendář → Tajná adresa ve formátu iCal."
+
+msgid "Tip: you can also add entries directly in the plugin calendar (\"+ Add entry\")."
+msgstr "Tip: záznamy můžete přidávat i přímo v kalendáři pluginu („+ Přidat záznam“)."
+
+msgid "Each event counts as one order toward the daily limit"
+msgstr "Každá událost se počítá jako jedna objednávka do denního limitu"
+
+msgid "Any event blocks the whole day"
+msgstr "Jakákoli událost zablokuje celý den"
+
+msgid "Last sync: %1$s — %2$d of %3$d calendars OK."
+msgstr "Poslední synchronizace: %1$s — %2$d z %3$d kalendářů OK."
+
+msgid "Sync now"
+msgstr "Synchronizovat nyní"
+
+msgid "The website checks your calendar every 30 minutes. Repeating events: only the first occurrence is used."
+msgstr "Web kontroluje váš kalendář každých 30 minut. Opakující se události: použije se jen první výskyt."
+
+msgid "This order can no longer be rescheduled online."
+msgstr "Tuto objednávku už nelze přeplánovat online."
+
+msgid "It's too close to the delivery date to change it online — please contact us."
+msgstr "Do data doručení zbývá příliš málo času na změnu online — kontaktujte nás prosím."
+
+msgid "The date of this order has already been changed — please contact us for further changes."
+msgstr "Datum této objednávky už bylo změněno — pro další změny nás prosím kontaktujte."
+
+msgid "Your delivery date has been changed."
+msgstr "Datum vašeho doručení bylo změněno."
+
+msgid "Change delivery date"
+msgstr "Změnit datum doručení"
+
+msgid "Save new date"
+msgstr "Uložit nové datum"
+
+msgid "Customer changed the delivery date: %1$s → %2$s"
+msgstr "Zákazník změnil datum doručení: %1$s → %2$s"
+
+msgid "Order #%s: delivery date changed by the customer"
+msgstr "Objednávka č. %s: datum doručení změnil zákazník"
+
+msgid "Open the order"
+msgstr "Otevřít objednávku"
+
+msgid "Changing the date in My Account"
+msgstr "Změna data v Můj účet"
+
+msgid "Rescheduling"
+msgstr "Přeplánování"
+
+msgid "Customers can change the date of their order"
+msgstr "Zákazníci mohou změnit datum objednávky"
+
+msgid "Email me when a customer changes a date"
+msgstr "Poslat mi e-mail, když zákazník změní datum"
+
+msgid "Allowed until"
+msgstr "Povoleno do"
+
+msgid "days before the delivery date"
+msgstr "dní před datem doručení"
+
+msgid "Maximum changes per order"
+msgstr "Maximum změn na objednávku"
+
+msgid "0 = unlimited"
+msgstr "0 = neomezeně"
+
+msgid "For orders with status"
+msgstr "Pro objednávky ve stavu"
+
+msgid "The delivery price is not recalculated when a customer changes the date (e.g. weekday → Sunday)."
+msgstr "Cena doručení se nepřepočítává, když zákazník změní datum (např. pracovní den → neděle)."
+
+msgid "Reminder to customers"
+msgstr "Připomínka zákazníkům"
+
+msgid "Send a reminder"
+msgstr "Poslat připomínku"
+
+msgid "days before, at"
+msgstr "dní předem, v"
+
+msgid "Daily plan for you"
+msgstr "Denní plán pro vás"
+
+msgid "Email the list of today's deliveries and pickups at"
+msgstr "Poslat e-mailem seznam dnešních doručení a odběrů v"
+
+msgid "Several addresses separated by commas (e.g. you and your driver). Empty = site admin email."
+msgstr "Více adres oddělených čárkami (např. vy a váš řidič). Prázdné = e-mail správce webu."
+
+msgid "Emails are sent by WordPress cron, which runs when someone visits the site. On low-traffic sites they may arrive a little later."
+msgstr "E-maily odesílá cron WordPressu, který běží, když někdo navštíví web. Na málo navštěvovaných webech mohou přijít o něco později."
+
+msgid "Available dates"
+msgstr "Volné termíny"
+
+msgid "Calendar widget"
+msgstr "Widget kalendáře"
+
+msgid "Product pages"
+msgstr "Stránky produktů"
+
+msgid "Show available dates under the \"Add to cart\" button"
+msgstr "Zobrazit volné termíny pod tlačítkem „Přidat do košíku“"
+
+msgid "Title"
+msgstr "Nadpis"
+
+msgid "On any page"
+msgstr "Na libovolné stránce"
+
+msgid "Paste this shortcode into any page or Elementor \"Shortcode\" widget. For pickup: [dayslot_availability mode=\"pickup\"]."
+msgstr "Vložte tento shortcode na libovolnou stránku nebo do widgetu Elementor „Shortcode“. Pro osobní odběr: [dayslot_availability mode=\"pickup\"]."
+
+msgid "My Account and reminders"
+msgstr "Můj účet a připomínky"
+
+msgid "Checkout page and style"
+msgstr "Stránka pokladny a vzhled pokladny"
+
+msgid "The whole checkout in the look of the delivery box; a ready checkout page with one click."
+msgstr "Celá pokladna ve vzhledu bloku doručení; hotová stránka pokladny jedním kliknutím."
+
+msgid "Checkout design"
+msgstr "Vzhled pokladny"
+
+msgid "The checkout page is created. It is not used yet: click \"Use as the shop's checkout\" when you are ready."
+msgstr "Stránka pokladny je vytvořena. Zatím se nepoužívá: až budete připraveni, klikněte na „Použít jako pokladnu obchodu“."
+
+msgid "The checkout page is created and is now the shop's checkout."
+msgstr "Stránka pokladny je vytvořena a je teď pokladnou obchodu."
+
+msgid "This page is now the shop's checkout."
+msgstr "Tato stránka je teď pokladnou obchodu."
+
+msgid "The previous checkout page is back."
+msgstr "Předchozí stránka pokladny je zpět."
+
+msgid "Make the whole checkout look as neat as the delivery box: fields, order summary, payment and the order button. Payment methods, coupons and taxes stay WooCommerce's own, so every payment plugin keeps working."
+msgstr "Celá pokladna tak úhledná jako blok doručení: pole, souhrn objednávky, platba a tlačítko objednávky. Platební metody, kupony a daně zůstávají z WooCommerce, takže každý platební plugin dál funguje."
+
+msgid "Style the whole checkout"
+msgstr "Upravit vzhled celé pokladny"
+
+msgid "Works with the WooCommerce checkout (classic and block) and with checkout builders such as FunnelKit, CartFlows, Fluid Checkout and Elementor. Off = the checkout looks as your theme or builder draws it."
+msgstr "Funguje s pokladnou WooCommerce (klasickou i blokovou) a s tvůrci pokladny jako FunnelKit, CartFlows, Fluid Checkout a Elementor. Vypnuto = pokladna vypadá tak, jak ji kreslí šablona nebo tvůrce."
+
+msgid "Empty = the same as the delivery box (Appearance tab)."
+msgstr "Prázdné = stejné jako v bloku doručení (karta Vzhled)."
+
+msgid "Order button"
+msgstr "Tlačítko objednávky"
+
+msgid "Text on the order button"
+msgstr "Text na tlačítku objednávky"
+
+msgid "Text and labels"
+msgstr "Text a popisky"
+
+msgid "Borders of fields and boxes"
+msgstr "Okraje polí a rámečků"
+
+msgid "Field background"
+msgstr "Pozadí polí"
+
+msgid "Background of the order summary and payment"
+msgstr "Pozadí souhrnu objednávky a platby"
+
+msgid "Rounded corners of fields (px)"
+msgstr "Zaoblené rohy polí (px)"
+
+msgid "as in the delivery box"
+msgstr "jako v bloku doručení"
+
+msgid "Rounded corners of boxes (px)"
+msgstr "Zaoblené rohy rámečků (px)"
+
+msgid "Rounded corners of the order button (px)"
+msgstr "Zaoblené rohy tlačítka objednávky (px)"
+
+msgid "Text size in fields (px)"
+msgstr "Velikost textu v polích (px)"
+
+msgid "Text size of the order button (px)"
+msgstr "Velikost textu tlačítka objednávky (px)"
+
+msgid "Height of the order button (px)"
+msgstr "Výška tlačítka objednávky (px)"
+
+msgid "Ready checkout page"
+msgstr "Hotová stránka pokladny"
+
+msgid "Page"
+msgstr "Stránka"
+
+msgid "Page: %s"
+msgstr "Stránka: %s"
+
+msgid "this is the shop's checkout now"
+msgstr "toto je teď pokladna obchodu"
+
+msgid "not used yet"
+msgstr "zatím nepoužitá"
+
+msgid "Use as the shop's checkout"
+msgstr "Použít jako pokladnu obchodu"
+
+msgid "Go back to the previous checkout page"
+msgstr "Vrátit předchozí stránku pokladny"
+
+msgid "Use it as the shop's checkout right away"
+msgstr "Hned ji použít jako pokladnu obchodu"
+
+msgid "Create the checkout page"
+msgstr "Vytvořit stránku pokladny"
+
+msgid "A page with the WooCommerce checkout and the delivery box in the right place. If FunnelKit or CartFlows replaces your checkout, they keep showing their own page — the design above still applies to it."
+msgstr "Stránka s pokladnou WooCommerce a blokem doručení na správném místě. Pokud vaši pokladnu nahrazuje FunnelKit nebo CartFlows, dál ukazují svou stránku — vzhled výše se na ni přesto použije."
+
+msgid "Layout of this page"
+msgstr "Rozvržení této stránky"
+
+msgid "Two columns on computers: the form on the left, the order summary and payment on the right"
+msgstr "Dva sloupce na počítači: formulář vlevo, souhrn a platba vpravo"
+
+msgid "One column everywhere"
+msgstr "Všude jeden sloupec"
+
+msgid "The order summary stays in view while scrolling (two columns)"
+msgstr "Souhrn objednávky zůstává při posouvání vidět (dva sloupce)"
+
+msgid "On phones it is always one column."
+msgstr "Na telefonech vždy jeden sloupec."
+
+msgid "My Account"
+msgstr "Můj účet"
+
+msgid "The next delivery on the dashboard, delivery dates in the orders, and optionally the whole My Account in your design."
+msgstr "Nejbližší doručení na nástěnce, data doručení v objednávkách a volitelně celý Můj účet ve vašem vzhledu."
+
+msgid "Log in"
+msgstr "Přihlásit se"
+
+msgid "Create an account"
+msgstr "Vytvořit účet"
+
+msgid "Your next pickup"
+msgstr "Vaše nejbližší vyzvednutí"
+
+msgid "Your next delivery"
+msgstr "Vaše nejbližší doručení"
+
+msgid "Change the date"
+msgstr "Změnit termín"
+
+msgid "Order #%s"
+msgstr "Objednávka č. %s"
+
+msgid "Quick links"
+msgstr "Rychlé odkazy"
+
+msgid "Order again"
+msgstr "Objednat znovu"
+
+msgid "Log in without a password"
+msgstr "Přihlásit se bez hesla"
+
+msgid "We'll e-mail you a link. Click it and you are logged in — it works once, for 15 minutes."
+msgstr "Pošleme vám odkaz e-mailem. Klikněte na něj a jste přihlášeni — funguje jednou, 15 minut."
+
+msgid "E-mail address"
+msgstr "E-mailová adresa"
+
+msgid "Send me a login link"
+msgstr "Pošlete mi přihlašovací odkaz"
+
+msgid "Your login link — %s"
+msgstr "Váš přihlašovací odkaz — %s"
+
+msgid "Click the button to log in. The link works once, for 15 minutes."
+msgstr "Klikněte na tlačítko a přihlaste se. Odkaz funguje jednou, 15 minut."
+
+msgid "If you didn't ask for it, just ignore this e-mail."
+msgstr "Pokud jste o něj nežádali, tento e-mail jednoduše ignorujte."
+
+msgid "If an account with this e-mail exists, we have sent a login link to it."
+msgstr "Pokud existuje účet s tímto e-mailem, poslali jsme na něj přihlašovací odkaz."
+
+msgid "This login link has expired or was already used. Ask for a new one."
+msgstr "Tento přihlašovací odkaz vypršel nebo už byl použit. Požádejte o nový."
+
+msgid "My Account in the same design as the delivery box and the checkout (colours and corners from the Appearance and Checkout design tabs). The next delivery, the delivery column and the \"Change the date\" buttons are always shown."
+msgstr "Můj účet ve stejném vzhledu jako blok doručení a pokladna (barvy a rohy z karet Vzhled a Vzhled pokladny). Nejbližší doručení, sloupec doručení a tlačítka „Změnit termín“ se zobrazují vždy."
+
+msgid "Design"
+msgstr "Vzhled"
+
+msgid "Style My Account"
+msgstr "Upravit vzhled Můj účet"
+
+msgid "Login and registration as tabs on a card, a menu with icons, orders as cards, product photos on the order page, neat forms."
+msgstr "Přihlášení a registrace jako karty, menu s ikonami, objednávky jako karty, fotky produktů na stránce objednávky, úhledné formuláře."
+
+msgid "Menu on phones"
+msgstr "Menu na telefonech"
+
+msgid "Tabs at the top (scroll sideways)"
+msgstr "Karty nahoře (posun do strany)"
+
+msgid "Bar at the bottom of the screen"
+msgstr "Lišta dole na obrazovce"
+
+msgid "Login by e-mail link"
+msgstr "Přihlášení odkazem z e-mailu"
+
+msgid "Customers can log in with a link sent to their e-mail, without a password"
+msgstr "Zákazníci se mohou přihlásit odkazem zaslaným na e-mail, bez hesla"
+
+msgid "The link works once, for 15 minutes. Not for shop staff (they log in with a password). At most 5 requests per hour from one visitor."
+msgstr "Odkaz funguje jednou, 15 minut. Ne pro obsluhu obchodu (přihlašuje se heslem). Nejvýše 5 žádostí za hodinu od jednoho návštěvníka."
+
+msgid "Menu items"
+msgstr "Položky menu"
+
+msgid "Untick to hide an item, type a new name to rename it. Empty name = the standard one."
+msgstr "Odškrtněte pro skrytí položky, napište nový název pro přejmenování. Prázdné = standardní název."
+
+msgid "Show"
+msgstr "Zobrazit"
+
+msgid "Standard name"
+msgstr "Standardní název"
+
+msgid "Your name"
+msgstr "Váš název"
+
+msgid "hours before the delivery starts"
+msgstr "hodin před začátkem doručení"
+
+msgid "24 = until the same time the day before: a delivery tomorrow at 10:00 can be changed until 10:00 today."
+msgstr "24 = do stejné hodiny předchozího dne: doručení zítra v 10:00 lze změnit do dnešních 10:00."
+
+msgid "The customer can pick only free dates and times — the same limits as at checkout."
+msgstr "Zákazník může vybrat jen volné termíny a časy — stejné limity jako v pokladně."
+
+msgid "Product photos"
+msgstr "Fotky produktů"
+
+msgid "Show photos of the ordered products"
+msgstr "Zobrazovat fotky objednaných produktů"
+
+msgid "On the order page in My Account, on the thank-you page and in the e-mails to the customer."
+msgstr "Na stránce objednávky v Můj účet, na děkovné stránce a v e-mailech zákazníkovi."
+
+msgid "Delivery zone and km"
+msgstr "Zóna doručení a km"
+
+msgid "Customers can also pick up the order themselves (free)"
+msgstr "Zákazníci si mohou objednávku také vyzvednout sami (zdarma)"
+
+msgid "Customers see it on the pickup button and in their e-mail."
+msgstr "Zákazníci ji vidí na tlačítku odběru a v e-mailu."
+
+msgid "Days off, step, limits and texts of pickup: Settings → Pickup."
+msgstr "Volné dny, krok, limity a texty odběru: Nastavení → Osobní odběr."
+
+msgid "Inside your zone (e.g. your city) the delivery costs the table price. Outside, the road distance is added: km × price per km. Too far away, customers see \"please contact us\"."
+msgstr "Ve vaší zóně (např. vašem městě) stojí doručení cenu z ceníku. Mimo ni se připočítá vzdálenost po silnici: km × cena za km. Příliš daleko zákazníci uvidí „kontaktujte nás“."
+
+msgid "Saved zones: %s"
+msgstr "Uložené zóny: %s"
+
+msgid "No zone yet."
+msgstr "Zatím žádná zóna."
+
+msgid "Set the zone on the map"
+msgstr "Nastavit zónu na mapě"
+
+msgid "Price per km outside the zone (%s)"
+msgstr "Cena za km mimo zónu (%s)"
+
+msgid "Further than this, delivery can't be ordered online. 0 = no maximum."
+msgstr "Dál už doručení nelze objednat online. 0 = bez maxima."
+
+msgid "Needed to measure km. Without it only the city name is checked. A step-by-step guide and a \"Check the key\" button are in Settings → Delivery zone."
+msgstr "Potřebný k měření km. Bez něj se kontroluje jen název města. Návod krok za krokem a tlačítko „Ověřit klíč“ jsou v Nastavení → Zóna doručení."
+
+msgid "Style the whole checkout in the same design (fields, summary, payment, order button)"
+msgstr "Upravit celou pokladnu ve stejném vzhledu (pole, souhrn, platba, tlačítko objednávky)"
+
+msgid "Style My Account in the same design (login, orders as cards, menu with icons)"
+msgstr "Upravit Můj účet ve stejném vzhledu (přihlášení, objednávky jako karty, menu s ikonami)"
+
+msgid "Pickup address is filled in"
+msgstr "Adresa odběru je vyplněna"
+
+msgid "Fill in the address"
+msgstr "Vyplnit adresu"
+
+msgid "A delivery zone is saved (otherwise km are not counted)"
+msgstr "Zóna doručení je uložena (jinak se km nepočítají)"
+
+msgid "Google API key for measuring km"
+msgstr "Klíč Google API pro měření km"
+
+msgid "Add the key"
+msgstr "Přidat klíč"
+
+msgid "e.g. 1 Main Street, City"
+msgstr "např. Hlavní 1, Město"
+
+msgid "City, e.g. Berlin"
+msgstr "Město, např. Praha"
+
+msgid "e.g. 1 Main Street, 00-000 City, Country"
+msgstr "např. Hlavní 1, 000 00 Město, Země"
+
+msgid "The photo is too big (max %d MB). Please choose a smaller one."
+msgstr "Fotka je příliš velká (max. %d MB). Vyberte menší."
+
+msgid "Choose photo"
+msgstr "Vybrat fotku"
+
+msgid "Change photo"
+msgstr "Změnit fotku"
+
+msgid "Occasion"
+msgstr "Příležitost"
+
+msgid "Birthday\nWedding\nBaby shower\nChristening\nOther"
+msgstr "Narozeniny\nSvatba\nBaby shower\nKřtiny\nJiné"
+
+msgid "Text on the balloons"
+msgstr "Nápis na balóncích"
+
+msgid "E.g. \"Happy birthday, Anna!\""
+msgstr "Např. „Všechno nejlepší, Anno!“"
+
+msgid "E.g. pink, gold, white"
+msgstr "Např. růžová, zlatá, bílá"
+
+msgid "Contact on site (name and phone)"
+msgstr "Kontakt na místě (jméno a telefon)"
+
+msgid "Who will receive the delivery?"
+msgstr "Kdo převezme doručení?"
+
+msgid "Floor / lift"
+msgstr "Patro / výtah"
+
+msgid "Ground floor or lift | 0\nUpper floor without lift | 20"
+msgstr "Přízemí nebo výtah | 0\nPatro bez výtahu | 20"
+
+msgid "When does the party start?"
+msgstr "Kdy začíná oslava?"
+
+msgid "Decoration example (photo)"
+msgstr "Ukázka dekorace (fotka)"
+
+msgid "Have an inspiration? Add a photo."
+msgstr "Máte inspiraci? Přidejte fotku."
+
+msgid "Hello! Delivery on {date}, {time} to: {address}.\nDelivery cost: {total} ({breakdown}).\nKind regards!"
+msgstr "Dobrý den! Doručení {date}, {time} na adresu: {address}.\nCena doručení: {total} ({breakdown}).\nS pozdravem!"
+
+msgid "Settings, delivery zones and the delivery dates of your orders were moved from \"Delivery & Event Date Calendar\". The old plugin is switched off and can be deleted."
+msgstr "Nastavení, zóny doručení a termíny doručení vašich objednávek byly přeneseny z „Delivery & Event Date Calendar“. Starý plugin je vypnutý a lze ho smazat."
+
+msgid "Plugins"
+msgstr "Pluginy"
+
+msgid "OK, hide this"
+msgstr "OK, skrýt"
+
+msgid "Candy pink"
+msgstr "Bonbónová růžová"
+
+msgid "Special date"
+msgstr "Zvláštní datum"
+
+msgid "Special dates"
+msgstr "Zvláštní data"
+
+msgid "Busy days like Valentine's Day or Mother's Day: an extra delivery price and your own limit of deliveries for that day. Customers see the day marked in the calendar and the price with the extra."
+msgstr "Rušné dny jako Valentýn nebo Den matek: příplatek za doručení a vlastní limit doručení pro ten den. Zákazníci vidí den označený v kalendáři a cenu s příplatkem."
+
+msgid "Every year"
+msgstr "Každý rok"
+
+msgid "Name (shown to customers)"
+msgstr "Název (vidí zákazníci)"
+
+msgid "Extra price (%s)"
+msgstr "Příplatek (%s)"
+
+msgid "Deliveries that day"
+msgstr "Doručení v ten den"
+
+msgid "e.g. Valentine's Day"
+msgstr "např. Valentýn"
+
+msgid "Name"
+msgstr "Název"
+
+msgid "Extra price"
+msgstr "Příplatek"
+
+msgid "as usual"
+msgstr "jako obvykle"
+
+msgid "To remove a date, clear its date field and save. Three empty rows are added after each save. Empty \"deliveries that day\" = the usual daily limit. To close a day completely, block it in the calendar."
+msgstr "Datum odstraníte vymazáním jeho pole a uložením. Po každém uložení přibydou tři prázdné řádky. Prázdné „Doručení v ten den“ = obvyklý denní limit. Chcete-li den úplně zavřít, zablokujte ho v kalendáři."
+
+msgid "Pickup time, own opening hours, limits, days off and texts."
+msgstr "Čas vyzvednutí, vlastní otevírací doba, limity, volné dny a texty."
+
+msgid "An extra delivery price and an own daily limit on days like Valentine's Day."
+msgstr "Příplatek za doručení a vlastní denní limit ve dnech jako Valentýn."
+
+msgid "Express delivery"
+msgstr "Expresní doručení"
+
+msgid "\"As soon as possible\" delivery today and extra prices for same-day and next-day delivery."
+msgstr "Doručení „Co nejdříve“ dnes a příplatky za doručení týž a následující den."
+
+msgid "Google Calendar (live)"
+msgstr "Kalendář Google (živě)"
+
+msgid "Orders appear in your Google Calendar within a minute and follow their changes."
+msgstr "Objednávky se do minuty objeví ve vašem Kalendáři Google a sledují své změny."
+
+msgid "After the order"
+msgstr "Po objednávce"
+
+msgid "Orders marked as completed after delivery, \"your order is ready\" e-mail and a review request."
+msgstr "Objednávky po doručení označené jako vyřízené, e-mail „objednávka je připravena“ a žádost o recenzi."
+
+msgid "As soon as possible"
+msgstr "Co nejdříve"
+
+msgid "Delivered within {hours} hours"
+msgstr "Doručení do {hours} hodin"
+
+msgid "Same-day delivery"
+msgstr "Doručení týž den"
+
+msgid "Next-day delivery"
+msgstr "Doručení následující den"
+
+msgid "Today by %s"
+msgstr "Dnes do %s"
+
+msgid "Express"
+msgstr "Expres"
+
+msgid "Offer \"As soon as possible\" for today, as the first kind of delivery"
+msgstr "Nabízet „Co nejdříve“ pro dnešek jako první druh doručení"
+
+msgid "Delivered within"
+msgstr "Doručení do"
+
+msgid "hours"
+msgstr "hodin"
+
+msgid "can be ordered from"
+msgstr "lze objednat od"
+
+msgid "until"
+msgstr "do"
+
+msgid "Price (%s)"
+msgstr "Cena (%s)"
+
+msgid "Text under the name"
+msgstr "Text pod názvem"
+
+msgid "The order is saved as the window it covers (e.g. 14:15–17:15) and counts against the daily limit and that time window. {hours} = the number of hours."
+msgstr "Objednávka se uloží jako okno, které pokrývá (např. 14:15–17:15), a počítá se do denního limitu i do toho okna. {hours} = počet hodin."
+
+msgid "Extra for urgent delivery"
+msgstr "Příplatek za spěšné doručení"
+
+msgid "Same day (%s)"
+msgstr "Týž den (%s)"
+
+msgid "Next day (%s)"
+msgstr "Následující den (%s)"
+
+msgid "Added to the delivery price for orders for today or tomorrow; the kinds of delivery show the price with it. 0 = none."
+msgstr "Přičítá se k ceně doručení u objednávek na dnes nebo zítra; druhy doručení ukazují cenu s ním. 0 = žádný."
+
+msgid "closed: %s"
+msgstr "zavřeno: %s"
+
+msgid "Please choose a pickup point."
+msgstr "Vyberte výdejní místo."
+
+msgid "Branch"
+msgstr "Pobočka"
+
+msgid "Pickup points"
+msgstr "Výdejní místa"
+
+msgid "Coordinates (optional)"
+msgstr "Souřadnice (nepovinné)"
+
+msgid "e.g. Shop in the centre"
+msgstr "např. Prodejna v centru"
+
+msgid "Open from"
+msgstr "Otevřeno od"
+
+msgid "Open until"
+msgstr "Otevřeno do"
+
+msgid "Delivery:"
+msgstr "Doručení:"
+
+msgid "Delivery from"
+msgstr "Doručení od"
+
+msgid "Delivery until"
+msgstr "Doručení do"
+
+msgid "Own days off"
+msgstr "Vlastní volné dny"
+
+msgid "This point has its own days off:"
+msgstr "Toto místo má vlastní volné dny:"
+
+msgid "Coordinates"
+msgstr "Souřadnice"
+
+msgid "Points are branches (e.g. in different cities): the customer chooses the point first, then delivery or pickup. Each branch delivers within its own delivery hours and has its own limits."
+msgstr "Místa jsou pobočky (např. v různých městech): zákazník nejdřív vybere místo, pak doručení nebo vyzvednutí. Každá pobočka doručuje ve svých hodinách doručení a má vlastní limity."
+
+msgid "Leave empty for one pickup place (the address above). With two or more points the customer chooses one; each point has its own limits. Coordinates put the nearest point first: in Google Maps right-click the place and click the numbers to copy them. To remove a point, clear its name. Empty opening hours = the common pickup hours below; days off likewise unless the point has its own. One empty row is added after each save."
+msgstr "Nechte prázdné pro jedno výdejní místo (adresa výše). Při dvou a více místech si zákazník jedno vybere; každé místo má vlastní limity. Souřadnice dají nejbližší místo na začátek: v Mapách Google klikněte na místo pravým tlačítkem a kliknutím na čísla je zkopírujete. Místo odstraníte vymazáním jeho názvu. Prázdná otevírací doba = společné hodiny výdeje níže; volné dny také, pokud místo nemá vlastní. Po každém uložení přibude jeden prázdný řádek."
+
+msgid "Please note: changing the date does not change the price, and we do not refund the difference — e.g. when you move a night delivery to regular hours or a Sunday delivery to Monday."
+msgstr "Upozornění: změna data nemění cenu a rozdíl nevracíme — např. když přesunete noční doručení na běžné hodiny nebo nedělní na pondělí."
+
+msgid "I have read this and agree"
+msgstr "Přečetl/a jsem a souhlasím"
+
+msgid "Please confirm that you have read the note about changing the date."
+msgstr "Potvrďte, že jste si přečetli upozornění ke změně data."
+
+msgid "Note when changing the date"
+msgstr "Upozornění při změně data"
+
+msgid "Show this note above the calendar"
+msgstr "Zobrazit toto upozornění nad kalendářem"
+
+msgid "The customer must tick \"I have read this and agree\" before saving the new date"
+msgstr "Zákazník musí před uložením nového data zaškrtnout „Přečetl/a jsem a souhlasím“"
+
+msgid "E.g. about refunds, prices or deposits. Write it in your own words."
+msgstr "Např. o vracení peněz, cenách nebo zálohách. Napište to vlastními slovy."
+
+msgid "The service account key is missing."
+msgstr "Chybí klíč servisního účtu."
+
+msgid "The private key in the JSON file could not be used."
+msgstr "Soukromý klíč ze souboru JSON nelze použít."
+
+msgid "Pickup #%1$s – %2$s"
+msgstr "Vyzvednutí č. %1$s – %2$s"
+
+msgid "Delivery #%1$s – %2$s"
+msgstr "Doručení č. %1$s – %2$s"
+
+msgid "This is not a service account JSON key. Download the key again (Keys → Add key → JSON)."
+msgstr "Toto není klíč JSON servisního účtu. Stáhněte klíč znovu (Klíče → Přidat klíč → JSON)."
+
+msgid "Upcoming orders are being sent to Google Calendar in the background (about a minute)."
+msgstr "Nadcházející objednávky se na pozadí odesílají do Kalendáře Google (asi minutu)."
+
+msgid "Is the calendar shared with the service account (\"Make changes to events\") and the Calendar ID right?"
+msgstr "Je kalendář sdílený se servisním účtem („Provádět změny událostí“) a je ID kalendáře správné?"
+
+msgid "Connected: Dayslot can write to this calendar."
+msgstr "Připojeno: Dayslot může zapisovat do tohoto kalendáře."
+
+msgid "Every order with a delivery date appears in your Google Calendar within about a minute and follows its changes: a new date or time moves the event, a cancelled order removes it. (The link above works with Google too, but Google refreshes it only every few hours.)"
+msgstr "Každá objednávka s datem doručení se asi do minuty objeví ve vašem Kalendáři Google a sleduje své změny: nové datum nebo čas událost přesune, zrušená objednávka ji smaže. (Odkaz výše funguje s Googlem také, ale Google ho obnovuje jen jednou za několik hodin.)"
+
+msgid "Last problem (%1$s): %2$s. Dayslot tries again every hour."
+msgstr "Poslední problém (%1$s): %2$s. Dayslot to zkouší znovu každou hodinu."
+
+msgid "Send orders to Google Calendar"
+msgstr "Odesílat objednávky do Kalendáře Google"
+
+msgid "Service account key (JSON)"
+msgstr "Klíč servisního účtu (JSON)"
+
+msgid "Saved: %s"
+msgstr "Uloženo: %s"
+
+msgid "Remove the key"
+msgstr "Odstranit klíč"
+
+msgid "Paste the whole content of the JSON file. It is stored in your database only and never shown again."
+msgstr "Vložte celý obsah souboru JSON. Ukládá se jen ve vaší databázi a už se nikdy nezobrazí."
+
+msgid "Calendar ID"
+msgstr "ID kalendáře"
+
+msgid "After saving, send all upcoming orders"
+msgstr "Po uložení odeslat všechny nadcházející objednávky"
+
+msgid "Test the connection"
+msgstr "Otestovat připojení"
+
+msgid "How to connect (about 10 minutes, once)"
+msgstr "Jak připojit (asi 10 minut, jednou)"
+
+msgid "Open console.cloud.google.com, create a project (any name) and in \"APIs & Services → Library\" switch on \"Google Calendar API\"."
+msgstr "Otevřete console.cloud.google.com, vytvořte projekt (libovolný název) a v „Rozhraní API a služby → Knihovna“ zapněte „Google Calendar API“."
+
+msgid "In \"IAM & Admin → Service accounts\" create a service account (no roles needed). Open it, \"Keys → Add key → Create new key → JSON\": a file is downloaded."
+msgstr "V „IAM a administrátor → Servisní účty“ vytvořte servisní účet (role nejsou potřeba). Otevřete ho, „Klíče → Přidat klíč → Vytvořit nový klíč → JSON“: stáhne se soubor."
+
+msgid "Paste the content of that file above."
+msgstr "Vložte obsah toho souboru výše."
+
+msgid "In Google Calendar open the calendar's \"Settings and sharing\", in \"Share with specific people\" add the service account e-mail (…@….iam.gserviceaccount.com) with \"Make changes to events\"."
+msgstr "V Kalendáři Google otevřete „Nastavení a sdílení“ kalendáře a v „Sdílet s konkrétními lidmi“ přidejte e-mail servisního účtu (…@….iam.gserviceaccount.com) s oprávněním „Provádět změny událostí“."
+
+msgid "Copy the \"Calendar ID\" from the same page (for your main calendar it is your Gmail address) into the field above, tick the boxes and save. Then click \"Test the connection\"."
+msgstr "Zkopírujte „ID kalendáře“ ze stejné stránky (u hlavního kalendáře je to vaše adresa Gmail) do pole výše, zaškrtněte políčka a uložte. Pak klikněte na „Otestovat připojení“."
+
+msgid "Your order #{order} is ready"
+msgstr "Vaše objednávka č. {order} je připravena"
+
+msgid "Hi {name},\n\nyour order is ready. {when}\n\nSee you soon!"
+msgstr "Dobrý den, {name},\n\nvaše objednávka je připravena. {when}\n\nBrzy na viděnou!"
+
+msgid "Hi {name},\n\nyour order is ready to pick up at {place}. {when}\n\nSee you soon!"
+msgstr "Dobrý den, {name},\n\nvaše objednávka je připravena k vyzvednutí: {place}. {when}\n\nBrzy na viděnou!"
+
+msgid "How did we do?"
+msgstr "Jak jsme si vedli?"
+
+msgid "Hi {name},\n\nthank you for your order #{order}. We hope everything was just right!\nWould you leave us a short review? It helps us a lot."
+msgstr "Dobrý den, {name},\n\nděkujeme za objednávku č. {order}. Doufáme, že bylo vše v pořádku!\nNechali byste nám krátkou recenzi? Moc nám to pomůže."
+
+msgid "Leave a review"
+msgstr "Napsat recenzi"
+
+msgid "Delivery time is over: marked as completed by Dayslot."
+msgstr "Čas doručení uplynul: Dayslot označil jako vyřízené."
+
+msgid "Pickup: %s."
+msgstr "Vyzvednutí: %s."
+
+msgid "Delivery: %s."
+msgstr "Doručení: %s."
+
+msgid "\"Your order is ready\" e-mail sent to the customer."
+msgstr "Zákazníkovi odeslán e-mail „Objednávka je připravena“."
+
+msgid "Review request sent to the customer."
+msgstr "Zákazníkovi odeslána žádost o recenzi."
+
+msgid "Send \"Your order is ready\" e-mail"
+msgstr "Odeslat e-mail „Objednávka je připravena“"
+
+msgid "\"Your order is ready\" e-mails sent: %d"
+msgstr "Odeslané e-maily „Objednávka je připravena“: %d"
+
+msgid "The e-mail could not be sent."
+msgstr "E-mail se nepodařilo odeslat."
+
+msgid "Send \"order is ready\""
+msgstr "Odeslat „objednávka připravena“"
+
+msgid "Order status"
+msgstr "Stav objednávky"
+
+msgid "Mark orders \"Processing\" as \"Completed\" by themselves"
+msgstr "Objednávky „Zpracovává se“ samy označit jako „Vyřízeno“"
+
+msgid "after the end of the delivery or pickup time +"
+msgstr "po skončení času doručení nebo vyzvednutí +"
+
+msgid "WooCommerce then sends the customer its usual \"order completed\" e-mail. Checked every hour."
+msgstr "WooCommerce pak zákazníkovi pošle svůj obvyklý e-mail „objednávka vyřízena“. Kontroluje se každou hodinu."
+
+msgid "\"Your order is ready\" e-mail"
+msgstr "E-mail „Objednávka je připravena“"
+
+msgid "Sent when you click it: on the order (Order actions), for many orders at once on the orders list (Bulk actions), or on the order card in the delivery calendar."
+msgstr "Odešle se po kliknutí: v objednávce (Akce objednávky), pro více objednávek najednou v seznamu objednávek (Hromadné akce) nebo na kartě objednávky v kalendáři doručení."
+
+msgid "Subject"
+msgstr "Předmět"
+
+msgid "Text for delivery"
+msgstr "Text pro doručení"
+
+msgid "Text for pickup"
+msgstr "Text pro vyzvednutí"
+
+msgid "Review request"
+msgstr "Žádost o recenzi"
+
+msgid "Ask for a review"
+msgstr "Požádat o recenzi"
+
+msgid "days after the delivery (completed orders, after 10:00)"
+msgstr "dní po doručení (vyřízené objednávky, po 10:00)"
+
+msgid "Review link"
+msgstr "Odkaz na recenzi"
+
+msgid "E.g. your Google reviews link. Empty = the reviews of the first product in the order."
+msgstr "Např. váš odkaz na recenze Google. Prázdné = recenze prvního produktu v objednávce."
+
+msgid "Button"
+msgstr "Tlačítko"
+
+msgid "In the texts: {name} = first name, {order} = order number, {when} = date and time, {place} = pickup point, {shop} = shop name."
+msgstr "V textech: {name} = jméno, {order} = číslo objednávky, {when} = datum a čas, {place} = výdejní místo, {shop} = název obchodu."
+
+msgid "pickup points: %d"
+msgstr "výdejní místa: %d"
+
+msgid "Pickup is free. The customer chooses the day; you are open on the same days as for delivery."
+msgstr "Vyzvednutí je zdarma. Zákazník vybere den; máte otevřeno ve stejné dny jako pro doručení."
+
+msgid "The customer chooses the pickup time, e.g. every 15 minutes."
+msgstr "Zákazník vybere čas vyzvednutí, např. každých 15 minut."
+
+msgid "Own opening hours and days off for pickup."
+msgstr "Vlastní otevírací doba a volné dny pro vyzvednutí."
+
+msgid "Limits: pickups per day and at the same time."
+msgstr "Limity: vyzvednutí za den a ve stejný čas."
+
+msgid "Own texts on the pickup button and in the steps."
+msgstr "Vlastní texty na tlačítku vyzvednutí a v krocích."
+
+msgid "Free delivery from (%s)"
+msgstr "Doprava zdarma od (%s)"
+
+msgid "Orders with products worth at least this get free delivery (shown to customers under \"Delivery\"). 0 = off."
+msgstr "Objednávky se zbožím alespoň v této hodnotě mají dopravu zdarma (zákazníci to vidí u „Doručení“). 0 = vypnuto."
+
+msgid "Small orders"
+msgstr "Malé objednávky"
+
+msgid "Below (%s)"
+msgstr "Pod (%s)"
+
+msgid "add to delivery (%s)"
+msgstr "připočíst k doručení (%s)"
+
+msgid "An extra delivery charge for orders with products worth less than this. 0 = off."
+msgstr "Příplatek za doručení u objednávek se zbožím pod touto hodnotou. 0 = vypnuto."
+
+msgid "Booked times"
+msgstr "Obsazené časy"
+
+msgid "Show them greyed out (\"full\")"
+msgstr "Zobrazit šedě („plno“)"
+
+msgid "Hide them"
+msgstr "Skrýt je"
+
+msgid "Hide them and show a message with the booked times"
+msgstr "Skrýt je a zobrazit zprávu s obsazenými časy"
+
+msgid "Message about booked times"
+msgstr "Zpráva o obsazených časech"
+
+msgid "An exact time inside a full time window counts as booked too (e.g. two orders for 10–12 with a limit of 2 close 10:00–11:45). {times} = the booked times. Add your phone number, e.g. \"Call us: 600 100 200\"."
+msgstr "Přesný čas uvnitř plného okna se také počítá jako obsazený (např. dvě objednávky na 10–12 při limitu 2 zavřou 10:00–11:45). {times} = obsazené časy. Přidejte své telefonní číslo, např. „Zavolejte: 600 100 200“."
+
+msgid "Date outside the checkout"
+msgstr "Datum mimo pokladnu"
+
+msgid "In the cart: the chosen date and time, or the first free date"
+msgstr "V košíku: zvolené datum a čas, nebo první volný termín"
+
+msgid "On product pages: the first free date, under the price"
+msgstr "Na stránkách produktů: první volný termín, pod cenou"
+
+msgid "\"Add to calendar\" for customers (Google, Apple, Outlook): on the thank-you page, in My Account and in e-mails"
+msgstr "„Přidat do kalendáře“ pro zákazníky (Google, Apple, Outlook): na děkovací stránce, v Mém účtu a v e-mailech"
+
+msgid "Text before a date is chosen"
+msgstr "Text před výběrem data"
+
+msgid "Text when a date is chosen"
+msgstr "Text po výběru data"
+
+msgid "{date} = the date. Preparation days of the products are taken into account. You can also put the first free date anywhere with the shortcode"
+msgstr "{date} = datum. Započítávají se dny přípravy produktů. První volný termín můžete také vložit kamkoli pomocí shortcodu"
+
+msgid "The product page line costs one small database query; leave it off if speed matters most."
+msgstr "Řádek na stránce produktu stojí jeden malý dotaz do databáze; nechte ho vypnutý, pokud je nejdůležitější rychlost."
+
+msgid "Match my checkout"
+msgstr "Přizpůsobit mé pokladně"
+
+msgid "Take the colours, corners and font from my checkout's own fields and order button"
+msgstr "Převzít barvy, rohy a písmo z polí a tlačítka objednávky mé pokladny"
+
+msgid "For FunnelKit, CartFlows, Elementor and other checkout designs: the picker looks like the rest of the form. Colours and corners you set below stay as you set them. The preview here can't show it — check your checkout page."
+msgstr "Pro FunnelKit, CartFlows, Elementor a jiné vzhledy pokladny: výběr vypadá jako zbytek formuláře. Barvy a rohy nastavené níže zůstanou, jak je nastavíte. Náhled zde to ukázat nemůže — podívejte se na stránku pokladny."
+
+msgid "Dates"
+msgstr "Data"
+
+msgid "Drop-down list of free dates"
+msgstr "Rozbalovací seznam volných termínů"
+
+msgid "Free delivery from %s"
+msgstr "Doprava zdarma od %s"
+
+msgid "Order under %s"
+msgstr "Objednávka pod %s"
+
+msgid "free from %s"
+msgstr "zdarma od %s"
+
+msgid "— choose a date —"
+msgstr "— vyberte datum —"
+
+msgid "Pickup point"
+msgstr "Výdejní místo"
+
+msgid "Show the nearest to me first"
+msgstr "Zobrazit nejdřív nejbližší"
+
+msgid "Delivery possible from {date}"
+msgstr "Doručení možné od {date}"
+
+msgid "Your delivery: {date}"
+msgstr "Vaše doručení: {date}"
+
+msgid "today"
+msgstr "dnes"
+
+msgid "tomorrow"
+msgstr "zítra"
+
+msgid "Try Pro free for 14 days"
+msgstr "Vyzkoušejte Pro zdarma na 14 dní"
+
+msgid "See Pro plans"
+msgstr "Zobrazit plány Pro"
+
+msgid "No card needed for the trial. When a license ends, Pro keeps working; only updates stop."
+msgstr "Pro zkušební verzi není potřeba karta. Když licence skončí, Pro dál funguje; přestanou jen aktualizace."
+
+msgid "Days like Valentine's Day or Mother's Day: an extra delivery price and your own limit of deliveries."
+msgstr "Dny jako Valentýn nebo Den matek: příplatek za doručení a vlastní limit doručení."
+
+msgid "Marked in the checkout calendar and in your calendar; can repeat every year."
+msgstr "Označené v kalendáři pokladny i ve vašem kalendáři; mohou se opakovat každý rok."
+
+msgid "Orders marked as completed by themselves after the delivery time."
+msgstr "Objednávky se po čase doručení samy označí jako vyřízené."
+
+msgid "\"Your order is ready\" e-mail with one click, and a review request a day after delivery."
+msgstr "E-mail „Objednávka je připravena“ jedním kliknutím a žádost o recenzi den po doručení."
+
+msgid "\"As soon as possible\" delivery today, within the hours you choose and at its own price."
+msgstr "Doručení „Co nejdříve“ dnes, v hodinách, které zvolíte, a za vlastní cenu."
+
+msgid "Extra prices for same-day and next-day delivery."
+msgstr "Příplatky za doručení týž a následující den."
+
+msgid "Delivery zones for any city: city border from the map, your own drawn zone or a radius around the shop."
+msgstr "Zóny doručení pro jakékoli město: hranice města z mapy, vlastní nakreslená zóna nebo okruh kolem obchodu."
+
+msgid "Outside the zone the road distance is added: km × your price per km. Too far → \"please contact us\"."
+msgstr "Mimo zónu se připočte vzdálenost po silnici: km × vaše cena za km. Příliš daleko → „kontaktujte nás“."
+
+msgid "Delivery cost calculator for phone orders, with the route on a map."
+msgstr "Kalkulačka ceny doručení pro telefonické objednávky, s trasou na mapě."
+
+msgid "Order cut-off times (e.g. same-day delivery only until 12:00)."
+msgstr "Uzávěrky objednávek (např. doručení týž den jen do 12:00)."
+
+msgid "Extra preparation days for chosen product categories."
+msgstr "Další dny přípravy pro vybrané kategorie produktů."
+
+msgid "Your own checkout fields: text, list, checkbox, phone, time, photo upload."
+msgstr "Vlastní pole v pokladně: text, seznam, zaškrtávací pole, telefon, čas, nahrání fotky."
+
+msgid "Required or optional, shown for delivery or pickup, for chosen categories, with an extra price."
+msgstr "Povinná nebo nepovinná, zobrazená pro doručení nebo vyzvednutí, pro vybrané kategorie, s příplatkem."
+
+msgid "The whole checkout in the same design as the delivery box: fields, summary, payment and the order button."
+msgstr "Celá pokladna ve stejném vzhledu jako box doručení: pole, souhrn, platba a tlačítko objednávky."
+
+msgid "A ready one-click checkout page."
+msgstr "Hotová stránka pokladny jedním kliknutím."
+
+msgid "Customers change the delivery date themselves in My Account (once, until the time you set)."
+msgstr "Zákazníci si sami změní datum doručení v Mém účtu (jednou, do vámi nastaveného času)."
+
+msgid "Reminder e-mails before the delivery and a daily plan for you."
+msgstr "Připomínky e-mailem před doručením a denní plán pro vás."
+
+msgid "My Account in the same design: next delivery at the top, orders as cards, \"Order again\", login by e-mail link."
+msgstr "Můj účet ve stejném vzhledu: nejbližší doručení nahoře, objednávky jako karty, „Objednat znovu“, přihlášení odkazem z e-mailu."
+
+msgid "Show free days on product pages or any page with a shortcode."
+msgstr "Zobrazit volné dny na stránkách produktů nebo jakékoli stránce pomocí shortcodu."
+
+msgid "Already booked: {times}. Want delivery at that time? Please contact us."
+msgstr "Již obsazeno: {times}. Chcete doručení v tu dobu? Kontaktujte nás."
+
+msgid "Pickup: %s"
+msgstr "Vyzvednutí: %s"
+
+msgid "Delivery: %s"
+msgstr "Doručení: %s"
+
+msgid "Add to calendar:"
+msgstr "Přidat do kalendáře:"
+
+msgid "Apple / Outlook (.ics)"
+msgstr "Apple / Outlook (.ics)"
+
+msgid "Delivery or pickup"
+msgstr "Doručení nebo vyzvednutí"
+
+msgid "All statuses"
+msgstr "Všechny stavy"
+
+msgid "All products"
+msgstr "Všechny produkty"
+
+msgid "Login link (My Account)"
+msgstr "Odkaz pro přihlášení (Můj účet)"
+
+msgid "Your login link — {shop}"
+msgstr "Váš odkaz pro přihlášení — {shop}"
+
+msgid "Click the button to log in. The link works once, for 15 minutes.\n\n{button}\n\nIf you didn't ask for it, just ignore this e-mail."
+msgstr "Klikněte na tlačítko a přihlaste se. Odkaz funguje jednou, 15 minut.\n\n{button}\n\nPokud jste o něj nežádali, tento e-mail prostě ignorujte."
+
+msgid "{button} = the login button (required)."
+msgstr "{button} = tlačítko přihlášení (povinné)."
+
+msgid "Reminder before the delivery"
+msgstr "Připomínka před doručením"
+
+msgid "[{shop}] Reminder about order #{order}"
+msgstr "[{shop}] Připomínka objednávky č. {order}"
+
+msgid "Hi {name},\n\na quick reminder about the delivery of your order:\n\n{details}\n\nIf anything has changed, just reply to this email."
+msgstr "Dobrý den, {name},\n\nkrátká připomínka doručení vaší objednávky:\n\n{details}\n\nPokud se něco změnilo, stačí odpovědět na tento e-mail."
+
+msgid "Reminder before the pickup"
+msgstr "Připomínka před vyzvednutím"
+
+msgid "Hi {name},\n\na quick reminder about picking up your order:\n\n{details}\n\nIf anything has changed, just reply to this email."
+msgstr "Dobrý den, {name},\n\nkrátká připomínka vyzvednutí vaší objednávky:\n\n{details}\n\nPokud se něco změnilo, stačí odpovědět na tento e-mail."
+
+msgid "A customer changed the date"
+msgstr "Zákazník změnil datum"
+
+msgid "Order #{order}: delivery date changed by the customer"
+msgstr "Objednávka č. {order}: zákazník změnil datum doručení"
+
+msgid "Delivery date changed"
+msgstr "Datum doručení změněno"
+
+msgid "{before} → {after}\n\n{button}"
+msgstr "{before} → {after}\n\n{button}"
+
+msgid "{before} = the old date, {after} = the new date, {button} = button to open the order."
+msgstr "{before} = staré datum, {after} = nové datum, {button} = tlačítko pro otevření objednávky."
+
+msgid "\"Your order is ready\" (delivery)"
+msgstr "„Objednávka je připravena“ (doručení)"
+
+msgid "\"Your order is ready\" (pickup)"
+msgstr "„Objednávka je připravena“ (vyzvednutí)"
+
+msgid "Hi {name},\n\nthank you for your order #{order}. We hope everything was just right!\nWould you leave us a short review? It helps us a lot.\n\n{button}"
+msgstr "Dobrý den, {name},\n\nděkujeme za objednávku č. {order}. Doufáme, že bylo vše v pořádku!\nNechali byste nám krátkou recenzi? Moc nám to pomůže.\n\n{button}"
+
+msgid "{button} = the review button (its text and link are on the \"After the order\" tab)."
+msgstr "{button} = tlačítko recenze (jeho text a odkaz jsou na kartě „Po objednávce“)."
+
+msgid "Subject and text: Settings → E-mails"
+msgstr "Předmět a text: Nastavení → E-maily"
+
+msgid "New delivery date (when you change it)"
+msgstr "Nové datum doručení (když ho změníte)"
+
+msgid "[{shop}] New delivery date for order #{order}"
+msgstr "[{shop}] Nové datum doručení objednávky č. {order}"
+
+msgid "Hi {name},\n\nthe delivery date for your order #{order} has been changed:\n\n{details}\n\nIf this doesn't suit you, just reply to this email."
+msgstr "Dobrý den, {name},\n\ndatum doručení vaší objednávky č. {order} bylo změněno:\n\n{details}\n\nPokud vám to nevyhovuje, stačí odpovědět na tento e-mail."
+
+msgid "E-mails"
+msgstr "E-maily"
+
+msgid "Change the subject, heading and text of every e-mail Dayslot sends. Empty lines make paragraphs. To go back to the original, clear the field and save."
+msgstr "Změňte předmět, nadpis a text každého e-mailu, který Dayslot posílá. Prázdné řádky tvoří odstavce. Pro návrat k originálu pole vymažte a uložte."
+
+msgid "{name} = first name, {order} = order number, {when} = date and time, {place} = pickup point, {shop} = shop name, {details} = the delivery details table. Some e-mails have more, listed under them."
+msgstr "{name} = jméno, {order} = číslo objednávky, {when} = datum a čas, {place} = výdejní místo, {shop} = název obchodu, {details} = tabulka s údaji o doručení. Některé e-maily mají další, uvedené pod nimi."
+
+msgid "to you"
+msgstr "vám"
+
+msgid "to the customer"
+msgstr "zákazníkovi"
+
+msgid "Heading"
+msgstr "Nadpis"
+
+msgid "Delivery details (date, time, address)"
+msgstr "Údaje o doručení (datum, čas, adresa)"
+
+msgid "Products with photos"
+msgstr "Produkty s fotkami"
+
+msgid "Prices and total"
+msgstr "Ceny a součet"
+
+msgid "\"Add to calendar\" links"
+msgstr "Odkazy „Přidat do kalendáře“"
+
+msgid "Shop contact in the footer"
+msgstr "Kontakt na obchod v patičce"
+
+msgid "Classic"
+msgstr "Klasický"
+
+msgid "Bold"
+msgstr "Výrazný"
+
+msgid "Fresh"
+msgstr "Svěží"
+
+msgid "Elegant"
+msgstr "Elegantní"
+
+msgid "Your order"
+msgstr "Vaše objednávka"
+
+msgid "Saturday, 10:00–12:00"
+msgstr "sobota, 10:00–12:00"
+
+msgid "Sunday, 14:00–16:00"
+msgstr "neděle, 14:00–16:00"
+
+msgid "Open"
+msgstr "Otevřít"
+
+msgid "Unknown e-mail."
+msgstr "Neznámý e-mail."
+
+msgid "Test e-mail sent to %s."
+msgstr "Testovací e-mail odeslán na %s."
+
+msgid "Look of all e-mails"
+msgstr "Vzhled všech e-mailů"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid "\"WooCommerce\" = the same look as your other WooCommerce e-mails (WooCommerce → Settings → E-mails)."
+msgstr "„WooCommerce“ = stejný vzhled jako vaše ostatní e-maily WooCommerce (WooCommerce → Nastavení → E-maily)."
+
+msgid "Colour"
+msgstr "Barva"
+
+msgid "Header and buttons. Empty = the colour of the chosen look."
+msgstr "Záhlaví a tlačítka. Prázdné = barva zvoleného vzhledu."
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Address of an image (Media → the image → \"Copy URL\"). Empty = the shop name as text."
+msgstr "Adresa obrázku (Média → obrázek → „Kopírovat URL“). Prázdné = název obchodu jako text."
+
+msgid "Footer"
+msgstr "Patička"
+
+msgid "{shop} = shop name, {address} = the address from WooCommerce → Settings, {site} = your website. Add your phone number."
+msgstr "{shop} = název obchodu, {address} = adresa z WooCommerce → Nastavení, {site} = váš web. Přidejte své telefonní číslo."
+
+msgid "Show in this e-mail:"
+msgstr "Zobrazit v tomto e-mailu:"
+
+msgid "Send a test to me"
+msgstr "Poslat test mně"
+
+msgid "The preview and the test use your newest order with a delivery date and the saved texts: save first to see your changes."
+msgstr "Náhled a test používají vaši nejnovější objednávku s datem doručení a uložené texty: nejdřív uložte, abyste viděli změny."
+
+msgid "E-mail designs and texts"
+msgstr "Vzhled a texty e-mailů"
+
+msgid "Six designs for the e-mails, your colour and logo, own texts and contents of every e-mail."
+msgstr "Šest vzhledů e-mailů, vaše barva a logo, vlastní texty a obsah každého e-mailu."
+
+msgid "Six beautiful designs for every e-mail Dayslot sends, with your colour, logo and footer."
+msgstr "Šest pěkných vzhledů každého e-mailu, který Dayslot posílá, s vaší barvou, logem a patičkou."
+
+msgid "Change the subject, heading and text of every e-mail and choose what it shows: delivery details, products with photos, prices, \"Add to calendar\", contact. Preview and test e-mail."
+msgstr "Změňte předmět, nadpis a text každého e-mailu a vyberte, co ukazuje: údaje o doručení, produkty s fotkami, ceny, „Přidat do kalendáře“, kontakt. Náhled a testovací e-mail."
+
+msgid "Free delivery rules"
+msgstr "Pravidla dopravy zdarma"
+
+msgid "Free delivery from its own amount for each kind of delivery, not on Sundays or holidays, extra charges still paid."
+msgstr "Doprava zdarma od vlastní částky pro každý druh doručení, ne v neděli a ve svátky, příplatky zůstávají placené."
+
+msgid "Kind of delivery"
+msgstr "Druh doručení"
+
+msgid "Free delivery"
+msgstr "Doprava zdarma"
+
+msgid "like above"
+msgstr "jako výše"
+
+msgid "from its own amount"
+msgstr "od vlastní částky"
+
+msgid "never free"
+msgstr "nikdy zdarma"
+
+msgid "%1$s: free from (%2$s)"
+msgstr "%1$s: zdarma od (%2$s)"
+
+msgid "No free delivery on Sundays"
+msgstr "Žádná doprava zdarma v neděli"
+
+msgid "No free delivery on holidays"
+msgstr "Žádná doprava zdarma ve svátky"
+
+msgid "Extra charges stay paid (distance, special dates, urgent delivery): only the price of the kind of delivery is free"
+msgstr "Příplatky zůstávají placené (vzdálenost, zvláštní data, spěšné doručení): zdarma je jen cena druhu doručení"
+
+msgid "Example: 2-hour window and exact time \"like above\" (free from 300), night \"never free\". The kinds that are free for the customer's cart show \"free\" at checkout."
+msgstr "Příklad: okno 2 h a přesný čas „jako výše“ (zdarma od 300), noc „nikdy zdarma“. Druhy, které jsou pro košík zákazníka zdarma, ukazují v pokladně „zdarma“."
+
+msgid "Its own amount for each kind of delivery, e.g. 2-hour window free from 300, night never free."
+msgstr "Vlastní částka pro každý druh doručení, např. okno 2 h zdarma od 300, noc nikdy zdarma."
+
+msgid "No free delivery on Sundays or holidays, if you want."
+msgstr "Žádná doprava zdarma v neděli a ve svátky, pokud chcete."
+
+msgid "Extra charges (distance, special dates, urgent delivery) can stay paid."
+msgstr "Příplatky (vzdálenost, zvláštní data, spěšné doručení) mohou zůstat placené."
+
+msgid "Minimum order for delivery"
+msgstr "Minimální objednávka pro doručení"
+
+msgid "Delivery only from an order value, with its own amount for each kind of delivery. Pickup is always possible."
+msgstr "Doručení až od určité hodnoty objednávky, s vlastní částkou pro každý druh doručení. Vyzvednutí je vždy možné."
+
+msgid "Delivery is possible for orders from {amount}. Add a little more to your cart or choose pickup."
+msgstr "Doručení je možné u objednávek od {amount}. Přidejte do košíku ještě něco, nebo zvolte vyzvednutí."
+
+msgid "for orders from %s"
+msgstr "pro objednávky od %s"
+
+msgid "orders from %s"
+msgstr "objednávky od %s"
+
+msgid "Minimum order for delivery (%s)"
+msgstr "Minimální objednávka pro doručení (%s)"
+
+msgid "Delivery only for orders with products worth at least this. 0 = no minimum. Pickup is always possible."
+msgstr "Doručení jen u objednávek se zbožím alespoň v této hodnotě. 0 = bez minima. Vyzvednutí je vždy možné."
+
+msgid "Minimum order"
+msgstr "Minimální objednávka"
+
+msgid "its own amount"
+msgstr "vlastní částka"
+
+msgid "no minimum"
+msgstr "bez minima"
+
+msgid "%1$s: minimum order (%2$s)"
+msgstr "%1$s: minimální objednávka (%2$s)"
+
+msgid "Message for the customer"
+msgstr "Zpráva pro zákazníka"
+
+msgid "{amount} = the minimum order. Kinds of delivery below their minimum are shown as not available, with \"for orders from …\"."
+msgstr "{amount} = minimální objednávka. Druhy doručení pod svým minimem se ukazují jako nedostupné, s „pro objednávky od …“."
+
+msgid "Delivery is always free (whatever the order value; the prices in the table are not charged)"
+msgstr "Doručení je vždy zdarma (bez ohledu na hodnotu objednávky; ceny z tabulky se neúčtují)"
+
+msgid "free delivery"
+msgstr "doprava zdarma"
+
+msgid "Minimum order for delivery (e.g. delivery only from 100), with its own amount for each kind of delivery."
+msgstr "Minimální objednávka pro doručení (např. doručení až od 100), s vlastní částkou pro každý druh doručení."
+
+msgid "Delivery price by order value"
+msgstr "Cena doručení podle hodnoty objednávky"
+
+msgid "Order from (%s)"
+msgstr "Objednávka od (%s)"
+
+msgid "Order from"
+msgstr "Objednávka od"
+
+msgid "Example: from 150 — 2-hour window 70, exact time 80; from 300 — 2-hour window 0. Empty = the price from the price table. On Sundays and holidays the usual extra of the price table is added on top. To remove a step, clear its amount. Two empty rows are added after each save."
+msgstr "Příklad: od 150 — okno 2 h 70, přesný čas 80; od 300 — okno 2 h 0. Prázdné = cena z ceníku. V neděli a ve svátky se připočte obvyklý příplatek z ceníku. Stupeň odstraníte vymazáním jeho částky. Po každém uložení přibudou dva prázdné řádky."
+
+msgid "Steps by order value with their own price for each kind of delivery."
+msgstr "Stupně podle hodnoty objednávky s vlastní cenou pro každý druh doručení."
+
+msgid "Below the minimum, hide delivery completely: the customer sees only pickup (when pickup is on)"
+msgstr "Pod minimem doručení úplně skrýt: zákazník vidí jen vyzvednutí (když je zapnuté)"
+
+msgid "Delivery price by order value, e.g. from 150 the 2-hour window costs 70."
+msgstr "Cena doručení podle hodnoty objednávky, např. od 150 stojí okno 2 h 70."
+
+msgid "Price calculator for customers"
+msgstr "Kalkulačka ceny pro zákazníky"
+
+msgid "[dayslot_delivery_calculator] shortcode: address and day → the price of every delivery option."
+msgstr "Shortcode [dayslot_delivery_calculator]: adresa a den → cena každé možnosti doručení."
+
+msgid "How much is the delivery?"
+msgstr "Kolik stojí doručení?"
+
+msgid "Enter your address and the day — you will see the price of every delivery option."
+msgstr "Zadejte adresu a den — uvidíte cenu každé možnosti doručení."
+
+msgid "Check the price"
+msgstr "Zjistit cenu"
+
+msgid "The final price is shown at checkout."
+msgstr "Konečná cena se zobrazí při objednávce."
+
+msgid "Please enter the street, number and city."
+msgstr "Zadejte ulici, číslo a město."
+
+msgid "There are no free delivery days at the moment."
+msgstr "Momentálně nejsou volné dny doručení."
+
+msgid "Too many checks — please try again in a while."
+msgstr "Příliš mnoho dotazů — zkuste to prosím za chvíli."
+
+msgid "Something went wrong. Please try again."
+msgstr "Něco se pokazilo. Zkuste to znovu."
+
+msgid "Checking…"
+msgstr "Ověřuji…"
+
+msgid "Price calculator"
+msgstr "Kalkulačka ceny"
+
+msgid "Text under the title"
+msgstr "Text pod nadpisem"
+
+msgid "Note under the prices"
+msgstr "Poznámka pod cenami"
+
+msgid "Customers check the delivery price themselves before ordering: they type the address and pick a day, and see the price of every delivery option — the same as at checkout (zone, km outside it, Sunday and holiday prices, free delivery)."
+msgstr "Zákazníci si sami zjistí cenu doručení před objednávkou: zadají adresu, vyberou den a uvidí cenu každé možnosti — stejnou jako při objednávce (zóna, km mimo ni, ceny o nedělích a svátcích, doprava zdarma)."
+
+msgid "The address field appears when a delivery zone is saved and the distance price is on (Delivery zone tab). Until then only the day is asked."
+msgstr "Pole adresy se objeví, když je uložena zóna doručení a cena za vzdálenost je zapnutá (karta Zóna doručení). Do té doby se ptáme jen na den."
+
+msgid "A delivery price calculator for customers on any page: they type the address and pick a day, and see the price of every delivery option."
+msgstr "Kalkulačka ceny doručení pro zákazníky na libovolné stránce: zadají adresu, vyberou den a uvidí cenu každé možnosti doručení."
+
+msgid "The same prices as at checkout: zone, km outside it, Sunday and holiday prices, free delivery."
+msgstr "Stejné ceny jako při objednávce: zóna, km mimo ni, ceny o nedělích a svátcích, doprava zdarma."
+
+msgid "no free times on this day"
+msgstr "v tento den nejsou volné časy"
+
+msgid "Empty = no title."
+msgstr "Prázdné = bez nadpisu."
+
+msgid "Empty = no text."
+msgstr "Prázdné = bez textu."
+
+msgid "Empty = no note."
+msgstr "Prázdné = bez poznámky."
+
+msgid "Address field"
+msgstr "Pole adresy"
+
+msgid "Example in the address field"
+msgstr "Příklad v poli adresy"
+
+msgid "Day field"
+msgstr "Pole dne"
+
+msgid "Button while checking"
+msgstr "Tlačítko během ověřování"
+
+msgid "Above the prices"
+msgstr "Nad cenami"
+
+msgid "Delivery on {date}"
+msgstr "Doručení: {date}"
+
+msgid "Kind of delivery without free times"
+msgstr "Druh doručení bez volných časů"
+
+msgid "Free delivery hint"
+msgstr "Upozornění na dopravu zdarma"
+
+msgid "Free delivery for orders from {amount}."
+msgstr "Doprava zdarma pro objednávky od {amount}."
+
+msgid "Day without deliveries"
+msgstr "Den bez doručení"
+
+msgid "No deliveries on {date} — the nearest free day is {next}."
+msgstr "{date} nedoručujeme — nejbližší volný den je {next}."
+
+msgid "No free days at all"
+msgstr "Žádné volné dny"
+
+msgid "Address missing"
+msgstr "Chybí adresa"
+
+msgid "Error"
+msgstr "Chyba"
+
+msgid "Day field (without it: the nearest free day)"
+msgstr "Pole dne (bez něj: nejbližší volný den)"
+
+msgid "Address field (needs a saved delivery zone with the distance price on)"
+msgstr "Pole adresy (vyžaduje uloženou zónu doručení se zapnutou cenou za vzdálenost)"
+
+msgid "Message about the zone and the km outside it"
+msgstr "Zpráva o zóně a km mimo ni"
+
+msgid "Hours of each kind of delivery"
+msgstr "Časy každého druhu doručení"
+
+msgid "Kinds of delivery without free times that day (marked)"
+msgstr "Druhy doručení bez volných časů v ten den (označené)"
+
+msgid "Pickup with its address"
+msgstr "Vyzvednutí s adresou"
+
+msgid "Frame around the calculator"
+msgstr "Rámeček kolem kalkulačky"
+
+msgid "Paste this shortcode into any page, post, footer or Elementor \"Shortcode\" widget."
+msgstr "Vložte tento shortcode na libovolnou stránku, příspěvek, patičku nebo do widgetu Elementor „Shortcode“."
+
+msgid "Different on one page: add any setting to the shortcode, e.g. [dayslot_delivery_calculator title=\"Delivery to Kraków\" date=\"no\" pickup=\"no\" kinds=\"window,exact\" width=\"0\" align=\"center\"]. Names: title, intro, button, note, date, address, zone, hours, full, pickup, free, frame (yes / no), kinds, width, align."
+msgstr "Jinak na jedné stránce: přidejte nastavení do shortcodu, např. [dayslot_delivery_calculator title=\"Doručení po Praze\" date=\"no\" pickup=\"no\" kinds=\"window,exact\" width=\"0\" align=\"center\"]. Názvy: title, intro, button, note, date, address, zone, hours, full, pickup, free, frame (yes / no), kinds, width, align."
+
+msgid "Kinds of delivery"
+msgstr "Druhy doručení"
+
+msgid "Unticked kinds are not shown in the calculator (at checkout they stay). The short names are for kinds=\"…\" in the shortcode."
+msgstr "Neoznačené druhy se v kalkulačce nezobrazí (při objednávce zůstanou). Krátké názvy slouží pro kinds=\"…\" ve shortcodu."
+
+msgid "Width"
+msgstr "Šířka"
+
+msgid "Position"
+msgstr "Umístění"
+
+msgid "on the left"
+msgstr "vlevo"
+
+msgid "in the middle"
+msgstr "uprostřed"
+
+msgid "0 = the full width of the place where it stands. Colours, corners and font come from Checkout → Appearance, like the delivery box."
+msgstr "0 = celá šířka místa, kde stojí. Barvy, rohy a písmo jsou z Objednávka → Vzhled, jako u pole doručení."
+
+msgid "An empty field goes back to the standard text (in the language of the site); an empty title, text under the title or note is not shown."
+msgstr "Prázdné pole se vrátí ke standardnímu textu (v jazyce webu); prázdný nadpis, text pod nadpisem nebo poznámka se nezobrazí."
+
+msgid "The zone, km and \"please contact us\" messages are the same as at checkout: Delivery zone tab."
+msgstr "Zprávy o zóně, km a „kontaktujte nás“ jsou stejné jako při objednávce: karta Zóna doručení."
+
+msgid "Delivery details as custom fields on the order (visible in the WooCommerce mobile app, \"View custom fields\")"
+msgstr "Údaje o doručení jako vlastní pole objednávky (viditelné v mobilní aplikaci WooCommerce, „Zobrazit vlastní pole“)"
+
+msgid "%d times blocked"
+msgstr "Zablokované časy: %d"
+
+msgid "Unblock the times"
+msgstr "Odblokovat časy"
+
+msgid "Block delivery or pickup"
+msgstr "Blokovat doručení nebo vyzvednutí"
+
+msgid "In the delivery calendar, block only delivery or only pickup on a day."
+msgstr "V kalendáři doručení zablokujte v daný den jen doručení, nebo jen vyzvednutí."
+
+msgid "Block delivery"
+msgstr "Blokovat doručení"
+
+msgid "Unblock delivery"
+msgstr "Odblokovat doručení"
+
+msgid "Block pickup"
+msgstr "Blokovat vyzvednutí"
+
+msgid "Unblock pickup"
+msgstr "Odblokovat vyzvednutí"
+
+msgid "Delivery blocked"
+msgstr "Doručení zablokováno"
+
+msgid "Pickup blocked"
+msgstr "Vyzvednutí zablokováno"
+
+msgid "\"Preparation time\" in General is %d days."
+msgstr "„Doba přípravy“ v Obecné: %d dní."
+
+msgid "This weekday is closed in the settings."
+msgstr "Tento den v týdnu je v nastavení zavřený."
+
+msgid "The day is blocked (calendar or \"Days off\")."
+msgstr "Den je zablokovaný (kalendář nebo „Volné dny“)."
+
+msgid "The limit of %d orders per day is reached."
+msgstr "Denní limit objednávek (%d) je naplněn."
+
+msgid "A Pro rule closes it (e.g. an imported calendar)."
+msgstr "Zavírá ho pravidlo Pro (např. importovaný kalendář)."
+
+msgid "No free time is left on this day."
+msgstr "Na tento den už nejsou volné časy."
+
+msgid "No kind of delivery is switched on (Delivery tab)."
+msgstr "Není zapnutý žádný druh doručení (karta Doručení)."
+
+msgid "No free time is left: %1$d times are too soon (\"Minimum notice\" %2$d min), %3$d are blocked, %4$d are full."
+msgstr "Žádný volný čas: %1$d příliš brzy („Minimální předstih“ %2$d min), %3$d blokováno, %4$d obsazeno."
+
+msgid "Cut-off time %s has passed (Rules tab)."
+msgstr "Uzávěrka %s už minula (karta Pravidla)."
+
+msgid "Pickup is blocked on this day (🏠 in the calendar)."
+msgstr "Vyzvednutí je v tento den zablokované (🏠 v kalendáři)."
+
+msgid "Delivery is blocked on this day (🚚 in the calendar)."
+msgstr "Doručení je v tento den zablokované (🚚 v kalendáři)."
+
+msgid "%s: open"
+msgstr "%s: otevřeno"
+
+msgid "%1$s: closed. %2$s"
+msgstr "%1$s: zavřeno. %2$s"
+
+msgid "The site time zone is UTC: if your shop is elsewhere, set your city in Settings → General → Timezone."
+msgstr "Časové pásmo webu je UTC: pokud je obchod jinde, vyberte své město v Nastavení → Obecné → Časové pásmo."
+
+msgid "Today at checkout (now %s):"
+msgstr "Dnes v pokladně (teď %s):"
+
+msgid "It's too close to the pickup date to change it online — please contact us."
+msgstr "Do data vyzvednutí zbývá příliš málo času na změnu online — kontaktujte nás prosím."
+
+msgid "Your pickup date has been changed."
+msgstr "Datum vašeho vyzvednutí bylo změněno."
+
+msgid "Change pickup date"
+msgstr "Změnit datum vyzvednutí"
+
+msgid "Customer changed the pickup date: %1$s → %2$s"
+msgstr "Zákazník změnil datum vyzvednutí: %1$s → %2$s"
+
+msgid "Delivery possible today"
+msgstr "Doručení možné už dnes"
+
+msgid "Delivery possible from tomorrow"
+msgstr "Doručení možné od zítřka"
+

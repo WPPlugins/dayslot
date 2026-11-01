@@ -1,0 +1,3530 @@
+# de_DE translation of dayslot.
+msgid ""
+msgstr ""
+"Project-Id-Version: dayslot\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: dayslot\n"
+
+msgid "Dayslot requires WooCommerce to be installed and active."
+msgstr "Dayslot benötigt ein installiertes und aktives WooCommerce."
+
+msgid "Calendar"
+msgstr "Kalender"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "The delivery price has been updated for your choice. Please check the total and place the order again."
+msgstr "Der Lieferpreis wurde für Ihre Auswahl aktualisiert. Bitte prüfen Sie die Summe und senden Sie die Bestellung erneut ab."
+
+msgid "Basic"
+msgstr "Allgemein"
+
+msgid "Time choice"
+msgstr "Zeitauswahl"
+
+msgid "Step \"time\" at checkout with time windows, exact times and night. Off = customers choose only a date; the price comes from the first row of the price table."
+msgstr "Schritt „Uhrzeit“ an der Kasse mit Zeitfenstern, genauen Uhrzeiten und Nacht. Aus = Kunden wählen nur ein Datum; der Preis kommt aus der ersten Zeile der Preistabelle."
+
+msgid "Delivery price (own shipping method)"
+msgstr "Lieferpreis (eigene Versandart)"
+
+msgid "The price table becomes the WooCommerce shipping cost. Off = keep your own WooCommerce shipping methods and prices."
+msgstr "Die Preistabelle wird zu den WooCommerce-Versandkosten. Aus = eigene WooCommerce-Versandarten und Preise behalten."
+
+msgid "Admin calendar"
+msgstr "Admin-Kalender"
+
+msgid "Month / week / day view of orders with drag & drop and blocking."
+msgstr "Monats-, Wochen- und Tagesansicht der Bestellungen mit Drag & Drop und Sperren."
+
+msgid "Calendar export (.ics)"
+msgstr "Kalenderexport (.ics)"
+
+msgid "Private link for Google Calendar, iPhone and Outlook."
+msgstr "Privater Link für Google Kalender, iPhone und Outlook."
+
+msgid "Manual placement"
+msgstr "Manuelle Platzierung"
+
+msgid "Shortcode [dayslot_checkout_field], Gutenberg block and Elementor widget."
+msgstr "Shortcode [dayslot_checkout_field], Gutenberg-Block und Elementor-Widget."
+
+msgid "Column in the orders list"
+msgstr "Spalte in der Bestellliste"
+
+msgid "Delivery date and time next to each order."
+msgstr "Lieferdatum und -uhrzeit neben jeder Bestellung."
+
+msgid "Features"
+msgstr "Funktionen"
+
+msgid "Choose what your shop needs. Switched-off features are not loaded at all, so they don't slow the site down. Your settings are kept and come back when you switch a feature on again."
+msgstr "Wählen Sie, was Ihr Shop braucht. Ausgeschaltete Funktionen werden gar nicht geladen und verlangsamen die Website nicht. Ihre Einstellungen bleiben erhalten und kommen zurück, wenn Sie die Funktion wieder einschalten."
+
+msgid "On"
+msgstr "An"
+
+msgid "Delivery calendar"
+msgstr "Lieferkalender"
+
+msgid "Remove all rows?"
+msgstr "Alle Zeilen entfernen?"
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Pickup"
+msgstr "Abholung"
+
+msgid "free"
+msgstr "kostenlos"
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "Delivery options & prices"
+msgstr "Lieferoptionen & Preise"
+
+msgid "Checkout"
+msgstr "Kasse"
+
+msgid "Appearance"
+msgstr "Aussehen"
+
+msgid "Calendar sync"
+msgstr "Kalender-Synchronisierung"
+
+msgid "Delivery calendar – settings"
+msgstr "Lieferkalender – Einstellungen"
+
+msgid "Maximum deliveries per day"
+msgstr "Maximale Lieferungen pro Tag"
+
+msgid "When a day reaches this number, customers can no longer pick it. 0 = no limit. Limits per time window are in \"Delivery options & prices\"."
+msgstr "Erreicht ein Tag diese Zahl, können Kunden ihn nicht mehr wählen. 0 = kein Limit. Limits pro Zeitfenster stehen unter „Lieferoptionen & Preise“."
+
+msgid "Preparation time"
+msgstr "Vorbereitungszeit"
+
+msgid "days from today"
+msgstr "Tage ab heute"
+
+msgid "Earliest date a customer can choose. 0 = today, 2 = the day after tomorrow."
+msgstr "Frühestes Datum, das ein Kunde wählen kann. 0 = heute, 2 = übermorgen."
+
+msgid "Book ahead up to"
+msgstr "Buchbar im Voraus bis"
+
+msgid "days"
+msgstr "Tage"
+
+msgid "Working days"
+msgstr "Arbeitstage"
+
+msgid "Untick days when you don't work."
+msgstr "Entfernen Sie den Haken bei Tagen, an denen Sie nicht arbeiten."
+
+msgid "Days off (blocked dates)"
+msgstr "Freie Tage (gesperrte Daten)"
+
+msgid "No orders at all on these dates. One date per line, YYYY-MM-DD. You can also block a day with one click in the calendar."
+msgstr "An diesen Tagen gar keine Bestellungen. Ein Datum pro Zeile, JJJJ-MM-TT. Einen Tag können Sie auch mit einem Klick im Kalender sperren."
+
+msgid "Holidays (Sunday prices)"
+msgstr "Feiertage (Sonntagspreise)"
+
+msgid "Only my list below"
+msgstr "Nur meine Liste unten"
+
+msgid "Public holidays in Poland (automatic) + my list"
+msgstr "Gesetzliche Feiertage in Polen (automatisch) + meine Liste"
+
+msgid "Deliveries are possible on holidays, at the holiday price (by default the same as Sunday). To close a holiday, add it to \"Days off\" too."
+msgstr "An Feiertagen sind Lieferungen zum Feiertagspreis möglich (standardmäßig wie am Sonntag). Um an einem Feiertag geschlossen zu haben, tragen Sie ihn auch unter „Freie Tage“ ein."
+
+msgid "Order statuses that occupy a date"
+msgstr "Bestellstatus, die ein Datum belegen"
+
+msgid "Only these orders count toward limits. Cancelled and refunded orders free the date again."
+msgstr "Nur diese Bestellungen zählen zu den Limits. Stornierte und erstattete Bestellungen geben das Datum wieder frei."
+
+msgid "Changing the date of an order"
+msgstr "Datum einer Bestellung ändern"
+
+msgid "\"Email the customer\" is ticked by default"
+msgstr "„Kunden per E-Mail benachrichtigen“ ist standardmäßig angehakt"
+
+msgid "What the customer can choose in the \"time\" step and what it costs. The price depends on the day: Monday–Saturday, Sunday or holiday. It becomes the shipping cost of the order (method \"Delivery by date\" in WooCommerce → Settings → Shipping)."
+msgstr "Was der Kunde im Schritt „Uhrzeit“ wählen kann und was es kostet. Der Preis hängt vom Tag ab: Montag–Samstag, Sonntag oder Feiertag. Er wird zu den Versandkosten der Bestellung (Versandart „Lieferung nach Datum“ in WooCommerce → Einstellungen → Versand)."
+
+msgid "+ Add delivery kind"
+msgstr "+ Lieferart hinzufügen"
+
+msgid "The customer first chooses one of these kinds (in this order), then a time of that kind. Drag a block or use ↑ ↓ to change the order. Empty holiday price = same as Sunday."
+msgstr "Der Kunde wählt zuerst eine dieser Arten (in dieser Reihenfolge), dann eine Uhrzeit dieser Art. Ziehen Sie einen Block oder nutzen Sie ↑ ↓, um die Reihenfolge zu ändern. Leerer Feiertagspreis = wie Sonntag."
+
+msgid "Minimum notice"
+msgstr "Mindestvorlauf"
+
+msgid "minutes"
+msgstr "Minuten"
+
+msgid "A time disappears when it starts sooner than this. Example: 120 = at 9:00 the earliest time offered is 11:00."
+msgstr "Eine Uhrzeit verschwindet, wenn sie früher als diese Zeit beginnt. Beispiel: 120 = um 9:00 ist die früheste angebotene Uhrzeit 11:00."
+
+msgid "Blocked time windows"
+msgstr "Gesperrte Zeitfenster"
+
+msgid "One per line: a date or a weekday (mon … sun), then the window. Easier: click the lock next to a window in the calendar (day view)."
+msgstr "Eins pro Zeile: ein Datum oder Wochentag (mon … sun), dann das Fenster. Einfacher: Klicken Sie im Kalender (Tagesansicht) auf das Schloss neben einem Fenster."
+
+msgid "Shipping method name"
+msgstr "Name der Versandart"
+
+msgid "Other shipping methods"
+msgstr "Andere Versandarten"
+
+msgid "Hide other WooCommerce shipping methods (this plugin replaces them)"
+msgstr "Andere WooCommerce-Versandarten ausblenden (dieses Plugin ersetzt sie)"
+
+msgid "Time windows (e.g. 10:00–12:00)"
+msgstr "Zeitfenster (z. B. 10:00–12:00)"
+
+msgid "Exact time"
+msgstr "Genaue Uhrzeit"
+
+msgid "Night — exact time over midnight"
+msgstr "Nacht — genaue Uhrzeit über Mitternacht"
+
+msgid "Delivery kind"
+msgstr "Lieferart"
+
+msgid "Drag to change the order"
+msgstr "Ziehen, um die Reihenfolge zu ändern"
+
+msgid "New delivery kind"
+msgstr "Neue Lieferart"
+
+msgid "Move up"
+msgstr "Nach oben"
+
+msgid "Move down"
+msgstr "Nach unten"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Name for customers"
+msgstr "Name für Kunden"
+
+msgid "Kind"
+msgstr "Art"
+
+msgid "Text under the name (optional)"
+msgstr "Text unter dem Namen (optional)"
+
+msgid "e.g. the courier calls 15 minutes before"
+msgstr "z. B. der Fahrer ruft 15 Minuten vorher an"
+
+msgid "From"
+msgstr "Von"
+
+msgid "To"
+msgstr "Bis"
+
+msgid "Window length (min)"
+msgstr "Fensterlänge (Min.)"
+
+msgid "Step (min)"
+msgstr "Schritt (Min.)"
+
+msgid "120 = 08:00–10:00, 10:00–12:00 …"
+msgstr "120 = 08:00–10:00, 10:00–12:00 …"
+
+msgid "15 = 02:00, 02:15, 02:30 …"
+msgstr "15 = 02:00, 02:15, 02:30 …"
+
+msgid "Max orders per window"
+msgstr "Max. Bestellungen pro Fenster"
+
+msgid "Max orders at the same time"
+msgstr "Max. Bestellungen zur gleichen Zeit"
+
+msgid "Max orders per night"
+msgstr "Max. Bestellungen pro Nacht"
+
+msgid "0 = no limit"
+msgstr "0 = kein Limit"
+
+msgid "Price Mon–Sat (%s)"
+msgstr "Preis Mo–Sa (%s)"
+
+msgid "Price Sunday (%s)"
+msgstr "Preis Sonntag (%s)"
+
+msgid "Price holiday (%s)"
+msgstr "Preis Feiertag (%s)"
+
+msgid "= Sunday"
+msgstr "= Sonntag"
+
+msgid "The customer picks one window. Exact-time orders also take a place in the window they fall into."
+msgstr "Der Kunde wählt ein Fenster. Bestellungen mit genauer Uhrzeit belegen auch einen Platz in dem Fenster, in das sie fallen."
+
+msgid "The customer picks an exact time between From and To."
+msgstr "Der Kunde wählt eine genaue Uhrzeit zwischen Von und Bis."
+
+msgid "The customer picks an exact time between From and To over midnight (e.g. 21:00–08:00, 02:15). Times after midnight belong to the night after the chosen date."
+msgstr "Der Kunde wählt eine genaue Uhrzeit zwischen Von und Bis über Mitternacht (z. B. 21:00–08:00, 02:15). Uhrzeiten nach Mitternacht gehören zur Nacht nach dem gewählten Datum."
+
+msgid "Before the address"
+msgstr "Vor der Adresse"
+
+msgid "After the address (recommended)"
+msgstr "Nach der Adresse (empfohlen)"
+
+msgid "Before the order notes"
+msgstr "Vor den Bestellnotizen"
+
+msgid "After the order notes"
+msgstr "Nach den Bestellnotizen"
+
+msgid "Where on the checkout"
+msgstr "Wo an der Kasse"
+
+msgid "Works in the classic checkout and the Checkout block. To place it yourself, use the \"Delivery date & time\" block, the Elementor widget or the shortcode"
+msgstr "Funktioniert in der klassischen Kasse und im Checkout-Block. Zum eigenen Platzieren nutzen Sie den Block „Lieferdatum & Uhrzeit“, das Elementor-Widget oder den Shortcode"
+
+msgid "When the checkout page contains one of them, the automatic insertion is switched off."
+msgstr "Enthält die Kassenseite eines davon, wird das automatische Einfügen ausgeschaltet."
+
+msgid "Behaviour"
+msgstr "Verhalten"
+
+msgid "Date and time are required"
+msgstr "Datum und Uhrzeit sind Pflicht"
+
+msgid "Pre-select the first available date and time"
+msgstr "Erstes verfügbares Datum und Uhrzeit vorauswählen"
+
+msgid "Hide the picker when the cart has only virtual products"
+msgstr "Auswahl ausblenden, wenn der Warenkorb nur virtuelle Produkte enthält"
+
+msgid "Step 1 title"
+msgstr "Titel Schritt 1"
+
+msgid "Button: delivery"
+msgstr "Schaltfläche: Lieferung"
+
+msgid "Step 2 title (date)"
+msgstr "Titel Schritt 2 (Datum)"
+
+msgid "Step 3 title (time)"
+msgstr "Titel Schritt 3 (Uhrzeit)"
+
+msgid "Message: date missing"
+msgstr "Meldung: Datum fehlt"
+
+msgid "Message: date not available"
+msgstr "Meldung: Datum nicht verfügbar"
+
+msgid "Message: time missing"
+msgstr "Meldung: Uhrzeit fehlt"
+
+msgid "Message: time not available"
+msgstr "Meldung: Uhrzeit nicht verfügbar"
+
+msgid "Main colour (selected day, active button)"
+msgstr "Hauptfarbe (gewählter Tag, aktive Schaltfläche)"
+
+msgid "Text on the main colour"
+msgstr "Text auf der Hauptfarbe"
+
+msgid "Background"
+msgstr "Hintergrund"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Borders"
+msgstr "Rahmen"
+
+msgid "Unavailable days"
+msgstr "Nicht verfügbare Tage"
+
+msgid "Mark of days with a higher price"
+msgstr "Markierung von Tagen mit höherem Preis"
+
+msgid "Ready-made looks"
+msgstr "Fertige Looks"
+
+msgid "Reset to default (theme colours)"
+msgstr "Auf Standard zurücksetzen (Theme-Farben)"
+
+msgid "Colours"
+msgstr "Farben"
+
+msgid "Empty = take it from your theme."
+msgstr "Leer = vom Theme übernehmen."
+
+msgid "theme"
+msgstr "Theme"
+
+msgid "Shape and size"
+msgstr "Form und Größe"
+
+msgid "Rounded corners — everything (px)"
+msgstr "Abgerundete Ecken — alles (px)"
+
+msgid "Buttons: delivery / pickup, kinds, times"
+msgstr "Schaltflächen: Lieferung / Abholung, Arten, Uhrzeiten"
+
+msgid "Calendar days"
+msgstr "Kalendertage"
+
+msgid "Boxes: calendar, time list"
+msgstr "Boxen: Kalender, Uhrzeitliste"
+
+msgid "Fields and drop-downs"
+msgstr "Felder und Auswahllisten"
+
+msgid "Font size (px)"
+msgstr "Schriftgröße (px)"
+
+msgid "Spacing (px)"
+msgstr "Abstand (px)"
+
+msgid "as above"
+msgstr "wie oben"
+
+msgid "Square"
+msgstr "Eckig"
+
+msgid "Rounded"
+msgstr "Abgerundet"
+
+msgid "Pill"
+msgstr "Pille"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Delivery / pickup buttons"
+msgstr "Schaltflächen Lieferung / Abholung"
+
+msgid "Switch"
+msgstr "Schalter"
+
+msgid "Cards with icons"
+msgstr "Karten mit Symbolen"
+
+msgid "Plain buttons"
+msgstr "Einfache Schaltflächen"
+
+msgid "Times"
+msgstr "Uhrzeiten"
+
+msgid "List"
+msgstr "Liste"
+
+msgid "Grid of buttons"
+msgstr "Raster aus Schaltflächen"
+
+msgid "Drop-down"
+msgstr "Auswahlliste"
+
+msgid "Custom CSS"
+msgstr "Eigenes CSS"
+
+msgid "For advanced users. Loaded only on pages with the picker."
+msgstr "Für Fortgeschrittene. Wird nur auf Seiten mit der Auswahl geladen."
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Computer"
+msgstr "Computer"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Delivery by date (Dayslot)"
+msgstr "Lieferung nach Datum (Dayslot)"
+
+msgid "Price comes from the time option the customer chooses and the day type (Delivery calendar → Settings → Delivery options). Pickup is free."
+msgstr "Der Preis ergibt sich aus der vom Kunden gewählten Zeitoption und dem Tagestyp (Lieferkalender → Einstellungen → Lieferoptionen). Abholung ist kostenlos."
+
+msgid "Name at checkout"
+msgstr "Name an der Kasse"
+
+msgid "%s (price after choosing the date and time)"
+msgstr "%s (Preis nach Wahl von Datum und Uhrzeit)"
+
+msgid "Price"
+msgstr "Preis"
+
+msgid "Please choose how you want to receive the order."
+msgstr "Bitte wählen Sie, wie Sie die Bestellung erhalten möchten."
+
+msgid "— choose time —"
+msgstr "— Uhrzeit wählen —"
+
+msgid "Choose a date first"
+msgstr "Wählen Sie zuerst ein Datum"
+
+msgid "full"
+msgstr "voll"
+
+msgid "left: %d"
+msgstr "frei: %d"
+
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+msgid "No free times on this day. Please choose another date."
+msgstr "An diesem Tag sind keine Uhrzeiten frei. Bitte wählen Sie ein anderes Datum."
+
+msgid "Previous month"
+msgstr "Vorheriger Monat"
+
+msgid "Next month"
+msgstr "Nächster Monat"
+
+msgid "Higher price on this day"
+msgstr "Höherer Preis an diesem Tag"
+
+msgid "not available"
+msgstr "nicht verfügbar"
+
+msgid "selected"
+msgstr "ausgewählt"
+
+msgid "Choose time"
+msgstr "Uhrzeit wählen"
+
+msgid "Choose the kind of delivery"
+msgstr "Wählen Sie die Lieferart"
+
+msgid "Delivery date & time"
+msgstr "Lieferdatum & Uhrzeit"
+
+msgid "%1$s (night delivery, %2$s)"
+msgstr "%1$s (Nachtlieferung, %2$s)"
+
+msgid "%s (night)"
+msgstr "%s (Nacht)"
+
+msgid "Delivery price"
+msgstr "Lieferpreis"
+
+msgid "Email the customer if the date or time changes"
+msgstr "Kunden per E-Mail benachrichtigen, wenn sich Datum oder Uhrzeit ändern"
+
+msgid "Delivery date changed: %1$s → %2$s"
+msgstr "Lieferdatum geändert: %1$s → %2$s"
+
+msgid "Your delivery date has changed"
+msgstr "Ihr Liefertermin hat sich geändert"
+
+msgid "[%1$s] New delivery date for order #%2$s"
+msgstr "[%1$s] Neuer Liefertermin für Bestellung #%2$s"
+
+msgid "Hi %s,"
+msgstr "Hallo %s,"
+
+msgid "The delivery date for your order #%s has been changed:"
+msgstr "Der Liefertermin Ihrer Bestellung #%s wurde geändert:"
+
+msgid "If this doesn't suit you, just reply to this email."
+msgstr "Wenn Ihnen das nicht passt, antworten Sie einfach auf diese E-Mail."
+
+msgid "Customer notified about the new delivery date."
+msgstr "Kunde über den neuen Liefertermin benachrichtigt."
+
+msgid "Could not email the customer about the new delivery date."
+msgstr "Der Kunde konnte nicht per E-Mail über den neuen Liefertermin informiert werden."
+
+msgid "Delivery"
+msgstr "Lieferung"
+
+msgid "Please enable JavaScript to choose the delivery date."
+msgstr "Bitte aktivieren Sie JavaScript, um das Lieferdatum zu wählen."
+
+msgid "Put this widget on your checkout page (inside or next to the Checkout widget). Options, prices and texts are in Delivery calendar → Settings."
+msgstr "Platzieren Sie dieses Widget auf Ihrer Kassenseite (im oder neben dem Checkout-Widget). Optionen, Preise und Texte finden Sie unter Lieferkalender → Einstellungen."
+
+msgid "Colours and shape"
+msgstr "Farben und Form"
+
+msgid "Main colour"
+msgstr "Hauptfarbe"
+
+msgid "Days with a higher price"
+msgstr "Tage mit höherem Preis"
+
+msgid "Rounded corners"
+msgstr "Abgerundete Ecken"
+
+msgid "Font size"
+msgstr "Schriftgröße"
+
+msgid "Spacing"
+msgstr "Abstand"
+
+msgid "The delivery method, date and time picker appears here on the checkout page."
+msgstr "Hier erscheint auf der Kassenseite die Auswahl von Lieferart, Datum und Uhrzeit."
+
+msgid "Mon–Sat"
+msgstr "Mo–Sa"
+
+msgid "Sunday"
+msgstr "Sonntag"
+
+msgid "Holiday"
+msgstr "Feiertag"
+
+msgid "%s (after midnight)"
+msgstr "%s (nach Mitternacht)"
+
+msgid "You are not allowed to do this."
+msgstr "Sie dürfen das nicht tun."
+
+msgid "Total"
+msgstr "Summe"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Note"
+msgstr "Notiz"
+
+msgid "orders"
+msgstr "Bestellungen"
+
+msgid "New link created. The old link no longer works — add the new one to your calendar."
+msgstr "Neuer Link erstellt. Der alte Link funktioniert nicht mehr — fügen Sie den neuen in Ihren Kalender ein."
+
+msgid "Orders → your calendar"
+msgstr "Bestellungen → Ihr Kalender"
+
+msgid "Copy link"
+msgstr "Link kopieren"
+
+msgid "The current link will stop working. Continue?"
+msgstr "Der aktuelle Link funktioniert dann nicht mehr. Fortfahren?"
+
+msgid "Create new link"
+msgstr "Neuen Link erstellen"
+
+msgid "Google Calendar: Other calendars → + → From URL → paste the link."
+msgstr "Google Kalender: Weitere Kalender → + → Per URL → Link einfügen."
+
+msgid "iPhone / Mac: Calendar → File (or Settings → Accounts) → New Calendar Subscription → paste the link."
+msgstr "iPhone / Mac: Kalender → Ablage (oder Einstellungen → Accounts) → Neues Kalenderabonnement → Link einfügen."
+
+msgid "Outlook: Add calendar → Subscribe from web."
+msgstr "Outlook: Kalender hinzufügen → Aus dem Internet abonnieren."
+
+msgid "The link contains customer data — do not share it. If it leaks, create a new link."
+msgstr "Der Link enthält Kundendaten — geben Sie ihn nicht weiter. Falls er bekannt wird, erstellen Sie einen neuen Link."
+
+msgid "Google refreshes subscribed calendars on its own schedule (usually every few hours)."
+msgstr "Google aktualisiert abonnierte Kalender nach eigenem Zeitplan (meist alle paar Stunden)."
+
+msgid "2-hour window"
+msgstr "2-Stunden-Fenster"
+
+msgid "Night"
+msgstr "Nacht"
+
+msgid "Delivery method"
+msgstr "Lieferart"
+
+msgid "Delivery date"
+msgstr "Lieferdatum"
+
+msgid "Delivery time"
+msgstr "Lieferzeit"
+
+msgid "Please choose the delivery date."
+msgstr "Bitte wählen Sie das Lieferdatum."
+
+msgid "Sorry, this date is not available. Please choose another one."
+msgstr "Dieses Datum ist leider nicht verfügbar. Bitte wählen Sie ein anderes."
+
+msgid "Please choose the delivery time."
+msgstr "Bitte wählen Sie die Lieferzeit."
+
+msgid "Sorry, this time is no longer available. Please choose another one."
+msgstr "Diese Uhrzeit ist leider nicht mehr verfügbar. Bitte wählen Sie eine andere."
+
+msgid "Light"
+msgstr "Hell"
+
+msgid "Dark"
+msgstr "Dunkel"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Soft"
+msgstr "Sanft"
+
+msgid "Picker"
+msgstr "Auswahl"
+
+msgid "Prices and day types"
+msgstr "Preise und Tagestypen"
+
+msgid "Messages"
+msgstr "Meldungen"
+
+msgid "Emails"
+msgstr "E-Mails"
+
+msgid "Texts"
+msgstr "Texte"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Language of the plugin (checkout, emails, settings)"
+msgstr "Sprache des Plugins (Kasse, E-Mails, Einstellungen)"
+
+msgid "Automatic — like WordPress (%s)"
+msgstr "Automatisch — wie WordPress (%s)"
+
+msgid "By default the plugin speaks the language of your WordPress. Choose a language here only if you want a different one. Any single text can still be changed below."
+msgstr "Standardmäßig spricht das Plugin die Sprache Ihres WordPress. Wählen Sie hier nur eine Sprache, wenn Sie eine andere möchten. Jeden einzelnen Text können Sie weiterhin unten ändern."
+
+msgid "Change any text your customers see. Leave a field empty to keep the standard text. Keep the placeholders that start with a percent sign — they are replaced with dates, numbers and names."
+msgstr "Ändern Sie jeden Text, den Ihre Kunden sehen. Lassen Sie ein Feld leer, um den Standardtext zu behalten. Behalten Sie die Platzhalter mit Prozentzeichen — sie werden durch Daten, Zahlen und Namen ersetzt."
+
+msgid "Step titles, button names and error messages of the checkout are on the \"Checkout\" tab; names of delivery options on \"Delivery options & prices\"."
+msgstr "Schritttitel, Schaltflächennamen und Fehlermeldungen der Kasse finden Sie im Tab „Kasse“; Namen der Lieferoptionen unter „Lieferoptionen & Preise“."
+
+msgid "Standard text"
+msgstr "Standardtext"
+
+msgid "Your text"
+msgstr "Ihr Text"
+
+msgid "The calendar needs JavaScript."
+msgstr "Der Kalender benötigt JavaScript."
+
+msgid "Month"
+msgstr "Monat"
+
+msgid "Week"
+msgstr "Woche"
+
+msgid "Day"
+msgstr "Tag"
+
+msgid "Today"
+msgstr "Heute"
+
+msgid "Previous"
+msgstr "Zurück"
+
+msgid "Next"
+msgstr "Weiter"
+
+msgid "Open order"
+msgstr "Bestellung öffnen"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Change date / time"
+msgstr "Datum / Uhrzeit ändern"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Notify the customer by email?"
+msgstr "Kunden per E-Mail benachrichtigen?"
+
+msgid "Save and email the customer"
+msgstr "Speichern und Kunden benachrichtigen"
+
+msgid "Save without email"
+msgstr "Ohne E-Mail speichern"
+
+msgid "Move %1$s to %2$s?"
+msgstr "%1$s auf %2$s verschieben?"
+
+msgid "Block day"
+msgstr "Tag sperren"
+
+msgid "Unblock day"
+msgstr "Tag entsperren"
+
+msgid "Block"
+msgstr "Sperren"
+
+msgid "Unblock"
+msgstr "Entsperren"
+
+msgid "Blocked"
+msgstr "Gesperrt"
+
+msgid "Closed"
+msgstr "Geschlossen"
+
+msgid "Full"
+msgstr "Voll"
+
+msgid "Customer"
+msgstr "Kunde"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Products"
+msgstr "Produkte"
+
+msgid "Time"
+msgstr "Uhrzeit"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Order total"
+msgstr "Bestellsumme"
+
+msgid "Nothing planned."
+msgstr "Nichts geplant."
+
+msgid "Something went wrong. Please reload the page."
+msgstr "Etwas ist schiefgelaufen. Bitte laden Sie die Seite neu."
+
+msgid "Time windows"
+msgstr "Zeitfenster"
+
+msgid "No time"
+msgstr "Ohne Uhrzeit"
+
+msgid "Own entry"
+msgstr "Eigener Eintrag"
+
+msgid "External calendar"
+msgstr "Externer Kalender"
+
+msgid "Tip: drag an order to another day or time."
+msgstr "Tipp: Ziehen Sie eine Bestellung auf einen anderen Tag oder eine andere Uhrzeit."
+
+msgid "Order not found."
+msgstr "Bestellung nicht gefunden."
+
+msgid "Please choose a valid date and time."
+msgstr "Bitte wählen Sie ein gültiges Datum und eine gültige Uhrzeit."
+
+msgid "Modules"
+msgstr "Module"
+
+msgid "Customers"
+msgstr "Kunden"
+
+msgid "More"
+msgstr "Mehr"
+
+msgid "Settings sections"
+msgstr "Einstellungsbereiche"
+
+msgid "Days and limits"
+msgstr "Tage und Limits"
+
+msgid "Delivery times and prices"
+msgstr "Lieferzeiten und Preise"
+
+msgid "Place and look"
+msgstr "Ort und Aussehen"
+
+msgid "Ready"
+msgstr "Fertig"
+
+msgid "Setup wizard"
+msgstr "Einrichtungsassistent"
+
+msgid "A few short steps and your shop takes delivery dates. Everything can be changed later in the settings; a skipped step changes nothing."
+msgstr "Ein paar kurze Schritte und Ihr Shop nimmt Liefertermine an. Alles lässt sich später in den Einstellungen ändern; ein übersprungener Schritt ändert nichts."
+
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "Schritt %1$d von %2$d: %3$s"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Skip this step"
+msgstr "Diesen Schritt überspringen"
+
+msgid "Save and continue"
+msgstr "Speichern und weiter"
+
+msgid "On which days do you deliver?"
+msgstr "An welchen Tagen liefern Sie?"
+
+msgid "How many days do you need to prepare an order?"
+msgstr "Wie viele Tage brauchen Sie, um eine Bestellung vorzubereiten?"
+
+msgid "0 = orders for today, 1 = from tomorrow, 2 = from the day after tomorrow."
+msgstr "0 = Bestellungen für heute, 1 = ab morgen, 2 = ab übermorgen."
+
+msgid "How far ahead can customers book?"
+msgstr "Wie weit im Voraus können Kunden buchen?"
+
+msgid "How many deliveries can you do in one day?"
+msgstr "Wie viele Lieferungen schaffen Sie an einem Tag?"
+
+msgid "When a day is full, customers can't choose it. 0 = no limit."
+msgstr "Ist ein Tag voll, können Kunden ihn nicht wählen. 0 = kein Limit."
+
+msgid "The customer picks a time window, e.g. 10:00–12:00."
+msgstr "Der Kunde wählt ein Zeitfenster, z. B. 10:00–12:00."
+
+msgid "The customer picks an exact time, e.g. 14:15."
+msgstr "Der Kunde wählt eine genaue Uhrzeit, z. B. 14:15."
+
+msgid "An exact time over midnight, e.g. 02:15 — for surprises at night."
+msgstr "Eine genaue Uhrzeit über Mitternacht, z. B. 02:15 — für Überraschungen in der Nacht."
+
+msgid "Which kinds of delivery do you offer, and what do they cost?"
+msgstr "Welche Lieferarten bieten Sie an und was kosten sie?"
+
+msgid "The price becomes the shipping cost of the order. Lengths of time windows, steps and limits are in the settings (Delivery options & prices)."
+msgstr "Der Preis wird zu den Versandkosten der Bestellung. Fensterlängen, Schritte und Limits stehen in den Einstellungen (Lieferoptionen & Preise)."
+
+msgid "Public holidays in Poland count as Sundays (price and limits)"
+msgstr "Gesetzliche Feiertage in Polen zählen wie Sonntage (Preis und Limits)"
+
+msgid "Where should the delivery box appear on the checkout?"
+msgstr "Wo soll die Lieferauswahl an der Kasse erscheinen?"
+
+msgid "With Elementor, FunnelKit or another checkout builder the box finds its place by itself; it can also be placed exactly with a block, a widget or a shortcode."
+msgstr "Mit Elementor, FunnelKit oder einem anderen Kassen-Baukasten findet die Auswahl ihren Platz selbst; sie lässt sich auch genau per Block, Widget oder Shortcode platzieren."
+
+msgid "Look"
+msgstr "Aussehen"
+
+msgid "Like my theme (colours of the site)"
+msgstr "Wie mein Theme (Farben der Website)"
+
+msgid "Colours, corners and sizes one by one, with a live preview: Settings → Appearance."
+msgstr "Farben, Ecken und Größen einzeln, mit Live-Vorschau: Einstellungen → Aussehen."
+
+msgid "Ready! Here is what is set up"
+msgstr "Fertig! Das ist eingerichtet"
+
+msgid "Last step: place a test order"
+msgstr "Letzter Schritt: eine Testbestellung aufgeben"
+
+msgid "add any product to the cart and go to the checkout as a customer would. Then you'll see the order in the delivery calendar."
+msgstr "legen Sie ein beliebiges Produkt in den Warenkorb und gehen Sie wie ein Kunde zur Kasse. Dann sehen Sie die Bestellung im Lieferkalender."
+
+msgid "Go to the settings"
+msgstr "Zu den Einstellungen"
+
+msgid "Open the shop and test"
+msgstr "Shop öffnen und testen"
+
+msgid "The \"Delivery by date\" method is in a WooCommerce shipping zone"
+msgstr "Die Versandart „Lieferung nach Datum“ ist in einer WooCommerce-Versandzone"
+
+msgid "Add it in WooCommerce → Shipping"
+msgstr "Fügen Sie sie unter WooCommerce → Versand hinzu"
+
+msgid "Working days are set"
+msgstr "Arbeitstage sind eingestellt"
+
+msgid "Choose the days"
+msgstr "Tage wählen"
+
+msgid "At least one kind of delivery with a price"
+msgstr "Mindestens eine Lieferart mit Preis"
+
+msgid "Set times and prices"
+msgstr "Zeiten und Preise festlegen"
+
+msgid "The shop has a checkout page"
+msgstr "Der Shop hat eine Kassenseite"
+
+msgid "Choose it in WooCommerce → Advanced"
+msgstr "Wählen Sie sie unter WooCommerce → Erweitert"
+
+msgid "A first order with a delivery date (a test order is enough)"
+msgstr "Eine erste Bestellung mit Liefertermin (eine Testbestellung genügt)"
+
+msgid "Quick start: %1$d of %2$d done"
+msgstr "Schnellstart: %1$d von %2$d erledigt"
+
+msgid "not done yet"
+msgstr "noch nicht erledigt"
+
+msgid "Run the setup wizard"
+msgstr "Einrichtungsassistent starten"
+
+msgid "Help"
+msgstr "Hilfe"
+
+msgid "On which days you deliver, how many days you need to prepare, how many deliveries fit in a day, days off."
+msgstr "An welchen Tagen Sie liefern, wie viele Tage Sie zur Vorbereitung brauchen, wie viele Lieferungen an einen Tag passen, freie Tage."
+
+msgid "Delivery → General"
+msgstr "Lieferung → Allgemein"
+
+msgid "Time windows, exact times and night: hours, step, limits and three prices (Monday–Saturday, Sunday, holiday). The price becomes the shipping cost."
+msgstr "Zeitfenster, genaue Uhrzeiten und Nacht: Stunden, Schritt, Limits und drei Preise (Montag–Samstag, Sonntag, Feiertag). Der Preis wird zu den Versandkosten."
+
+msgid "Delivery → Delivery options & prices"
+msgstr "Lieferung → Lieferoptionen & Preise"
+
+msgid "Place on the checkout"
+msgstr "Platz an der Kasse"
+
+msgid "Before or after the address, or exactly where you want with the block, the Elementor widget or the [dayslot_checkout_field] shortcode. FunnelKit and other builders are found automatically."
+msgstr "Vor oder nach der Adresse oder genau dort, wo Sie wollen — mit dem Block, dem Elementor-Widget oder dem Shortcode [dayslot_checkout_field]. FunnelKit und andere Baukästen werden automatisch erkannt."
+
+msgid "Checkout → Checkout"
+msgstr "Kasse → Kasse"
+
+msgid "Colours, corners, sizes and ready-made looks, with a live preview on a phone and a computer."
+msgstr "Farben, Ecken, Größen und fertige Looks, mit Live-Vorschau auf Telefon und Computer."
+
+msgid "Checkout → Appearance"
+msgstr "Kasse → Aussehen"
+
+msgid "Texts and language"
+msgstr "Texte und Sprache"
+
+msgid "The plugin speaks the language of your WordPress. Any text customers see can be changed."
+msgstr "Das Plugin spricht die Sprache Ihres WordPress. Jeder Text, den Kunden sehen, lässt sich ändern."
+
+msgid "More → Texts"
+msgstr "Mehr → Texte"
+
+msgid "Calendar and your phone"
+msgstr "Kalender und Ihr Telefon"
+
+msgid "All orders in a month / week / day view; a private link puts them into Google Calendar, iPhone or Outlook."
+msgstr "Alle Bestellungen in Monats-, Wochen- und Tagesansicht; ein privater Link bringt sie in Google Kalender, iPhone oder Outlook."
+
+msgid "Calendar → Calendar sync"
+msgstr "Kalender → Kalender-Synchronisierung"
+
+msgid "Pickup, delivery zone and km"
+msgstr "Abholung, Liefergebiet und km"
+
+msgid "Free pickup with its own hours; a zone for your city and a price per km outside it (your own Google key)."
+msgstr "Kostenlose Abholung mit eigenen Zeiten; eine Zone für Ihre Stadt und ein Preis pro km außerhalb (Ihr eigener Google-Schlüssel)."
+
+msgid "Delivery → Pickup"
+msgstr "Lieferung → Abholung"
+
+msgid "Delivery → Delivery zone"
+msgstr "Lieferung → Liefergebiet"
+
+msgid "Checkout and My Account in your design"
+msgstr "Kasse und Mein Konto in Ihrem Design"
+
+msgid "The whole checkout and My Account in the same look as the delivery box; customers change the date themselves."
+msgstr "Die ganze Kasse und Mein Konto im selben Look wie die Lieferauswahl; Kunden ändern den Termin selbst."
+
+msgid "Checkout → Checkout design"
+msgstr "Kasse → Kassen-Design"
+
+msgid "Customers → My Account"
+msgstr "Kunden → Mein Konto"
+
+msgid "The delivery box does not show on the checkout."
+msgstr "Die Lieferauswahl erscheint nicht an der Kasse."
+
+msgid "Check the Quick start list above: the \"Delivery by date\" method must be in a WooCommerce shipping zone that covers the customer's address. With a page builder, put the \"Delivery date & time\" widget or block on the checkout page. Products that don't need shipping (virtual) don't show it."
+msgstr "Prüfen Sie die Schnellstart-Liste oben: Die Versandart „Lieferung nach Datum“ muss in einer WooCommerce-Versandzone sein, die die Kundenadresse abdeckt. Mit einem Page-Builder setzen Sie das Widget oder den Block „Lieferdatum & Uhrzeit“ auf die Kassenseite. Produkte ohne Versand (virtuell) zeigen sie nicht."
+
+msgid "A day can't be chosen."
+msgstr "Ein Tag kann nicht gewählt werden."
+
+msgid "It is a day off, too early (preparation time) or full: the daily limit or all time windows are taken. The admin calendar shows how many places are used (e.g. 2/5)."
+msgstr "Es ist ein freier Tag, zu früh (Vorbereitungszeit) oder voll: Das Tageslimit oder alle Zeitfenster sind belegt. Der Admin-Kalender zeigt, wie viele Plätze belegt sind (z. B. 2/5)."
+
+msgid "A time shows \"full\"."
+msgstr "Eine Uhrzeit zeigt „voll“."
+
+msgid "The limit of that time window (or of the night) is reached. Change it in Delivery options & prices, field \"Max orders\"; 0 = no limit."
+msgstr "Das Limit dieses Zeitfensters (oder der Nacht) ist erreicht. Ändern Sie es unter Lieferoptionen & Preise, Feld „Max. Bestellungen“; 0 = kein Limit."
+
+msgid "The price does not change on Sunday or a holiday."
+msgstr "Der Preis ändert sich am Sonntag oder Feiertag nicht."
+
+msgid "Fill in the Sunday price of each delivery kind; an empty holiday price is the same as Sunday. Polish holidays are counted automatically when chosen in General."
+msgstr "Tragen Sie bei jeder Lieferart den Sonntagspreis ein; ein leerer Feiertagspreis ist wie Sonntag. Polnische Feiertage werden automatisch gezählt, wenn unter Allgemein gewählt."
+
+msgid "Kilometres are not counted."
+msgstr "Kilometer werden nicht berechnet."
+
+msgid "A delivery zone must be saved (Delivery zone tab: find your city, \"Use this boundary\", Save) and a Google API key added. Without the key only the city name is checked."
+msgstr "Ein Liefergebiet muss gespeichert sein (Tab Liefergebiet: Stadt suchen, „Diese Grenze verwenden“, Speichern) und ein Google-API-Schlüssel hinterlegt. Ohne Schlüssel wird nur der Stadtname geprüft."
+
+msgid "How do I move an order to another day?"
+msgstr "Wie verschiebe ich eine Bestellung auf einen anderen Tag?"
+
+msgid "In the admin calendar drag the order to another day or time, or change it on the order page. You are asked whether to e-mail the customer."
+msgstr "Ziehen Sie die Bestellung im Admin-Kalender auf einen anderen Tag oder eine andere Uhrzeit oder ändern Sie sie auf der Bestellseite. Sie werden gefragt, ob der Kunde eine E-Mail bekommt."
+
+msgid "Can I switch off what I don't need?"
+msgstr "Kann ich ausschalten, was ich nicht brauche?"
+
+msgid "Yes: More → Modules. A switched-off module isn't loaded at all, so it doesn't slow the site down. Your settings stay and come back when you switch it on."
+msgstr "Ja: Mehr → Module. Ein ausgeschaltetes Modul wird gar nicht geladen und verlangsamt die Website nicht. Ihre Einstellungen bleiben und kommen beim Einschalten zurück."
+
+msgid "Does it slow down my shop?"
+msgstr "Verlangsamt es meinen Shop?"
+
+msgid "No: on the home page, the catalogue and product pages the plugin loads no files and makes no database queries. On the checkout it adds about 10 KB."
+msgstr "Nein: Auf der Startseite, im Katalog und auf Produktseiten lädt das Plugin keine Dateien und macht keine Datenbankabfragen. An der Kasse kommen etwa 10 KB dazu."
+
+msgid "Customers choose delivery or pickup, a date and a time at checkout; the price depends on the kind of delivery and the day. Here is what to set and where."
+msgstr "Kunden wählen an der Kasse Lieferung oder Abholung, Datum und Uhrzeit; der Preis hängt von Lieferart und Tag ab. Hier steht, was Sie wo einstellen."
+
+msgid "Quick start"
+msgstr "Schnellstart"
+
+msgid "Guide with pictures and videos"
+msgstr "Anleitung mit Bildern und Videos"
+
+msgid "What to set and where"
+msgstr "Was Sie wo einstellen"
+
+msgid "Questions"
+msgstr "Fragen"
+
+msgid "January"
+msgstr "Januar"
+
+msgid "February"
+msgstr "Februar"
+
+msgid "March"
+msgstr "März"
+
+msgid "April"
+msgstr "April"
+
+msgid "May"
+msgstr "Mai"
+
+msgid "June"
+msgstr "Juni"
+
+msgid "July"
+msgstr "Juli"
+
+msgid "August"
+msgstr "August"
+
+msgid "September"
+msgstr "September"
+
+msgid "October"
+msgstr "Oktober"
+
+msgid "November"
+msgstr "November"
+
+msgid "December"
+msgstr "Dezember"
+
+msgid "%d January"
+msgstr "%d. Januar"
+
+msgid "%d February"
+msgstr "%d. Februar"
+
+msgid "%d March"
+msgstr "%d. März"
+
+msgid "%d April"
+msgstr "%d. April"
+
+msgid "%d May"
+msgstr "%d. Mai"
+
+msgid "%d June"
+msgstr "%d. Juni"
+
+msgid "%d July"
+msgstr "%d. Juli"
+
+msgid "%d August"
+msgstr "%d. August"
+
+msgid "%d September"
+msgstr "%d. September"
+
+msgid "%d October"
+msgstr "%d. Oktober"
+
+msgid "%d November"
+msgstr "%d. November"
+
+msgid "%d December"
+msgstr "%d. Dezember"
+
+msgid "Monday"
+msgstr "Montag"
+
+msgid "Tuesday"
+msgstr "Dienstag"
+
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+msgid "Thursday"
+msgstr "Donnerstag"
+
+msgid "Friday"
+msgstr "Freitag"
+
+msgid "Saturday"
+msgstr "Samstag"
+
+msgid "Sun"
+msgstr "So"
+
+msgid "Mon"
+msgstr "Mo"
+
+msgid "Tue"
+msgstr "Di"
+
+msgid "Wed"
+msgstr "Mi"
+
+msgid "Thu"
+msgstr "Do"
+
+msgid "Fri"
+msgstr "Fr"
+
+msgid "Sat"
+msgstr "Sa"
+
+msgid "e.g. 2-hour window"
+msgstr "z. B. 2-Stunden-Fenster"
+
+msgid "Dayslot PRO needs the free plugin \"Dayslot for WooCommerce\". Please install and activate it."
+msgstr "Dayslot PRO benötigt das kostenlose Plugin „Dayslot for WooCommerce“. Bitte installieren und aktivieren Sie es."
+
+msgid "Calendar entries"
+msgstr "Kalendereinträge"
+
+msgid "Please choose a valid date."
+msgstr "Bitte wählen Sie ein gültiges Datum."
+
+msgid "Entry"
+msgstr "Eintrag"
+
+msgid "+ Add entry"
+msgstr "+ Eintrag hinzufügen"
+
+msgid "New calendar entry"
+msgstr "Neuer Kalendereintrag"
+
+msgid "Edit entry"
+msgstr "Eintrag bearbeiten"
+
+msgid "Title (e.g. \"Order by phone – Anna\")"
+msgstr "Titel (z. B. „Telefonbestellung – Anna“)"
+
+msgid "To (optional)"
+msgstr "Bis (optional)"
+
+msgid "Takes a place (counts toward the day and time-window limits)"
+msgstr "Belegt einen Platz (zählt zu den Tages- und Zeitfensterlimits)"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Delete this entry?"
+msgstr "Diesen Eintrag löschen?"
+
+msgid "yes"
+msgstr "ja"
+
+msgid "no"
+msgstr "nein"
+
+msgid "Pickup date"
+msgstr "Abholdatum"
+
+msgid "Pickup time"
+msgstr "Abholzeit"
+
+msgid "Please choose pickup."
+msgstr "Bitte wählen Sie die Abholung."
+
+msgid "Pickup address"
+msgstr "Abholadresse"
+
+msgid "Customers can choose delivery or pickup"
+msgstr "Kunden können Lieferung oder Abholung wählen"
+
+msgid "Pickup only (no delivery)"
+msgstr "Nur Abholung (keine Lieferung)"
+
+msgid "Pickup is free. The customer chooses an exact time."
+msgstr "Abholung ist kostenlos. Der Kunde wählt eine genaue Uhrzeit."
+
+msgid "Opening hours"
+msgstr "Öffnungszeiten"
+
+msgid "every"
+msgstr "alle"
+
+msgid "min"
+msgstr "Min."
+
+msgid "Closed for pickup on:"
+msgstr "Keine Abholung am:"
+
+msgid "Limits"
+msgstr "Limits"
+
+msgid "Max pickups per day"
+msgstr "Max. Abholungen pro Tag"
+
+msgid "Max pickups at the same time"
+msgstr "Max. Abholungen zur gleichen Zeit"
+
+msgid "0 = no limit. Pickups don't use up delivery places."
+msgstr "0 = kein Limit. Abholungen verbrauchen keine Lieferplätze."
+
+msgid "Button: pickup"
+msgstr "Schaltfläche: Abholung"
+
+msgid "Text under the button"
+msgstr "Text unter der Schaltfläche"
+
+msgid "Price text"
+msgstr "Preistext"
+
+msgid "Date title for pickup"
+msgstr "Datumstitel für Abholung"
+
+msgid "Time title for pickup"
+msgstr "Uhrzeittitel für Abholung"
+
+msgid "We can't take delivery orders to this address online. Please contact us and we'll find a solution."
+msgstr "Lieferungen an diese Adresse können wir online nicht annehmen. Bitte kontaktieren Sie uns, wir finden eine Lösung."
+
+msgid "Zone"
+msgstr "Zone"
+
+msgid "mi"
+msgstr "mi"
+
+msgid "km"
+msgstr "km"
+
+msgid "Outside the zone: %1$d %2$s × %3$s"
+msgstr "Außerhalb der Zone: %1$d %2$s × %3$s"
+
+msgid "Your address is in our delivery zone (%s)."
+msgstr "Ihre Adresse liegt in unserem Liefergebiet (%s)."
+
+msgid "%1$s = %2$s is added to the delivery price."
+msgstr "%1$s = %2$s wird zum Lieferpreis addiert."
+
+msgid "We couldn't find this address on the map. Please check it — otherwise we'll confirm the delivery price with you."
+msgstr "Wir konnten diese Adresse nicht auf der Karte finden. Bitte prüfen Sie sie — sonst bestätigen wir den Lieferpreis mit Ihnen."
+
+msgid "We couldn't calculate the distance automatically right now. You can place the order — we'll confirm the delivery price with you."
+msgstr "Wir konnten die Entfernung gerade nicht automatisch berechnen. Sie können bestellen — wir bestätigen den Lieferpreis mit Ihnen."
+
+msgid "Distance could not be calculated automatically — check the delivery price manually."
+msgstr "Entfernung konnte nicht automatisch berechnet werden — Lieferpreis manuell prüfen."
+
+msgid "Check the distance manually: it could not be calculated automatically for this address."
+msgstr "Entfernung manuell prüfen: Für diese Adresse konnte sie nicht automatisch berechnet werden."
+
+msgid "Distance outside the zone"
+msgstr "Entfernung außerhalb der Zone"
+
+msgid "%1$d %2$s (%3$s %2$s by road from the zone border)"
+msgstr "%1$d %2$s (%3$s %2$s auf der Straße ab der Zonengrenze)"
+
+msgid "Delivery zone"
+msgstr "Liefergebiet"
+
+msgid "Distance"
+msgstr "Entfernung"
+
+msgid "check manually"
+msgstr "manuell prüfen"
+
+msgid "Type a city name."
+msgstr "Geben Sie einen Stadtnamen ein."
+
+msgid "No city boundary found. Try \"City, Country\" or draw your own zone."
+msgstr "Keine Stadtgrenze gefunden. Versuchen Sie „Stadt, Land“ oder zeichnen Sie eine eigene Zone."
+
+msgid "Address not found."
+msgstr "Adresse nicht gefunden."
+
+msgid "Paste the key first."
+msgstr "Fügen Sie zuerst den Schlüssel ein."
+
+msgid "Geocoding API: "
+msgstr "Geocoding API: "
+
+msgid "Geocoding works, but Routes API: "
+msgstr "Geocoding funktioniert, aber Routes API: "
+
+msgid "The key works: found \"%s\" and calculated a test route."
+msgstr "Der Schlüssel funktioniert: „%s“ gefunden und eine Testroute berechnet."
+
+msgid "City (OpenStreetMap boundary)"
+msgstr "Stadt (OpenStreetMap-Grenze)"
+
+msgid "Own zone (draw on the map)"
+msgstr "Eigene Zone (auf der Karte zeichnen)"
+
+msgid "Radius around the shop"
+msgstr "Radius um den Shop"
+
+msgid "Zone name"
+msgstr "Name der Zone"
+
+msgid "Extra price in this zone"
+msgstr "Aufpreis in dieser Zone"
+
+msgid "Find boundary"
+msgstr "Grenze suchen"
+
+msgid "Update boundary"
+msgstr "Grenze aktualisieren"
+
+msgid "Use this boundary"
+msgstr "Diese Grenze verwenden"
+
+msgid "Edit on the map"
+msgstr "Auf der Karte bearbeiten"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Remove zone"
+msgstr "Zone entfernen"
+
+msgid "+ Add zone"
+msgstr "+ Zone hinzufügen"
+
+msgid "Radius"
+msgstr "Radius"
+
+msgid "Centre: shop address"
+msgstr "Mittelpunkt: Shop-Adresse"
+
+msgid "Find address"
+msgstr "Adresse suchen"
+
+msgid "Click the map to add points, drag points to move them, double-click a point to delete it."
+msgstr "Klicken Sie auf die Karte, um Punkte hinzuzufügen, ziehen Sie Punkte zum Verschieben, Doppelklick löscht einen Punkt."
+
+msgid "Searching…"
+msgstr "Suche…"
+
+msgid "%d points"
+msgstr "%d Punkte"
+
+msgid "No zones yet. Add the first one."
+msgstr "Noch keine Zonen. Fügen Sie die erste hinzu."
+
+msgid "Don't forget to save the changes."
+msgstr "Vergessen Sie nicht, die Änderungen zu speichern."
+
+msgid "Testing…"
+msgstr "Test…"
+
+msgid "Remove this zone?"
+msgstr "Diese Zone entfernen?"
+
+msgid "No delivery zone is saved yet, so the distance surcharge is not calculated."
+msgstr "Es ist noch kein Liefergebiet gespeichert, daher wird kein Entfernungszuschlag berechnet."
+
+msgid "Add a zone below (for a city: type its name, click \"Find boundary\", then \"Use this boundary\") and click \"Save Changes\"."
+msgstr "Fügen Sie unten eine Zone hinzu (für eine Stadt: Namen eingeben, „Grenze suchen“, dann „Diese Grenze verwenden“) und klicken Sie auf „Änderungen speichern“."
+
+msgid "Without a Google API key only the city name is checked and the distance can't be measured."
+msgstr "Ohne Google-API-Schlüssel wird nur der Stadtname geprüft und die Entfernung kann nicht gemessen werden."
+
+msgid "Where you deliver at the table price. Outside the zone the road distance from its border to the address is added: rounded up × the price per km. This works for any city or country."
+msgstr "Wohin Sie zum Tabellenpreis liefern. Außerhalb der Zone wird die Straßenentfernung von der Grenze zur Adresse addiert: aufgerundet × Preis pro km. Funktioniert für jede Stadt und jedes Land."
+
+msgid "Distance surcharge"
+msgstr "Entfernungszuschlag"
+
+msgid "Check the address against the delivery zones at checkout"
+msgstr "Adresse an der Kasse mit den Liefergebieten abgleichen"
+
+msgid "Zones"
+msgstr "Zonen"
+
+msgid "Zones are checked from the top. The first zone that contains the address wins. Map data © OpenStreetMap contributors."
+msgstr "Zonen werden von oben geprüft. Die erste Zone, die die Adresse enthält, gilt. Kartendaten © OpenStreetMap-Mitwirkende."
+
+msgid "Price outside the zone"
+msgstr "Preis außerhalb der Zone"
+
+msgid "Price per distance unit"
+msgstr "Preis pro Entfernungseinheit"
+
+msgid "mile"
+msgstr "Meile"
+
+msgid "One way, by road, from the nearest point of the zone border. The distance is rounded up (7.2 → 8)."
+msgstr "Einfache Strecke, auf der Straße, ab dem nächsten Punkt der Zonengrenze. Die Entfernung wird aufgerundet (7,2 → 8)."
+
+msgid "Maximum distance"
+msgstr "Maximale Entfernung"
+
+msgid "Further than this, delivery can't be ordered online and the customer sees the message below. 0 = no maximum."
+msgstr "Weiter entfernt kann nicht online bestellt werden und der Kunde sieht die Meldung unten. 0 = kein Maximum."
+
+msgid "Message \"please contact us\""
+msgstr "Meldung „bitte kontaktieren Sie uns“"
+
+msgid "Shop address"
+msgstr "Shop-Adresse"
+
+msgid "Centre of a radius zone and the start point of the calculator map."
+msgstr "Mittelpunkt einer Radius-Zone und Startpunkt der Rechnerkarte."
+
+msgid "Google API key"
+msgstr "Google-API-Schlüssel"
+
+msgid "Key"
+msgstr "Schlüssel"
+
+msgid "Check that the key works"
+msgstr "Prüfen, ob der Schlüssel funktioniert"
+
+msgid "Used only on your server — it never appears in the pages customers see. Without a key the distance surcharge is off: addresses whose city matches a \"City\" zone get the table price, all others see the \"contact us\" message."
+msgstr "Wird nur auf Ihrem Server verwendet — erscheint nie auf den Seiten, die Kunden sehen. Ohne Schlüssel ist der Entfernungszuschlag aus: Adressen, deren Stadt zu einer „Stadt“-Zone passt, erhalten den Tabellenpreis, alle anderen sehen die Meldung „kontaktieren Sie uns“."
+
+msgid "How to get a key (about 10 minutes)"
+msgstr "So erhalten Sie einen Schlüssel (ca. 10 Minuten)"
+
+msgid "Open console.cloud.google.com and sign in with a Google account."
+msgstr "Öffnen Sie console.cloud.google.com und melden Sie sich mit einem Google-Konto an."
+
+msgid "Create a project (top bar → Select a project → New project), e.g. \"Delivery\"."
+msgstr "Erstellen Sie ein Projekt (obere Leiste → Projekt auswählen → Neues Projekt), z. B. „Lieferung“."
+
+msgid "Billing → link a billing account (a card is required; Google gives a free monthly allowance — a small shop normally pays nothing)."
+msgstr "Abrechnung → Rechnungskonto verknüpfen (eine Karte ist nötig; Google gewährt ein kostenloses Monatskontingent — ein kleiner Shop zahlt normalerweise nichts)."
+
+msgid "APIs & Services → Library: enable \"Geocoding API\" and \"Routes API\"."
+msgstr "APIs & Dienste → Bibliothek: „Geocoding API“ und „Routes API“ aktivieren."
+
+msgid "APIs & Services → Credentials → Create credentials → API key. Copy it."
+msgstr "APIs & Dienste → Anmeldedaten → Anmeldedaten erstellen → API-Schlüssel. Kopieren Sie ihn."
+
+msgid "Click the new key → Application restrictions: \"IP addresses\" → add your server's IP (ask your hosting). API restrictions: \"Restrict key\" → tick Geocoding API and Routes API. Save."
+msgstr "Klicken Sie auf den neuen Schlüssel → Anwendungseinschränkungen: „IP-Adressen“ → IP Ihres Servers hinzufügen (fragen Sie Ihren Hoster). API-Einschränkungen: „Schlüssel einschränken“ → Geocoding API und Routes API anhaken. Speichern."
+
+msgid "Billing → Budgets & alerts: set a small monthly budget (e.g. 10) with email alerts."
+msgstr "Abrechnung → Budgets & Benachrichtigungen: ein kleines Monatsbudget (z. B. 10) mit E-Mail-Benachrichtigungen festlegen."
+
+msgid "Paste the key here, click \"Check that the key works\" and save."
+msgstr "Fügen Sie den Schlüssel hier ein, klicken Sie auf „Prüfen, ob der Schlüssel funktioniert“ und speichern Sie."
+
+msgid "Your server IP (as seen by this site): %s"
+msgstr "IP Ihres Servers (aus Sicht dieser Website): %s"
+
+msgid "Protection against abuse"
+msgstr "Schutz vor Missbrauch"
+
+msgid "new addresses per hour from one visitor (IP). Known addresses come from the cache and don't count."
+msgstr "neue Adressen pro Stunde von einem Besucher (IP). Bekannte Adressen kommen aus dem Cache und zählen nicht."
+
+msgid "Rules"
+msgstr "Regeln"
+
+msgid "Cut-off times"
+msgstr "Bestellschluss"
+
+msgid "Same-day orders until"
+msgstr "Bestellungen für heute bis"
+
+msgid "After this time today can't be chosen. Needs \"Preparation time\" = 0 in General. Empty = no cut-off."
+msgstr "Nach dieser Uhrzeit kann heute nicht mehr gewählt werden. Erfordert „Vorbereitungszeit“ = 0 unter Allgemein. Leer = kein Bestellschluss."
+
+msgid "Next-day orders until"
+msgstr "Bestellungen für morgen bis"
+
+msgid "After this time tomorrow can't be chosen. Example: 18:00."
+msgstr "Nach dieser Uhrzeit kann morgen nicht mehr gewählt werden. Beispiel: 18:00."
+
+msgid "Extra preparation time by category"
+msgstr "Zusätzliche Vorbereitungszeit nach Kategorie"
+
+msgid "For products that take longer — e.g. balloon arches need 3 days. The longest time in the cart wins."
+msgstr "Für Produkte, die länger dauern — z. B. Ballonbögen brauchen 3 Tage. Die längste Zeit im Warenkorb gilt."
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Earliest date (days from today)"
+msgstr "Frühestes Datum (Tage ab heute)"
+
+msgid "Categories without a date"
+msgstr "Kategorien ohne Datum"
+
+msgid "If every product in the cart is in these categories (gift cards, shipped items…), the date field is hidden."
+msgstr "Sind alle Produkte im Warenkorb in diesen Kategorien (Gutscheine, Versandartikel …), wird das Datumsfeld ausgeblendet."
+
+msgid "Customers can choose free pickup with an exact time."
+msgstr "Kunden können kostenlose Abholung mit genauer Uhrzeit wählen."
+
+msgid "Delivery zones and distance surcharge"
+msgstr "Liefergebiete und Entfernungszuschlag"
+
+msgid "Zone (city / polygon / radius) and price per km outside it (Google API key)."
+msgstr "Zone (Stadt / Polygon / Radius) und Preis pro km außerhalb (Google-API-Schlüssel)."
+
+msgid "Delivery cost calculator"
+msgstr "Lieferkostenrechner"
+
+msgid "Admin page: address → price, route on a map, text for the customer."
+msgstr "Admin-Seite: Adresse → Preis, Route auf der Karte, Text für den Kunden."
+
+msgid "Own calendar entries"
+msgstr "Eigene Kalendereinträge"
+
+msgid "Orders by phone / Instagram and personal things in the calendar; can take a place."
+msgstr "Bestellungen per Telefon / Instagram und Privates im Kalender; können einen Platz belegen."
+
+msgid "Extra checkout fields"
+msgstr "Zusätzliche Kassenfelder"
+
+msgid "Field builder: text, list, checkbox, phone, time, photo upload, prices and conditions."
+msgstr "Feld-Baukasten: Text, Liste, Checkbox, Telefon, Uhrzeit, Foto-Upload, Preise und Bedingungen."
+
+msgid "Ordering rules"
+msgstr "Bestellregeln"
+
+msgid "Cut-off times, extra preparation days per category, categories without a date."
+msgstr "Bestellschluss, zusätzliche Vorbereitungstage pro Kategorie, Kategorien ohne Datum."
+
+msgid "Rescheduling in My Account"
+msgstr "Terminänderung in Mein Konto"
+
+msgid "Customers change the date of their order themselves."
+msgstr "Kunden ändern das Datum ihrer Bestellung selbst."
+
+msgid "Reminders and daily plan"
+msgstr "Erinnerungen und Tagesplan"
+
+msgid "Reminder emails to customers and the plan of the day for you."
+msgstr "Erinnerungs-E-Mails an Kunden und der Tagesplan für Sie."
+
+msgid "Orders filter"
+msgstr "Bestellfilter"
+
+msgid "Filter the orders list by delivery date."
+msgstr "Bestellliste nach Lieferdatum filtern."
+
+msgid "Availability widget"
+msgstr "Verfügbarkeits-Widget"
+
+msgid "[dayslot_availability] shortcode and a calendar on product pages."
+msgstr "Shortcode [dayslot_availability] und ein Kalender auf Produktseiten."
+
+msgid "Import of external calendars"
+msgstr "Import externer Kalender"
+
+msgid "Busy days from Google / Apple calendars."
+msgstr "Belegte Tage aus Google- / Apple-Kalendern."
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Needs: %s."
+msgstr "Benötigt: %s."
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Long text"
+msgstr "Langer Text"
+
+msgid "Number"
+msgstr "Zahl"
+
+msgid "Choice from a list"
+msgstr "Auswahl aus einer Liste"
+
+msgid "Checkbox"
+msgstr "Checkbox"
+
+msgid "Photo upload"
+msgstr "Foto-Upload"
+
+msgid "Uploading…"
+msgstr "Wird hochgeladen…"
+
+msgid "The photo is too big."
+msgstr "Das Foto ist zu groß."
+
+msgid "(optional)"
+msgstr "(optional)"
+
+msgid "Please upload the photo for \"%s\" again."
+msgstr "Bitte laden Sie das Foto für „%s“ erneut hoch."
+
+msgid "Please fill in: %s"
+msgstr "Bitte ausfüllen: %s"
+
+msgid "Please reload the page and try again."
+msgstr "Bitte laden Sie die Seite neu und versuchen Sie es erneut."
+
+msgid "Too many uploads. Please try again later."
+msgstr "Zu viele Uploads. Bitte versuchen Sie es später erneut."
+
+msgid "Upload failed."
+msgstr "Upload fehlgeschlagen."
+
+msgid "Only photos (JPG, PNG, WebP, GIF) can be uploaded."
+msgstr "Nur Fotos (JPG, PNG, WebP, GIF) können hochgeladen werden."
+
+msgid "Extra fields"
+msgstr "Zusätzliche Felder"
+
+msgid "Label"
+msgstr "Beschriftung"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Show at step"
+msgstr "Anzeigen bei Schritt"
+
+msgid "1 – after the method"
+msgstr "1 – nach der Lieferart"
+
+msgid "2 – after the date"
+msgstr "2 – nach dem Datum"
+
+msgid "3 – after the time"
+msgstr "3 – nach der Uhrzeit"
+
+msgid "4 – \"Details\" at the end"
+msgstr "4 – „Details“ am Ende"
+
+msgid "Hint under the field"
+msgstr "Hinweis unter dem Feld"
+
+msgid "List options — one per line, optional price after \"|\" (e.g. \"Upper floor without lift | 20\")"
+msgstr "Listenoptionen — eine pro Zeile, optionaler Preis nach „|“ (z. B. „Obere Etage ohne Aufzug | 20“)"
+
+msgid "Price and conditions"
+msgstr "Preis und Bedingungen"
+
+msgid "Adds a price (%s) when filled / ticked"
+msgstr "Fügt einen Preis (%s) hinzu, wenn ausgefüllt / angehakt"
+
+msgid "Show for"
+msgstr "Anzeigen für"
+
+msgid "Delivery and pickup"
+msgstr "Lieferung und Abholung"
+
+msgid "Delivery only"
+msgstr "Nur Lieferung"
+
+msgid "Pickup only"
+msgstr "Nur Abholung"
+
+msgid "Only for product categories"
+msgstr "Nur für Produktkategorien"
+
+msgid "Only for delivery options"
+msgstr "Nur für Lieferoptionen"
+
+msgid "Nothing selected = no condition. Hold Ctrl / Cmd to select several."
+msgstr "Nichts ausgewählt = keine Bedingung. Strg / Cmd gedrückt halten, um mehrere zu wählen."
+
+msgid "Required"
+msgstr "Pflichtfeld"
+
+msgid "Extra questions in the delivery box at checkout. The order here is the order on the checkout: drag a row by ⋮⋮ or use ↑ ↓. \"Show at step\" decides where a field appears (after the method, the date, the time, or in \"Details\" at the end). Click \"Save Changes\" afterwards."
+msgstr "Zusätzliche Fragen im Lieferbereich der Kasse. Die Reihenfolge hier ist die Reihenfolge an der Kasse: Zeile an ⋮⋮ ziehen oder ↑ ↓ nutzen. „Anzeigen bei Schritt“ bestimmt, wo ein Feld erscheint (nach der Lieferart, dem Datum, der Uhrzeit oder in „Details“ am Ende). Danach auf „Änderungen speichern“ klicken."
+
+msgid "+ Add field"
+msgstr "+ Feld hinzufügen"
+
+msgid "Add example fields"
+msgstr "Beispielfelder hinzufügen"
+
+msgid "Title of step 4"
+msgstr "Titel von Schritt 4"
+
+msgid "Maximum photo size"
+msgstr "Maximale Fotogröße"
+
+msgid "Only images (JPG, PNG, WebP, GIF) are accepted; the file is checked and renamed, and the folder can't run scripts."
+msgstr "Nur Bilder (JPG, PNG, WebP, GIF) werden angenommen; die Datei wird geprüft und umbenannt, und der Ordner kann keine Skripte ausführen."
+
+msgid "Cost calculator"
+msgstr "Kostenrechner"
+
+msgid "Calculating…"
+msgstr "Wird berechnet…"
+
+msgid "Copied — paste it into Messenger, Instagram or SMS."
+msgstr "Kopiert — fügen Sie es in Messenger, Instagram oder SMS ein."
+
+msgid "Added to the calendar."
+msgstr "Zum Kalender hinzugefügt."
+
+msgid "Open the calendar"
+msgstr "Kalender öffnen"
+
+msgid "Zone border"
+msgstr "Zonengrenze"
+
+msgid "Set up your delivery zone first:"
+msgstr "Richten Sie zuerst Ihr Liefergebiet ein:"
+
+msgid "Settings → Delivery zone"
+msgstr "Einstellungen → Liefergebiet"
+
+msgid "Delivery address"
+msgstr "Lieferadresse"
+
+msgid "Delivery option and time"
+msgstr "Lieferoption und Uhrzeit"
+
+msgid "Customer (for the calendar, optional)"
+msgstr "Kunde (für den Kalender, optional)"
+
+msgid "Phone (optional)"
+msgstr "Telefon (optional)"
+
+msgid "Calculate"
+msgstr "Berechnen"
+
+msgid "Final price (you can change it)"
+msgstr "Endpreis (änderbar)"
+
+msgid "Text for the customer"
+msgstr "Text für den Kunden"
+
+msgid "Copy price for the customer"
+msgstr "Preis für den Kunden kopieren"
+
+msgid "Add to calendar"
+msgstr "Zum Kalender hinzufügen"
+
+msgid "Recent calculations"
+msgstr "Letzte Berechnungen"
+
+msgid "Use"
+msgstr "Verwenden"
+
+msgid "Nothing yet."
+msgstr "Noch nichts."
+
+msgid "Text template for customers:"
+msgstr "Textvorlage für Kunden:"
+
+msgid "Please fill in the address, date and time."
+msgstr "Bitte Adresse, Datum und Uhrzeit ausfüllen."
+
+msgid "Inside the delivery zone"
+msgstr "Im Liefergebiet"
+
+msgid "Outside the delivery zone"
+msgstr "Außerhalb des Liefergebiets"
+
+msgid "Too far for online orders"
+msgstr "Zu weit für Online-Bestellungen"
+
+msgid "Not in a zone (no Google key — only city names are checked)"
+msgstr "In keiner Zone (kein Google-Schlüssel — nur Stadtnamen werden geprüft)"
+
+msgid "Could not calculate — check the address"
+msgstr "Konnte nicht berechnet werden — Adresse prüfen"
+
+msgid "Not enough address details"
+msgstr "Zu wenige Adressangaben"
+
+msgid "No delivery zone saved yet — the distance is not calculated. Open Settings → Delivery zone, find your city boundary, click \"Use this boundary\" and save."
+msgstr "Noch kein Liefergebiet gespeichert — die Entfernung wird nicht berechnet. Öffnen Sie Einstellungen → Liefergebiet, suchen Sie Ihre Stadtgrenze, klicken Sie auf „Diese Grenze verwenden“ und speichern Sie."
+
+msgid "Calculator: text for customers"
+msgstr "Rechner: Text für Kunden"
+
+msgid "Placeholders: {date} {time} {address} {total} {breakdown}"
+msgstr "Platzhalter: {date} {time} {address} {total} {breakdown}"
+
+msgid "Any delivery date"
+msgstr "Beliebiges Lieferdatum"
+
+msgid "Delivery today"
+msgstr "Lieferung heute"
+
+msgid "Delivery tomorrow"
+msgstr "Lieferung morgen"
+
+msgid "Delivery in the next 7 days"
+msgstr "Lieferung in den nächsten 7 Tagen"
+
+msgid "All upcoming deliveries"
+msgstr "Alle kommenden Lieferungen"
+
+msgid "Delivery on…"
+msgstr "Lieferung am…"
+
+msgid "See you soon!"
+msgstr "Bis bald!"
+
+msgid "Your delivery is coming"
+msgstr "Ihre Lieferung kommt"
+
+msgid "[%1$s] Reminder about order #%2$s"
+msgstr "[%1$s] Erinnerung an Bestellung #%2$s"
+
+msgid "A quick reminder about picking up your order:"
+msgstr "Eine kurze Erinnerung an die Abholung Ihrer Bestellung:"
+
+msgid "A quick reminder about the delivery of your order:"
+msgstr "Eine kurze Erinnerung an die Lieferung Ihrer Bestellung:"
+
+msgid "If anything has changed, just reply to this email."
+msgstr "Falls sich etwas geändert hat, antworten Sie einfach auf diese E-Mail."
+
+msgid "Delivery reminder sent to the customer."
+msgstr "Liefererinnerung an den Kunden gesendet."
+
+msgid "Plan for %1$s — %2$d orders"
+msgstr "Plan für %1$s — %2$d Bestellungen"
+
+msgid "No deliveries or pickups today."
+msgstr "Heute keine Lieferungen oder Abholungen."
+
+msgid "Busy"
+msgstr "Belegt"
+
+msgid "Your calendar → busy days on the website"
+msgstr "Ihr Kalender → belegte Tage auf der Website"
+
+msgid "Calendars synced."
+msgstr "Kalender synchronisiert."
+
+msgid "Paste iCal links of calendars where you note orders taken by phone, Instagram etc. One per line."
+msgstr "Fügen Sie iCal-Links von Kalendern ein, in denen Sie telefonische, Instagram- usw. Bestellungen notieren. Einer pro Zeile."
+
+msgid "Google Calendar: calendar settings → Integrate calendar → Secret address in iCal format."
+msgstr "Google Kalender: Kalendereinstellungen → Kalender integrieren → Privatadresse im iCal-Format."
+
+msgid "Tip: you can also add entries directly in the plugin calendar (\"+ Add entry\")."
+msgstr "Tipp: Sie können Einträge auch direkt im Plugin-Kalender hinzufügen („+ Eintrag hinzufügen“)."
+
+msgid "Each event counts as one order toward the daily limit"
+msgstr "Jeder Termin zählt als eine Bestellung für das Tageslimit"
+
+msgid "Any event blocks the whole day"
+msgstr "Jeder Termin sperrt den ganzen Tag"
+
+msgid "Last sync: %1$s — %2$d of %3$d calendars OK."
+msgstr "Letzte Synchronisierung: %1$s — %2$d von %3$d Kalendern OK."
+
+msgid "Sync now"
+msgstr "Jetzt synchronisieren"
+
+msgid "The website checks your calendar every 30 minutes. Repeating events: only the first occurrence is used."
+msgstr "Die Website prüft Ihren Kalender alle 30 Minuten. Wiederkehrende Termine: nur das erste Vorkommen wird verwendet."
+
+msgid "This order can no longer be rescheduled online."
+msgstr "Diese Bestellung kann nicht mehr online verschoben werden."
+
+msgid "It's too close to the delivery date to change it online — please contact us."
+msgstr "Es ist zu kurz vor dem Liefertermin, um ihn online zu ändern — bitte kontaktieren Sie uns."
+
+msgid "The date of this order has already been changed — please contact us for further changes."
+msgstr "Das Datum dieser Bestellung wurde bereits geändert — für weitere Änderungen kontaktieren Sie uns bitte."
+
+msgid "Your delivery date has been changed."
+msgstr "Ihr Liefertermin wurde geändert."
+
+msgid "Change delivery date"
+msgstr "Liefertermin ändern"
+
+msgid "Save new date"
+msgstr "Neues Datum speichern"
+
+msgid "Customer changed the delivery date: %1$s → %2$s"
+msgstr "Kunde hat den Liefertermin geändert: %1$s → %2$s"
+
+msgid "Order #%s: delivery date changed by the customer"
+msgstr "Bestellung #%s: Liefertermin vom Kunden geändert"
+
+msgid "Open the order"
+msgstr "Bestellung öffnen"
+
+msgid "Changing the date in My Account"
+msgstr "Datum ändern in Mein Konto"
+
+msgid "Rescheduling"
+msgstr "Terminänderung"
+
+msgid "Customers can change the date of their order"
+msgstr "Kunden können das Datum ihrer Bestellung ändern"
+
+msgid "Email me when a customer changes a date"
+msgstr "Mir eine E-Mail senden, wenn ein Kunde ein Datum ändert"
+
+msgid "Allowed until"
+msgstr "Erlaubt bis"
+
+msgid "days before the delivery date"
+msgstr "Tage vor dem Liefertermin"
+
+msgid "Maximum changes per order"
+msgstr "Maximale Änderungen pro Bestellung"
+
+msgid "0 = unlimited"
+msgstr "0 = unbegrenzt"
+
+msgid "For orders with status"
+msgstr "Für Bestellungen mit Status"
+
+msgid "The delivery price is not recalculated when a customer changes the date (e.g. weekday → Sunday)."
+msgstr "Der Lieferpreis wird nicht neu berechnet, wenn ein Kunde das Datum ändert (z. B. Werktag → Sonntag)."
+
+msgid "Reminder to customers"
+msgstr "Erinnerung an Kunden"
+
+msgid "Send a reminder"
+msgstr "Erinnerung senden"
+
+msgid "days before, at"
+msgstr "Tage vorher, um"
+
+msgid "Daily plan for you"
+msgstr "Tagesplan für Sie"
+
+msgid "Email the list of today's deliveries and pickups at"
+msgstr "Liste der heutigen Lieferungen und Abholungen per E-Mail senden um"
+
+msgid "Several addresses separated by commas (e.g. you and your driver). Empty = site admin email."
+msgstr "Mehrere Adressen durch Kommas getrennt (z. B. Sie und Ihr Fahrer). Leer = E-Mail des Website-Admins."
+
+msgid "Emails are sent by WordPress cron, which runs when someone visits the site. On low-traffic sites they may arrive a little later."
+msgstr "E-Mails werden vom WordPress-Cron gesendet, der läuft, wenn jemand die Website besucht. Auf wenig besuchten Websites können sie etwas später ankommen."
+
+msgid "Available dates"
+msgstr "Verfügbare Termine"
+
+msgid "Calendar widget"
+msgstr "Kalender-Widget"
+
+msgid "Product pages"
+msgstr "Produktseiten"
+
+msgid "Show available dates under the \"Add to cart\" button"
+msgstr "Verfügbare Termine unter der Schaltfläche „In den Warenkorb“ anzeigen"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "On any page"
+msgstr "Auf jeder Seite"
+
+msgid "Paste this shortcode into any page or Elementor \"Shortcode\" widget. For pickup: [dayslot_availability mode=\"pickup\"]."
+msgstr "Fügen Sie diesen Shortcode in eine beliebige Seite oder ein Elementor-„Shortcode“-Widget ein. Für Abholung: [dayslot_availability mode=\"pickup\"]."
+
+msgid "My Account and reminders"
+msgstr "Mein Konto und Erinnerungen"
+
+msgid "Checkout page and style"
+msgstr "Kassenseite und Kassen-Design"
+
+msgid "The whole checkout in the look of the delivery box; a ready checkout page with one click."
+msgstr "Die ganze Kasse im Look der Lieferauswahl; eine fertige Kassenseite mit einem Klick."
+
+msgid "Checkout design"
+msgstr "Kassen-Design"
+
+msgid "The checkout page is created. It is not used yet: click \"Use as the shop's checkout\" when you are ready."
+msgstr "Die Kassenseite ist erstellt. Sie wird noch nicht verwendet: Klicken Sie auf „Als Kasse des Shops verwenden“, wenn Sie bereit sind."
+
+msgid "The checkout page is created and is now the shop's checkout."
+msgstr "Die Kassenseite ist erstellt und ist jetzt die Kasse des Shops."
+
+msgid "This page is now the shop's checkout."
+msgstr "Diese Seite ist jetzt die Kasse des Shops."
+
+msgid "The previous checkout page is back."
+msgstr "Die vorherige Kassenseite ist zurück."
+
+msgid "Make the whole checkout look as neat as the delivery box: fields, order summary, payment and the order button. Payment methods, coupons and taxes stay WooCommerce's own, so every payment plugin keeps working."
+msgstr "Die ganze Kasse so aufgeräumt wie die Lieferauswahl: Felder, Bestellübersicht, Zahlung und Bestellknopf. Zahlungsarten, Gutscheine und Steuern bleiben von WooCommerce, daher funktioniert jedes Zahlungs-Plugin weiter."
+
+msgid "Style the whole checkout"
+msgstr "Die ganze Kasse gestalten"
+
+msgid "Works with the WooCommerce checkout (classic and block) and with checkout builders such as FunnelKit, CartFlows, Fluid Checkout and Elementor. Off = the checkout looks as your theme or builder draws it."
+msgstr "Funktioniert mit der WooCommerce-Kasse (klassisch und Block) und mit Kassen-Baukästen wie FunnelKit, CartFlows, Fluid Checkout und Elementor. Aus = die Kasse sieht aus, wie Ihr Theme oder Baukasten sie zeichnet."
+
+msgid "Empty = the same as the delivery box (Appearance tab)."
+msgstr "Leer = wie in der Lieferauswahl (Tab Aussehen)."
+
+msgid "Order button"
+msgstr "Bestellknopf"
+
+msgid "Text on the order button"
+msgstr "Text auf dem Bestellknopf"
+
+msgid "Text and labels"
+msgstr "Text und Beschriftungen"
+
+msgid "Borders of fields and boxes"
+msgstr "Rahmen von Feldern und Boxen"
+
+msgid "Field background"
+msgstr "Feldhintergrund"
+
+msgid "Background of the order summary and payment"
+msgstr "Hintergrund von Bestellübersicht und Zahlung"
+
+msgid "Rounded corners of fields (px)"
+msgstr "Abgerundete Ecken der Felder (px)"
+
+msgid "as in the delivery box"
+msgstr "wie in der Lieferauswahl"
+
+msgid "Rounded corners of boxes (px)"
+msgstr "Abgerundete Ecken der Boxen (px)"
+
+msgid "Rounded corners of the order button (px)"
+msgstr "Abgerundete Ecken des Bestellknopfs (px)"
+
+msgid "Text size in fields (px)"
+msgstr "Textgröße in Feldern (px)"
+
+msgid "Text size of the order button (px)"
+msgstr "Textgröße des Bestellknopfs (px)"
+
+msgid "Height of the order button (px)"
+msgstr "Höhe des Bestellknopfs (px)"
+
+msgid "Ready checkout page"
+msgstr "Fertige Kassenseite"
+
+msgid "Page"
+msgstr "Seite"
+
+msgid "Page: %s"
+msgstr "Seite: %s"
+
+msgid "this is the shop's checkout now"
+msgstr "das ist jetzt die Kasse des Shops"
+
+msgid "not used yet"
+msgstr "noch nicht verwendet"
+
+msgid "Use as the shop's checkout"
+msgstr "Als Kasse des Shops verwenden"
+
+msgid "Go back to the previous checkout page"
+msgstr "Zur vorherigen Kassenseite zurück"
+
+msgid "Use it as the shop's checkout right away"
+msgstr "Sofort als Kasse des Shops verwenden"
+
+msgid "Create the checkout page"
+msgstr "Kassenseite erstellen"
+
+msgid "A page with the WooCommerce checkout and the delivery box in the right place. If FunnelKit or CartFlows replaces your checkout, they keep showing their own page — the design above still applies to it."
+msgstr "Eine Seite mit der WooCommerce-Kasse und der Lieferauswahl an der richtigen Stelle. Wenn FunnelKit oder CartFlows Ihre Kasse ersetzt, zeigen sie weiter ihre eigene Seite — das Design oben gilt trotzdem dafür."
+
+msgid "Layout of this page"
+msgstr "Layout dieser Seite"
+
+msgid "Two columns on computers: the form on the left, the order summary and payment on the right"
+msgstr "Zwei Spalten am Computer: links das Formular, rechts Bestellübersicht und Zahlung"
+
+msgid "One column everywhere"
+msgstr "Eine Spalte überall"
+
+msgid "The order summary stays in view while scrolling (two columns)"
+msgstr "Die Bestellübersicht bleibt beim Scrollen sichtbar (zwei Spalten)"
+
+msgid "On phones it is always one column."
+msgstr "Auf Telefonen immer eine Spalte."
+
+msgid "My Account"
+msgstr "Mein Konto"
+
+msgid "The next delivery on the dashboard, delivery dates in the orders, and optionally the whole My Account in your design."
+msgstr "Die nächste Lieferung im Dashboard, Liefertermine in den Bestellungen und optional das ganze Mein Konto in Ihrem Design."
+
+msgid "Log in"
+msgstr "Anmelden"
+
+msgid "Create an account"
+msgstr "Konto erstellen"
+
+msgid "Your next pickup"
+msgstr "Ihre nächste Abholung"
+
+msgid "Your next delivery"
+msgstr "Ihre nächste Lieferung"
+
+msgid "Change the date"
+msgstr "Termin ändern"
+
+msgid "Order #%s"
+msgstr "Bestellung #%s"
+
+msgid "Quick links"
+msgstr "Schnellzugriff"
+
+msgid "Order again"
+msgstr "Erneut bestellen"
+
+msgid "Log in without a password"
+msgstr "Ohne Passwort anmelden"
+
+msgid "We'll e-mail you a link. Click it and you are logged in — it works once, for 15 minutes."
+msgstr "Wir senden Ihnen einen Link per E-Mail. Klicken Sie darauf und Sie sind angemeldet — er funktioniert einmal, 15 Minuten lang."
+
+msgid "E-mail address"
+msgstr "E-Mail-Adresse"
+
+msgid "Send me a login link"
+msgstr "Anmeldelink senden"
+
+msgid "Your login link — %s"
+msgstr "Ihr Anmeldelink — %s"
+
+msgid "Click the button to log in. The link works once, for 15 minutes."
+msgstr "Klicken Sie auf den Knopf, um sich anzumelden. Der Link funktioniert einmal, 15 Minuten lang."
+
+msgid "If you didn't ask for it, just ignore this e-mail."
+msgstr "Wenn Sie das nicht angefordert haben, ignorieren Sie diese E-Mail einfach."
+
+msgid "If an account with this e-mail exists, we have sent a login link to it."
+msgstr "Wenn ein Konto mit dieser E-Mail existiert, haben wir einen Anmeldelink dorthin gesendet."
+
+msgid "This login link has expired or was already used. Ask for a new one."
+msgstr "Dieser Anmeldelink ist abgelaufen oder wurde schon benutzt. Fordern Sie einen neuen an."
+
+msgid "My Account in the same design as the delivery box and the checkout (colours and corners from the Appearance and Checkout design tabs). The next delivery, the delivery column and the \"Change the date\" buttons are always shown."
+msgstr "Mein Konto im selben Design wie die Lieferauswahl und die Kasse (Farben und Ecken aus den Tabs Aussehen und Kassen-Design). Die nächste Lieferung, die Lieferspalte und die Knöpfe „Termin ändern“ werden immer angezeigt."
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Style My Account"
+msgstr "Mein Konto gestalten"
+
+msgid "Login and registration as tabs on a card, a menu with icons, orders as cards, product photos on the order page, neat forms."
+msgstr "Anmeldung und Registrierung als Tabs auf einer Karte, Menü mit Symbolen, Bestellungen als Karten, Produktfotos auf der Bestellseite, aufgeräumte Formulare."
+
+msgid "Menu on phones"
+msgstr "Menü auf Telefonen"
+
+msgid "Tabs at the top (scroll sideways)"
+msgstr "Tabs oben (seitlich scrollen)"
+
+msgid "Bar at the bottom of the screen"
+msgstr "Leiste am unteren Bildschirmrand"
+
+msgid "Login by e-mail link"
+msgstr "Anmeldung per E-Mail-Link"
+
+msgid "Customers can log in with a link sent to their e-mail, without a password"
+msgstr "Kunden können sich mit einem per E-Mail gesendeten Link anmelden, ohne Passwort"
+
+msgid "The link works once, for 15 minutes. Not for shop staff (they log in with a password). At most 5 requests per hour from one visitor."
+msgstr "Der Link funktioniert einmal, 15 Minuten lang. Nicht für Shop-Mitarbeiter (sie melden sich mit Passwort an). Höchstens 5 Anfragen pro Stunde von einem Besucher."
+
+msgid "Menu items"
+msgstr "Menüpunkte"
+
+msgid "Untick to hide an item, type a new name to rename it. Empty name = the standard one."
+msgstr "Haken entfernen, um einen Punkt auszublenden; neuen Namen eingeben, um ihn umzubenennen. Leer = Standardname."
+
+msgid "Show"
+msgstr "Anzeigen"
+
+msgid "Standard name"
+msgstr "Standardname"
+
+msgid "Your name"
+msgstr "Ihr Name"
+
+msgid "hours before the delivery starts"
+msgstr "Stunden vor Beginn der Lieferung"
+
+msgid "24 = until the same time the day before: a delivery tomorrow at 10:00 can be changed until 10:00 today."
+msgstr "24 = bis zur gleichen Uhrzeit am Vortag: Eine Lieferung morgen um 10:00 kann bis heute 10:00 geändert werden."
+
+msgid "The customer can pick only free dates and times — the same limits as at checkout."
+msgstr "Der Kunde kann nur freie Termine und Uhrzeiten wählen — dieselben Limits wie an der Kasse."
+
+msgid "Product photos"
+msgstr "Produktfotos"
+
+msgid "Show photos of the ordered products"
+msgstr "Fotos der bestellten Produkte anzeigen"
+
+msgid "On the order page in My Account, on the thank-you page and in the e-mails to the customer."
+msgstr "Auf der Bestellseite in Mein Konto, auf der Dankeseite und in den E-Mails an den Kunden."
+
+msgid "Delivery zone and km"
+msgstr "Liefergebiet und km"
+
+msgid "Customers can also pick up the order themselves (free)"
+msgstr "Kunden können die Bestellung auch selbst abholen (kostenlos)"
+
+msgid "Customers see it on the pickup button and in their e-mail."
+msgstr "Kunden sehen sie auf dem Abholknopf und in ihrer E-Mail."
+
+msgid "Days off, step, limits and texts of pickup: Settings → Pickup."
+msgstr "Freie Tage, Schritt, Limits und Texte der Abholung: Einstellungen → Abholung."
+
+msgid "Inside your zone (e.g. your city) the delivery costs the table price. Outside, the road distance is added: km × price per km. Too far away, customers see \"please contact us\"."
+msgstr "In Ihrer Zone (z. B. Ihrer Stadt) kostet die Lieferung den Tabellenpreis. Außerhalb wird die Straßenentfernung addiert: km × Preis pro km. Zu weit entfernt sehen Kunden „bitte kontaktieren Sie uns“."
+
+msgid "Saved zones: %s"
+msgstr "Gespeicherte Zonen: %s"
+
+msgid "No zone yet."
+msgstr "Noch keine Zone."
+
+msgid "Set the zone on the map"
+msgstr "Zone auf der Karte festlegen"
+
+msgid "Price per km outside the zone (%s)"
+msgstr "Preis pro km außerhalb der Zone (%s)"
+
+msgid "Further than this, delivery can't be ordered online. 0 = no maximum."
+msgstr "Weiter entfernt kann nicht online bestellt werden. 0 = kein Maximum."
+
+msgid "Needed to measure km. Without it only the city name is checked. A step-by-step guide and a \"Check the key\" button are in Settings → Delivery zone."
+msgstr "Nötig zum Messen der km. Ohne ihn wird nur der Stadtname geprüft. Eine Schritt-für-Schritt-Anleitung und der Knopf „Schlüssel prüfen“ sind unter Einstellungen → Liefergebiet."
+
+msgid "Style the whole checkout in the same design (fields, summary, payment, order button)"
+msgstr "Die ganze Kasse im selben Design gestalten (Felder, Übersicht, Zahlung, Bestellknopf)"
+
+msgid "Style My Account in the same design (login, orders as cards, menu with icons)"
+msgstr "Mein Konto im selben Design gestalten (Anmeldung, Bestellungen als Karten, Menü mit Symbolen)"
+
+msgid "Pickup address is filled in"
+msgstr "Abholadresse ist eingetragen"
+
+msgid "Fill in the address"
+msgstr "Adresse eintragen"
+
+msgid "A delivery zone is saved (otherwise km are not counted)"
+msgstr "Ein Liefergebiet ist gespeichert (sonst werden keine km berechnet)"
+
+msgid "Google API key for measuring km"
+msgstr "Google-API-Schlüssel zum Messen der km"
+
+msgid "Add the key"
+msgstr "Schlüssel hinzufügen"
+
+msgid "e.g. 1 Main Street, City"
+msgstr "z. B. Hauptstraße 1, Stadt"
+
+msgid "City, e.g. Berlin"
+msgstr "Stadt, z. B. Berlin"
+
+msgid "e.g. 1 Main Street, 00-000 City, Country"
+msgstr "z. B. Hauptstraße 1, 00000 Stadt, Land"
+
+msgid "The photo is too big (max %d MB). Please choose a smaller one."
+msgstr "Das Foto ist zu groß (max. %d MB). Bitte wähle ein kleineres."
+
+msgid "Choose photo"
+msgstr "Foto auswählen"
+
+msgid "Change photo"
+msgstr "Foto ändern"
+
+msgid "Occasion"
+msgstr "Anlass"
+
+msgid "Birthday\nWedding\nBaby shower\nChristening\nOther"
+msgstr "Geburtstag\nHochzeit\nBabyparty\nTaufe\nAnderes"
+
+msgid "Text on the balloons"
+msgstr "Text auf den Ballons"
+
+msgid "E.g. \"Happy birthday, Anna!\""
+msgstr "Z. B. „Alles Gute, Anna!“"
+
+msgid "E.g. pink, gold, white"
+msgstr "Z. B. rosa, gold, weiß"
+
+msgid "Contact on site (name and phone)"
+msgstr "Kontakt vor Ort (Name und Telefon)"
+
+msgid "Who will receive the delivery?"
+msgstr "Wer nimmt die Lieferung an?"
+
+msgid "Floor / lift"
+msgstr "Etage / Aufzug"
+
+msgid "Ground floor or lift | 0\nUpper floor without lift | 20"
+msgstr "Erdgeschoss oder Aufzug | 0\nObergeschoss ohne Aufzug | 20"
+
+msgid "When does the party start?"
+msgstr "Wann beginnt die Feier?"
+
+msgid "Decoration example (photo)"
+msgstr "Dekorationsbeispiel (Foto)"
+
+msgid "Have an inspiration? Add a photo."
+msgstr "Hast du eine Inspiration? Füge ein Foto hinzu."
+
+msgid "Hello! Delivery on {date}, {time} to: {address}.\nDelivery cost: {total} ({breakdown}).\nKind regards!"
+msgstr "Hallo! Lieferung am {date}, {time} an: {address}.\nLieferkosten: {total} ({breakdown}).\nViele Grüße!"
+
+msgid "Settings, delivery zones and the delivery dates of your orders were moved from \"Delivery & Event Date Calendar\". The old plugin is switched off and can be deleted."
+msgstr "Einstellungen, Lieferzonen und die Liefertermine Ihrer Bestellungen wurden aus „Delivery & Event Date Calendar“ übernommen. Das alte Plugin ist deaktiviert und kann gelöscht werden."
+
+msgid "Plugins"
+msgstr "Plugins"
+
+msgid "OK, hide this"
+msgstr "OK, ausblenden"
+
+msgid "Candy pink"
+msgstr "Bonbonrosa"
+
+msgid "Special date"
+msgstr "Besonderer Tag"
+
+msgid "Special dates"
+msgstr "Besondere Tage"
+
+msgid "Busy days like Valentine's Day or Mother's Day: an extra delivery price and your own limit of deliveries for that day. Customers see the day marked in the calendar and the price with the extra."
+msgstr "Stressige Tage wie Valentinstag oder Muttertag: ein Aufpreis für die Lieferung und Ihr eigenes Lieferlimit für diesen Tag. Kunden sehen den Tag im Kalender markiert und den Preis mit Aufpreis."
+
+msgid "Every year"
+msgstr "Jedes Jahr"
+
+msgid "Name (shown to customers)"
+msgstr "Name (für Kunden sichtbar)"
+
+msgid "Extra price (%s)"
+msgstr "Aufpreis (%s)"
+
+msgid "Deliveries that day"
+msgstr "Lieferungen an diesem Tag"
+
+msgid "e.g. Valentine's Day"
+msgstr "z. B. Valentinstag"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Extra price"
+msgstr "Aufpreis"
+
+msgid "as usual"
+msgstr "wie üblich"
+
+msgid "To remove a date, clear its date field and save. Three empty rows are added after each save. Empty \"deliveries that day\" = the usual daily limit. To close a day completely, block it in the calendar."
+msgstr "Um ein Datum zu entfernen, leeren Sie sein Datumsfeld und speichern Sie. Nach jedem Speichern kommen drei leere Zeilen hinzu. Leeres „Lieferungen an diesem Tag“ = das übliche Tageslimit. Um einen Tag ganz zu schließen, sperren Sie ihn im Kalender."
+
+msgid "Pickup time, own opening hours, limits, days off and texts."
+msgstr "Abholzeit, eigene Öffnungszeiten, Limits, Ruhetage und Texte."
+
+msgid "An extra delivery price and an own daily limit on days like Valentine's Day."
+msgstr "Ein Aufpreis für die Lieferung und ein eigenes Tageslimit an Tagen wie dem Valentinstag."
+
+msgid "Express delivery"
+msgstr "Expresslieferung"
+
+msgid "\"As soon as possible\" delivery today and extra prices for same-day and next-day delivery."
+msgstr "Lieferung „So schnell wie möglich“ heute und Aufpreise für Lieferung am selben und am nächsten Tag."
+
+msgid "Google Calendar (live)"
+msgstr "Google Kalender (live)"
+
+msgid "Orders appear in your Google Calendar within a minute and follow their changes."
+msgstr "Bestellungen erscheinen innerhalb einer Minute in Ihrem Google Kalender und folgen ihren Änderungen."
+
+msgid "After the order"
+msgstr "Nach der Bestellung"
+
+msgid "Orders marked as completed after delivery, \"your order is ready\" e-mail and a review request."
+msgstr "Bestellungen nach der Lieferung als abgeschlossen markiert, E-Mail „Ihre Bestellung ist fertig“ und eine Bitte um Bewertung."
+
+msgid "As soon as possible"
+msgstr "So schnell wie möglich"
+
+msgid "Delivered within {hours} hours"
+msgstr "Lieferung innerhalb von {hours} Stunden"
+
+msgid "Same-day delivery"
+msgstr "Lieferung am selben Tag"
+
+msgid "Next-day delivery"
+msgstr "Lieferung am nächsten Tag"
+
+msgid "Today by %s"
+msgstr "Heute bis %s"
+
+msgid "Express"
+msgstr "Express"
+
+msgid "Offer \"As soon as possible\" for today, as the first kind of delivery"
+msgstr "„So schnell wie möglich“ für heute als erste Lieferart anbieten"
+
+msgid "Delivered within"
+msgstr "Lieferung innerhalb von"
+
+msgid "hours"
+msgstr "Stunden"
+
+msgid "can be ordered from"
+msgstr "bestellbar von"
+
+msgid "until"
+msgstr "bis"
+
+msgid "Price (%s)"
+msgstr "Preis (%s)"
+
+msgid "Text under the name"
+msgstr "Text unter dem Namen"
+
+msgid "The order is saved as the window it covers (e.g. 14:15–17:15) and counts against the daily limit and that time window. {hours} = the number of hours."
+msgstr "Die Bestellung wird als das abgedeckte Zeitfenster gespeichert (z. B. 14:15–17:15) und zählt zum Tageslimit und zu diesem Zeitfenster. {hours} = Anzahl der Stunden."
+
+msgid "Extra for urgent delivery"
+msgstr "Aufpreis für dringende Lieferung"
+
+msgid "Same day (%s)"
+msgstr "Am selben Tag (%s)"
+
+msgid "Next day (%s)"
+msgstr "Nächster Tag (%s)"
+
+msgid "Added to the delivery price for orders for today or tomorrow; the kinds of delivery show the price with it. 0 = none."
+msgstr "Wird für Bestellungen für heute oder morgen zum Lieferpreis addiert; die Lieferarten zeigen den Preis damit. 0 = keiner."
+
+msgid "closed: %s"
+msgstr "geschlossen: %s"
+
+msgid "Please choose a pickup point."
+msgstr "Bitte wählen Sie eine Abholstelle."
+
+msgid "Branch"
+msgstr "Filiale"
+
+msgid "Pickup points"
+msgstr "Abholstellen"
+
+msgid "Coordinates (optional)"
+msgstr "Koordinaten (optional)"
+
+msgid "e.g. Shop in the centre"
+msgstr "z. B. Laden im Zentrum"
+
+msgid "Open from"
+msgstr "Geöffnet ab"
+
+msgid "Open until"
+msgstr "Geöffnet bis"
+
+msgid "Delivery:"
+msgstr "Lieferung:"
+
+msgid "Delivery from"
+msgstr "Lieferung ab"
+
+msgid "Delivery until"
+msgstr "Lieferung bis"
+
+msgid "Own days off"
+msgstr "Eigene Ruhetage"
+
+msgid "This point has its own days off:"
+msgstr "Diese Stelle hat eigene Ruhetage:"
+
+msgid "Coordinates"
+msgstr "Koordinaten"
+
+msgid "Points are branches (e.g. in different cities): the customer chooses the point first, then delivery or pickup. Each branch delivers within its own delivery hours and has its own limits."
+msgstr "Die Stellen sind Filialen (z. B. in verschiedenen Städten): Der Kunde wählt zuerst die Stelle, dann Lieferung oder Abholung. Jede Filiale liefert innerhalb ihrer eigenen Lieferzeiten und hat eigene Limits."
+
+msgid "Leave empty for one pickup place (the address above). With two or more points the customer chooses one; each point has its own limits. Coordinates put the nearest point first: in Google Maps right-click the place and click the numbers to copy them. To remove a point, clear its name. Empty opening hours = the common pickup hours below; days off likewise unless the point has its own. One empty row is added after each save."
+msgstr "Leer lassen für einen Abholort (Adresse oben). Bei zwei oder mehr Stellen wählt der Kunde eine; jede Stelle hat eigene Limits. Mit Koordinaten steht die nächste Stelle oben: In Google Maps mit der rechten Maustaste auf den Ort klicken und die Zahlen anklicken, um sie zu kopieren. Um eine Stelle zu entfernen, leeren Sie ihren Namen. Leere Öffnungszeiten = die gemeinsamen Abholzeiten unten; Ruhetage ebenso, außer die Stelle hat eigene. Nach jedem Speichern kommt eine leere Zeile hinzu."
+
+msgid "Please note: changing the date does not change the price, and we do not refund the difference — e.g. when you move a night delivery to regular hours or a Sunday delivery to Monday."
+msgstr "Bitte beachten: Eine Änderung des Datums ändert den Preis nicht, und wir erstatten die Differenz nicht – z. B. wenn Sie eine Nachtlieferung auf normale Zeiten oder eine Sonntagslieferung auf Montag verlegen."
+
+msgid "I have read this and agree"
+msgstr "Ich habe das gelesen und stimme zu"
+
+msgid "Please confirm that you have read the note about changing the date."
+msgstr "Bitte bestätigen Sie, dass Sie den Hinweis zur Datumsänderung gelesen haben."
+
+msgid "Note when changing the date"
+msgstr "Hinweis bei der Datumsänderung"
+
+msgid "Show this note above the calendar"
+msgstr "Diesen Hinweis über dem Kalender anzeigen"
+
+msgid "The customer must tick \"I have read this and agree\" before saving the new date"
+msgstr "Der Kunde muss „Ich habe das gelesen und stimme zu“ ankreuzen, bevor er das neue Datum speichert"
+
+msgid "E.g. about refunds, prices or deposits. Write it in your own words."
+msgstr "Z. B. zu Erstattungen, Preisen oder Anzahlungen. Schreiben Sie es in Ihren eigenen Worten."
+
+msgid "The service account key is missing."
+msgstr "Der Schlüssel des Dienstkontos fehlt."
+
+msgid "The private key in the JSON file could not be used."
+msgstr "Der private Schlüssel in der JSON-Datei konnte nicht verwendet werden."
+
+msgid "Pickup #%1$s – %2$s"
+msgstr "Abholung #%1$s – %2$s"
+
+msgid "Delivery #%1$s – %2$s"
+msgstr "Lieferung #%1$s – %2$s"
+
+msgid "This is not a service account JSON key. Download the key again (Keys → Add key → JSON)."
+msgstr "Das ist kein JSON-Schlüssel eines Dienstkontos. Laden Sie den Schlüssel erneut herunter (Schlüssel → Schlüssel hinzufügen → JSON)."
+
+msgid "Upcoming orders are being sent to Google Calendar in the background (about a minute)."
+msgstr "Kommende Bestellungen werden im Hintergrund an Google Kalender gesendet (etwa eine Minute)."
+
+msgid "Is the calendar shared with the service account (\"Make changes to events\") and the Calendar ID right?"
+msgstr "Ist der Kalender für das Dienstkonto freigegeben („Termine ändern“) und stimmt die Kalender-ID?"
+
+msgid "Connected: Dayslot can write to this calendar."
+msgstr "Verbunden: Dayslot kann in diesen Kalender schreiben."
+
+msgid "Every order with a delivery date appears in your Google Calendar within about a minute and follows its changes: a new date or time moves the event, a cancelled order removes it. (The link above works with Google too, but Google refreshes it only every few hours.)"
+msgstr "Jede Bestellung mit Lieferdatum erscheint innerhalb etwa einer Minute in Ihrem Google Kalender und folgt ihren Änderungen: Ein neues Datum oder eine neue Uhrzeit verschiebt den Termin, eine stornierte Bestellung entfernt ihn. (Der Link oben funktioniert auch mit Google, aber Google aktualisiert ihn nur alle paar Stunden.)"
+
+msgid "Last problem (%1$s): %2$s. Dayslot tries again every hour."
+msgstr "Letztes Problem (%1$s): %2$s. Dayslot versucht es jede Stunde erneut."
+
+msgid "Send orders to Google Calendar"
+msgstr "Bestellungen an Google Kalender senden"
+
+msgid "Service account key (JSON)"
+msgstr "Dienstkonto-Schlüssel (JSON)"
+
+msgid "Saved: %s"
+msgstr "Gespeichert: %s"
+
+msgid "Remove the key"
+msgstr "Schlüssel entfernen"
+
+msgid "Paste the whole content of the JSON file. It is stored in your database only and never shown again."
+msgstr "Fügen Sie den gesamten Inhalt der JSON-Datei ein. Er wird nur in Ihrer Datenbank gespeichert und nie wieder angezeigt."
+
+msgid "Calendar ID"
+msgstr "Kalender-ID"
+
+msgid "After saving, send all upcoming orders"
+msgstr "Nach dem Speichern alle kommenden Bestellungen senden"
+
+msgid "Test the connection"
+msgstr "Verbindung testen"
+
+msgid "How to connect (about 10 minutes, once)"
+msgstr "So verbinden Sie (etwa 10 Minuten, einmalig)"
+
+msgid "Open console.cloud.google.com, create a project (any name) and in \"APIs & Services → Library\" switch on \"Google Calendar API\"."
+msgstr "Öffnen Sie console.cloud.google.com, legen Sie ein Projekt an (beliebiger Name) und aktivieren Sie unter „APIs & Dienste → Bibliothek“ die „Google Calendar API“."
+
+msgid "In \"IAM & Admin → Service accounts\" create a service account (no roles needed). Open it, \"Keys → Add key → Create new key → JSON\": a file is downloaded."
+msgstr "Erstellen Sie unter „IAM & Verwaltung → Dienstkonten“ ein Dienstkonto (keine Rollen nötig). Öffnen Sie es, „Schlüssel → Schlüssel hinzufügen → Neuen Schlüssel erstellen → JSON“: eine Datei wird heruntergeladen."
+
+msgid "Paste the content of that file above."
+msgstr "Fügen Sie den Inhalt dieser Datei oben ein."
+
+msgid "In Google Calendar open the calendar's \"Settings and sharing\", in \"Share with specific people\" add the service account e-mail (…@….iam.gserviceaccount.com) with \"Make changes to events\"."
+msgstr "Öffnen Sie in Google Kalender die „Einstellungen und Freigabe“ des Kalenders und fügen Sie unter „Für bestimmte Personen freigeben“ die E-Mail des Dienstkontos (…@….iam.gserviceaccount.com) mit „Termine ändern“ hinzu."
+
+msgid "Copy the \"Calendar ID\" from the same page (for your main calendar it is your Gmail address) into the field above, tick the boxes and save. Then click \"Test the connection\"."
+msgstr "Kopieren Sie die „Kalender-ID“ von derselben Seite (beim Hauptkalender ist es Ihre Gmail-Adresse) in das Feld oben, setzen Sie die Häkchen und speichern Sie. Klicken Sie dann auf „Verbindung testen“."
+
+msgid "Your order #{order} is ready"
+msgstr "Ihre Bestellung #{order} ist fertig"
+
+msgid "Hi {name},\n\nyour order is ready. {when}\n\nSee you soon!"
+msgstr "Hallo {name},\n\nIhre Bestellung ist fertig. {when}\n\nBis bald!"
+
+msgid "Hi {name},\n\nyour order is ready to pick up at {place}. {when}\n\nSee you soon!"
+msgstr "Hallo {name},\n\nIhre Bestellung liegt zur Abholung bereit: {place}. {when}\n\nBis bald!"
+
+msgid "How did we do?"
+msgstr "Wie waren wir?"
+
+msgid "Hi {name},\n\nthank you for your order #{order}. We hope everything was just right!\nWould you leave us a short review? It helps us a lot."
+msgstr "Hallo {name},\n\nvielen Dank für Ihre Bestellung #{order}. Wir hoffen, alles war genau richtig!\nWürden Sie uns eine kurze Bewertung hinterlassen? Das hilft uns sehr."
+
+msgid "Leave a review"
+msgstr "Bewertung schreiben"
+
+msgid "Delivery time is over: marked as completed by Dayslot."
+msgstr "Lieferzeit vorbei: von Dayslot als abgeschlossen markiert."
+
+msgid "Pickup: %s."
+msgstr "Abholung: %s."
+
+msgid "Delivery: %s."
+msgstr "Lieferung: %s."
+
+msgid "\"Your order is ready\" e-mail sent to the customer."
+msgstr "E-Mail „Ihre Bestellung ist fertig“ an den Kunden gesendet."
+
+msgid "Review request sent to the customer."
+msgstr "Bewertungsanfrage an den Kunden gesendet."
+
+msgid "Send \"Your order is ready\" e-mail"
+msgstr "E-Mail „Ihre Bestellung ist fertig“ senden"
+
+msgid "\"Your order is ready\" e-mails sent: %d"
+msgstr "E-Mails „Ihre Bestellung ist fertig“ gesendet: %d"
+
+msgid "The e-mail could not be sent."
+msgstr "Die E-Mail konnte nicht gesendet werden."
+
+msgid "Send \"order is ready\""
+msgstr "„Bestellung fertig“ senden"
+
+msgid "Order status"
+msgstr "Bestellstatus"
+
+msgid "Mark orders \"Processing\" as \"Completed\" by themselves"
+msgstr "Bestellungen „In Bearbeitung“ selbst als „Abgeschlossen“ markieren"
+
+msgid "after the end of the delivery or pickup time +"
+msgstr "nach Ende der Liefer- oder Abholzeit +"
+
+msgid "WooCommerce then sends the customer its usual \"order completed\" e-mail. Checked every hour."
+msgstr "WooCommerce sendet dem Kunden dann seine übliche E-Mail „Bestellung abgeschlossen“. Wird stündlich geprüft."
+
+msgid "\"Your order is ready\" e-mail"
+msgstr "E-Mail „Ihre Bestellung ist fertig“"
+
+msgid "Sent when you click it: on the order (Order actions), for many orders at once on the orders list (Bulk actions), or on the order card in the delivery calendar."
+msgstr "Wird gesendet, wenn Sie klicken: in der Bestellung (Bestellaktionen), für viele Bestellungen auf einmal in der Bestellliste (Mehrfachaktionen) oder auf der Bestellkarte im Lieferkalender."
+
+msgid "Subject"
+msgstr "Betreff"
+
+msgid "Text for delivery"
+msgstr "Text für Lieferung"
+
+msgid "Text for pickup"
+msgstr "Text für Abholung"
+
+msgid "Review request"
+msgstr "Bitte um Bewertung"
+
+msgid "Ask for a review"
+msgstr "Um Bewertung bitten"
+
+msgid "days after the delivery (completed orders, after 10:00)"
+msgstr "Tage nach der Lieferung (abgeschlossene Bestellungen, nach 10:00)"
+
+msgid "Review link"
+msgstr "Bewertungslink"
+
+msgid "E.g. your Google reviews link. Empty = the reviews of the first product in the order."
+msgstr "Z. B. Ihr Google-Bewertungslink. Leer = die Bewertungen des ersten Produkts der Bestellung."
+
+msgid "Button"
+msgstr "Schaltfläche"
+
+msgid "In the texts: {name} = first name, {order} = order number, {when} = date and time, {place} = pickup point, {shop} = shop name."
+msgstr "In den Texten: {name} = Vorname, {order} = Bestellnummer, {when} = Datum und Uhrzeit, {place} = Abholstelle, {shop} = Shopname."
+
+msgid "pickup points: %d"
+msgstr "Abholstellen: %d"
+
+msgid "Pickup is free. The customer chooses the day; you are open on the same days as for delivery."
+msgstr "Die Abholung ist kostenlos. Der Kunde wählt den Tag; Sie haben an denselben Tagen geöffnet wie für die Lieferung."
+
+msgid "The customer chooses the pickup time, e.g. every 15 minutes."
+msgstr "Der Kunde wählt die Abholzeit, z. B. alle 15 Minuten."
+
+msgid "Own opening hours and days off for pickup."
+msgstr "Eigene Öffnungszeiten und Ruhetage für die Abholung."
+
+msgid "Limits: pickups per day and at the same time."
+msgstr "Limits: Abholungen pro Tag und zur selben Zeit."
+
+msgid "Own texts on the pickup button and in the steps."
+msgstr "Eigene Texte auf der Abhol-Schaltfläche und in den Schritten."
+
+msgid "Free delivery from (%s)"
+msgstr "Kostenlose Lieferung ab (%s)"
+
+msgid "Orders with products worth at least this get free delivery (shown to customers under \"Delivery\"). 0 = off."
+msgstr "Bestellungen mit Produkten ab diesem Wert erhalten kostenlose Lieferung (Kunden sehen es unter „Lieferung“). 0 = aus."
+
+msgid "Small orders"
+msgstr "Kleine Bestellungen"
+
+msgid "Below (%s)"
+msgstr "Unter (%s)"
+
+msgid "add to delivery (%s)"
+msgstr "zur Lieferung addieren (%s)"
+
+msgid "An extra delivery charge for orders with products worth less than this. 0 = off."
+msgstr "Ein Lieferaufschlag für Bestellungen mit Produkten unter diesem Wert. 0 = aus."
+
+msgid "Booked times"
+msgstr "Belegte Zeiten"
+
+msgid "Show them greyed out (\"full\")"
+msgstr "Ausgegraut anzeigen („voll“)"
+
+msgid "Hide them"
+msgstr "Ausblenden"
+
+msgid "Hide them and show a message with the booked times"
+msgstr "Ausblenden und eine Nachricht mit den belegten Zeiten zeigen"
+
+msgid "Message about booked times"
+msgstr "Nachricht zu belegten Zeiten"
+
+msgid "An exact time inside a full time window counts as booked too (e.g. two orders for 10–12 with a limit of 2 close 10:00–11:45). {times} = the booked times. Add your phone number, e.g. \"Call us: 600 100 200\"."
+msgstr "Eine genaue Uhrzeit in einem vollen Zeitfenster gilt auch als belegt (z. B. schließen zwei Bestellungen für 10–12 bei Limit 2 die Zeiten 10:00–11:45). {times} = die belegten Zeiten. Fügen Sie Ihre Telefonnummer hinzu, z. B. „Rufen Sie an: 600 100 200“."
+
+msgid "Date outside the checkout"
+msgstr "Datum außerhalb der Kasse"
+
+msgid "In the cart: the chosen date and time, or the first free date"
+msgstr "Im Warenkorb: das gewählte Datum und die Uhrzeit oder das erste freie Datum"
+
+msgid "On product pages: the first free date, under the price"
+msgstr "Auf Produktseiten: das erste freie Datum, unter dem Preis"
+
+msgid "\"Add to calendar\" for customers (Google, Apple, Outlook): on the thank-you page, in My Account and in e-mails"
+msgstr "„Zum Kalender hinzufügen“ für Kunden (Google, Apple, Outlook): auf der Dankeseite, in Mein Konto und in E-Mails"
+
+msgid "Text before a date is chosen"
+msgstr "Text, bevor ein Datum gewählt ist"
+
+msgid "Text when a date is chosen"
+msgstr "Text, wenn ein Datum gewählt ist"
+
+msgid "{date} = the date. Preparation days of the products are taken into account. You can also put the first free date anywhere with the shortcode"
+msgstr "{date} = das Datum. Vorbereitungstage der Produkte werden berücksichtigt. Das erste freie Datum können Sie auch überall mit dem Shortcode einfügen"
+
+msgid "The product page line costs one small database query; leave it off if speed matters most."
+msgstr "Die Zeile auf der Produktseite kostet eine kleine Datenbankabfrage; lassen Sie sie aus, wenn Geschwindigkeit am wichtigsten ist."
+
+msgid "Match my checkout"
+msgstr "An meine Kasse anpassen"
+
+msgid "Take the colours, corners and font from my checkout's own fields and order button"
+msgstr "Farben, Ecken und Schrift von den eigenen Feldern und dem Bestellbutton meiner Kasse übernehmen"
+
+msgid "For FunnelKit, CartFlows, Elementor and other checkout designs: the picker looks like the rest of the form. Colours and corners you set below stay as you set them. The preview here can't show it — check your checkout page."
+msgstr "Für FunnelKit, CartFlows, Elementor und andere Kassen-Designs: Die Auswahl sieht aus wie der Rest des Formulars. Farben und Ecken, die Sie unten einstellen, bleiben wie eingestellt. Die Vorschau hier kann das nicht zeigen – prüfen Sie Ihre Kassenseite."
+
+msgid "Dates"
+msgstr "Daten"
+
+msgid "Drop-down list of free dates"
+msgstr "Aufklappliste der freien Daten"
+
+msgid "Free delivery from %s"
+msgstr "Kostenlose Lieferung ab %s"
+
+msgid "Order under %s"
+msgstr "Bestellung unter %s"
+
+msgid "free from %s"
+msgstr "kostenlos ab %s"
+
+msgid "— choose a date —"
+msgstr "— Datum wählen —"
+
+msgid "Pickup point"
+msgstr "Abholstelle"
+
+msgid "Show the nearest to me first"
+msgstr "Die nächste zuerst zeigen"
+
+msgid "Delivery possible from {date}"
+msgstr "Lieferung möglich ab {date}"
+
+msgid "Your delivery: {date}"
+msgstr "Ihre Lieferung: {date}"
+
+msgid "today"
+msgstr "heute"
+
+msgid "tomorrow"
+msgstr "morgen"
+
+msgid "Try Pro free for 14 days"
+msgstr "Pro 14 Tage kostenlos testen"
+
+msgid "See Pro plans"
+msgstr "Pro-Pläne ansehen"
+
+msgid "No card needed for the trial. When a license ends, Pro keeps working; only updates stop."
+msgstr "Für die Testphase ist keine Karte nötig. Endet eine Lizenz, funktioniert Pro weiter; nur die Updates enden."
+
+msgid "Days like Valentine's Day or Mother's Day: an extra delivery price and your own limit of deliveries."
+msgstr "Tage wie Valentinstag oder Muttertag: ein Aufpreis für die Lieferung und Ihr eigenes Lieferlimit."
+
+msgid "Marked in the checkout calendar and in your calendar; can repeat every year."
+msgstr "Im Kassenkalender und in Ihrem Kalender markiert; kann sich jedes Jahr wiederholen."
+
+msgid "Orders marked as completed by themselves after the delivery time."
+msgstr "Bestellungen werden nach der Lieferzeit von selbst als abgeschlossen markiert."
+
+msgid "\"Your order is ready\" e-mail with one click, and a review request a day after delivery."
+msgstr "E-Mail „Ihre Bestellung ist fertig“ mit einem Klick und eine Bewertungsbitte einen Tag nach der Lieferung."
+
+msgid "\"As soon as possible\" delivery today, within the hours you choose and at its own price."
+msgstr "Lieferung „So schnell wie möglich“ heute, in den von Ihnen gewählten Zeiten und zu einem eigenen Preis."
+
+msgid "Extra prices for same-day and next-day delivery."
+msgstr "Aufpreise für Lieferung am selben und am nächsten Tag."
+
+msgid "Delivery zones for any city: city border from the map, your own drawn zone or a radius around the shop."
+msgstr "Lieferzonen für jede Stadt: Stadtgrenze von der Karte, Ihre eigene gezeichnete Zone oder ein Radius um den Laden."
+
+msgid "Outside the zone the road distance is added: km × your price per km. Too far → \"please contact us\"."
+msgstr "Außerhalb der Zone wird die Straßenentfernung addiert: km × Ihr Preis pro km. Zu weit → „bitte kontaktieren Sie uns“."
+
+msgid "Delivery cost calculator for phone orders, with the route on a map."
+msgstr "Lieferkostenrechner für telefonische Bestellungen, mit der Route auf einer Karte."
+
+msgid "Order cut-off times (e.g. same-day delivery only until 12:00)."
+msgstr "Bestellschlusszeiten (z. B. Lieferung am selben Tag nur bis 12:00)."
+
+msgid "Extra preparation days for chosen product categories."
+msgstr "Zusätzliche Vorbereitungstage für ausgewählte Produktkategorien."
+
+msgid "Your own checkout fields: text, list, checkbox, phone, time, photo upload."
+msgstr "Eigene Kassenfelder: Text, Liste, Kontrollkästchen, Telefon, Uhrzeit, Foto-Upload."
+
+msgid "Required or optional, shown for delivery or pickup, for chosen categories, with an extra price."
+msgstr "Pflicht oder optional, angezeigt bei Lieferung oder Abholung, für ausgewählte Kategorien, mit Aufpreis."
+
+msgid "The whole checkout in the same design as the delivery box: fields, summary, payment and the order button."
+msgstr "Die ganze Kasse im selben Design wie die Lieferbox: Felder, Übersicht, Zahlung und der Bestellbutton."
+
+msgid "A ready one-click checkout page."
+msgstr "Eine fertige Kassenseite mit einem Klick."
+
+msgid "Customers change the delivery date themselves in My Account (once, until the time you set)."
+msgstr "Kunden ändern das Lieferdatum selbst in Mein Konto (einmal, bis zu der von Ihnen festgelegten Zeit)."
+
+msgid "Reminder e-mails before the delivery and a daily plan for you."
+msgstr "Erinnerungs-E-Mails vor der Lieferung und ein Tagesplan für Sie."
+
+msgid "My Account in the same design: next delivery at the top, orders as cards, \"Order again\", login by e-mail link."
+msgstr "Mein Konto im selben Design: nächste Lieferung oben, Bestellungen als Karten, „Erneut bestellen“, Anmeldung per E-Mail-Link."
+
+msgid "Show free days on product pages or any page with a shortcode."
+msgstr "Freie Tage auf Produktseiten oder jeder Seite per Shortcode anzeigen."
+
+msgid "Already booked: {times}. Want delivery at that time? Please contact us."
+msgstr "Bereits belegt: {times}. Lieferung zu dieser Zeit gewünscht? Bitte kontaktieren Sie uns."
+
+msgid "Pickup: %s"
+msgstr "Abholung: %s"
+
+msgid "Delivery: %s"
+msgstr "Lieferung: %s"
+
+msgid "Add to calendar:"
+msgstr "Zum Kalender hinzufügen:"
+
+msgid "Apple / Outlook (.ics)"
+msgstr "Apple / Outlook (.ics)"
+
+msgid "Delivery or pickup"
+msgstr "Lieferung oder Abholung"
+
+msgid "All statuses"
+msgstr "Alle Status"
+
+msgid "All products"
+msgstr "Alle Produkte"
+
+msgid "Login link (My Account)"
+msgstr "Anmeldelink (Mein Konto)"
+
+msgid "Your login link — {shop}"
+msgstr "Ihr Anmeldelink — {shop}"
+
+msgid "Click the button to log in. The link works once, for 15 minutes.\n\n{button}\n\nIf you didn't ask for it, just ignore this e-mail."
+msgstr "Klicken Sie auf die Schaltfläche, um sich anzumelden. Der Link funktioniert einmal, 15 Minuten lang.\n\n{button}\n\nWenn Sie ihn nicht angefordert haben, ignorieren Sie diese E-Mail einfach."
+
+msgid "{button} = the login button (required)."
+msgstr "{button} = die Anmelde-Schaltfläche (erforderlich)."
+
+msgid "Reminder before the delivery"
+msgstr "Erinnerung vor der Lieferung"
+
+msgid "[{shop}] Reminder about order #{order}"
+msgstr "[{shop}] Erinnerung an Bestellung #{order}"
+
+msgid "Hi {name},\n\na quick reminder about the delivery of your order:\n\n{details}\n\nIf anything has changed, just reply to this email."
+msgstr "Hallo {name},\n\nkurze Erinnerung an die Lieferung Ihrer Bestellung:\n\n{details}\n\nWenn sich etwas geändert hat, antworten Sie einfach auf diese E-Mail."
+
+msgid "Reminder before the pickup"
+msgstr "Erinnerung vor der Abholung"
+
+msgid "Hi {name},\n\na quick reminder about picking up your order:\n\n{details}\n\nIf anything has changed, just reply to this email."
+msgstr "Hallo {name},\n\nkurze Erinnerung an die Abholung Ihrer Bestellung:\n\n{details}\n\nWenn sich etwas geändert hat, antworten Sie einfach auf diese E-Mail."
+
+msgid "A customer changed the date"
+msgstr "Ein Kunde hat das Datum geändert"
+
+msgid "Order #{order}: delivery date changed by the customer"
+msgstr "Bestellung #{order}: Lieferdatum vom Kunden geändert"
+
+msgid "Delivery date changed"
+msgstr "Lieferdatum geändert"
+
+msgid "{before} → {after}\n\n{button}"
+msgstr "{before} → {after}\n\n{button}"
+
+msgid "{before} = the old date, {after} = the new date, {button} = button to open the order."
+msgstr "{before} = das alte Datum, {after} = das neue Datum, {button} = Schaltfläche zum Öffnen der Bestellung."
+
+msgid "\"Your order is ready\" (delivery)"
+msgstr "„Ihre Bestellung ist fertig“ (Lieferung)"
+
+msgid "\"Your order is ready\" (pickup)"
+msgstr "„Ihre Bestellung ist fertig“ (Abholung)"
+
+msgid "Hi {name},\n\nthank you for your order #{order}. We hope everything was just right!\nWould you leave us a short review? It helps us a lot.\n\n{button}"
+msgstr "Hallo {name},\n\nvielen Dank für Ihre Bestellung #{order}. Wir hoffen, alles war genau richtig!\nWürden Sie uns eine kurze Bewertung hinterlassen? Das hilft uns sehr.\n\n{button}"
+
+msgid "{button} = the review button (its text and link are on the \"After the order\" tab)."
+msgstr "{button} = die Bewertungs-Schaltfläche (Text und Link im Tab „Nach der Bestellung“)."
+
+msgid "Subject and text: Settings → E-mails"
+msgstr "Betreff und Text: Einstellungen → E-Mails"
+
+msgid "New delivery date (when you change it)"
+msgstr "Neues Lieferdatum (wenn Sie es ändern)"
+
+msgid "[{shop}] New delivery date for order #{order}"
+msgstr "[{shop}] Neues Lieferdatum für Bestellung #{order}"
+
+msgid "Hi {name},\n\nthe delivery date for your order #{order} has been changed:\n\n{details}\n\nIf this doesn't suit you, just reply to this email."
+msgstr "Hallo {name},\n\ndas Lieferdatum Ihrer Bestellung #{order} wurde geändert:\n\n{details}\n\nWenn es Ihnen nicht passt, antworten Sie einfach auf diese E-Mail."
+
+msgid "E-mails"
+msgstr "E-Mails"
+
+msgid "Change the subject, heading and text of every e-mail Dayslot sends. Empty lines make paragraphs. To go back to the original, clear the field and save."
+msgstr "Ändern Sie Betreff, Überschrift und Text jeder E-Mail, die Dayslot sendet. Leerzeilen erzeugen Absätze. Um zum Original zurückzukehren, leeren Sie das Feld und speichern Sie."
+
+msgid "{name} = first name, {order} = order number, {when} = date and time, {place} = pickup point, {shop} = shop name, {details} = the delivery details table. Some e-mails have more, listed under them."
+msgstr "{name} = Vorname, {order} = Bestellnummer, {when} = Datum und Uhrzeit, {place} = Abholstelle, {shop} = Shopname, {details} = Tabelle mit den Lieferdetails. Manche E-Mails haben mehr, darunter aufgeführt."
+
+msgid "to you"
+msgstr "an Sie"
+
+msgid "to the customer"
+msgstr "an den Kunden"
+
+msgid "Heading"
+msgstr "Überschrift"
+
+msgid "Delivery details (date, time, address)"
+msgstr "Lieferdetails (Datum, Uhrzeit, Adresse)"
+
+msgid "Products with photos"
+msgstr "Produkte mit Fotos"
+
+msgid "Prices and total"
+msgstr "Preise und Summe"
+
+msgid "\"Add to calendar\" links"
+msgstr "Links „Zum Kalender hinzufügen“"
+
+msgid "Shop contact in the footer"
+msgstr "Shop-Kontakt in der Fußzeile"
+
+msgid "Classic"
+msgstr "Klassisch"
+
+msgid "Bold"
+msgstr "Kräftig"
+
+msgid "Fresh"
+msgstr "Frisch"
+
+msgid "Elegant"
+msgstr "Elegant"
+
+msgid "Your order"
+msgstr "Ihre Bestellung"
+
+msgid "Saturday, 10:00–12:00"
+msgstr "Samstag, 10:00–12:00"
+
+msgid "Sunday, 14:00–16:00"
+msgstr "Sonntag, 14:00–16:00"
+
+msgid "Open"
+msgstr "Öffnen"
+
+msgid "Unknown e-mail."
+msgstr "Unbekannte E-Mail."
+
+msgid "Test e-mail sent to %s."
+msgstr "Test-E-Mail an %s gesendet."
+
+msgid "Look of all e-mails"
+msgstr "Aussehen aller E-Mails"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid "\"WooCommerce\" = the same look as your other WooCommerce e-mails (WooCommerce → Settings → E-mails)."
+msgstr "„WooCommerce“ = dasselbe Aussehen wie Ihre anderen WooCommerce-E-Mails (WooCommerce → Einstellungen → E-Mails)."
+
+msgid "Colour"
+msgstr "Farbe"
+
+msgid "Header and buttons. Empty = the colour of the chosen look."
+msgstr "Kopfzeile und Schaltflächen. Leer = die Farbe des gewählten Aussehens."
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Address of an image (Media → the image → \"Copy URL\"). Empty = the shop name as text."
+msgstr "Adresse eines Bildes (Medien → das Bild → „URL kopieren“). Leer = der Shopname als Text."
+
+msgid "Footer"
+msgstr "Fußzeile"
+
+msgid "{shop} = shop name, {address} = the address from WooCommerce → Settings, {site} = your website. Add your phone number."
+msgstr "{shop} = Shopname, {address} = die Adresse aus WooCommerce → Einstellungen, {site} = Ihre Website. Fügen Sie Ihre Telefonnummer hinzu."
+
+msgid "Show in this e-mail:"
+msgstr "In dieser E-Mail zeigen:"
+
+msgid "Send a test to me"
+msgstr "Test an mich senden"
+
+msgid "The preview and the test use your newest order with a delivery date and the saved texts: save first to see your changes."
+msgstr "Vorschau und Test nutzen Ihre neueste Bestellung mit Lieferdatum und die gespeicherten Texte: zuerst speichern, um Änderungen zu sehen."
+
+msgid "E-mail designs and texts"
+msgstr "E-Mail-Designs und Texte"
+
+msgid "Six designs for the e-mails, your colour and logo, own texts and contents of every e-mail."
+msgstr "Sechs Designs für die E-Mails, Ihre Farbe und Ihr Logo, eigene Texte und Inhalte jeder E-Mail."
+
+msgid "Six beautiful designs for every e-mail Dayslot sends, with your colour, logo and footer."
+msgstr "Sechs schöne Designs für jede E-Mail, die Dayslot sendet, mit Ihrer Farbe, Ihrem Logo und Ihrer Fußzeile."
+
+msgid "Change the subject, heading and text of every e-mail and choose what it shows: delivery details, products with photos, prices, \"Add to calendar\", contact. Preview and test e-mail."
+msgstr "Ändern Sie Betreff, Überschrift und Text jeder E-Mail und wählen Sie, was sie zeigt: Lieferdetails, Produkte mit Fotos, Preise, „Zum Kalender hinzufügen“, Kontakt. Vorschau und Test-E-Mail."
+
+msgid "Free delivery rules"
+msgstr "Regeln für kostenlose Lieferung"
+
+msgid "Free delivery from its own amount for each kind of delivery, not on Sundays or holidays, extra charges still paid."
+msgstr "Kostenlose Lieferung ab eigenem Betrag für jede Lieferart, nicht an Sonn- und Feiertagen, Aufpreise bleiben kostenpflichtig."
+
+msgid "Kind of delivery"
+msgstr "Lieferart"
+
+msgid "Free delivery"
+msgstr "Kostenlose Lieferung"
+
+msgid "like above"
+msgstr "wie oben"
+
+msgid "from its own amount"
+msgstr "ab eigenem Betrag"
+
+msgid "never free"
+msgstr "nie kostenlos"
+
+msgid "%1$s: free from (%2$s)"
+msgstr "%1$s: kostenlos ab (%2$s)"
+
+msgid "No free delivery on Sundays"
+msgstr "Keine kostenlose Lieferung an Sonntagen"
+
+msgid "No free delivery on holidays"
+msgstr "Keine kostenlose Lieferung an Feiertagen"
+
+msgid "Extra charges stay paid (distance, special dates, urgent delivery): only the price of the kind of delivery is free"
+msgstr "Aufpreise bleiben kostenpflichtig (Entfernung, besondere Tage, dringende Lieferung): kostenlos ist nur der Preis der Lieferart"
+
+msgid "Example: 2-hour window and exact time \"like above\" (free from 300), night \"never free\". The kinds that are free for the customer's cart show \"free\" at checkout."
+msgstr "Beispiel: 2-Stunden-Fenster und genaue Uhrzeit „wie oben“ (kostenlos ab 300), Nacht „nie kostenlos“. Lieferarten, die für den Warenkorb kostenlos sind, zeigen an der Kasse „kostenlos“."
+
+msgid "Its own amount for each kind of delivery, e.g. 2-hour window free from 300, night never free."
+msgstr "Eigener Betrag für jede Lieferart, z. B. 2-Stunden-Fenster kostenlos ab 300, Nacht nie kostenlos."
+
+msgid "No free delivery on Sundays or holidays, if you want."
+msgstr "Keine kostenlose Lieferung an Sonn- und Feiertagen, wenn Sie möchten."
+
+msgid "Extra charges (distance, special dates, urgent delivery) can stay paid."
+msgstr "Aufpreise (Entfernung, besondere Tage, dringende Lieferung) können kostenpflichtig bleiben."
+
+msgid "Minimum order for delivery"
+msgstr "Mindestbestellwert für Lieferung"
+
+msgid "Delivery only from an order value, with its own amount for each kind of delivery. Pickup is always possible."
+msgstr "Lieferung erst ab einem Bestellwert, mit eigenem Betrag für jede Lieferart. Abholung ist immer möglich."
+
+msgid "Delivery is possible for orders from {amount}. Add a little more to your cart or choose pickup."
+msgstr "Lieferung ist ab einem Bestellwert von {amount} möglich. Legen Sie noch etwas in den Warenkorb oder wählen Sie Abholung."
+
+msgid "for orders from %s"
+msgstr "für Bestellungen ab %s"
+
+msgid "orders from %s"
+msgstr "Bestellungen ab %s"
+
+msgid "Minimum order for delivery (%s)"
+msgstr "Mindestbestellwert für Lieferung (%s)"
+
+msgid "Delivery only for orders with products worth at least this. 0 = no minimum. Pickup is always possible."
+msgstr "Lieferung nur für Bestellungen mit Produkten mindestens in diesem Wert. 0 = kein Minimum. Abholung ist immer möglich."
+
+msgid "Minimum order"
+msgstr "Mindestbestellwert"
+
+msgid "its own amount"
+msgstr "eigener Betrag"
+
+msgid "no minimum"
+msgstr "kein Minimum"
+
+msgid "%1$s: minimum order (%2$s)"
+msgstr "%1$s: Mindestbestellwert (%2$s)"
+
+msgid "Message for the customer"
+msgstr "Nachricht für den Kunden"
+
+msgid "{amount} = the minimum order. Kinds of delivery below their minimum are shown as not available, with \"for orders from …\"."
+msgstr "{amount} = der Mindestbestellwert. Lieferarten unter ihrem Minimum werden als nicht verfügbar gezeigt, mit „für Bestellungen ab …“."
+
+msgid "Delivery is always free (whatever the order value; the prices in the table are not charged)"
+msgstr "Lieferung ist immer kostenlos (egal wie hoch der Bestellwert; die Preise aus der Tabelle werden nicht berechnet)"
+
+msgid "free delivery"
+msgstr "kostenlose Lieferung"
+
+msgid "Minimum order for delivery (e.g. delivery only from 100), with its own amount for each kind of delivery."
+msgstr "Mindestbestellwert für Lieferung (z. B. Lieferung erst ab 100), mit eigenem Betrag für jede Lieferart."
+
+msgid "Delivery price by order value"
+msgstr "Lieferpreis nach Bestellwert"
+
+msgid "Order from (%s)"
+msgstr "Bestellung ab (%s)"
+
+msgid "Order from"
+msgstr "Bestellung ab"
+
+msgid "Example: from 150 — 2-hour window 70, exact time 80; from 300 — 2-hour window 0. Empty = the price from the price table. On Sundays and holidays the usual extra of the price table is added on top. To remove a step, clear its amount. Two empty rows are added after each save."
+msgstr "Beispiel: ab 150 — 2-Stunden-Fenster 70, genaue Uhrzeit 80; ab 300 — 2-Stunden-Fenster 0. Leer = der Preis aus der Preistabelle. An Sonn- und Feiertagen kommt der übliche Aufschlag der Preistabelle hinzu. Um eine Stufe zu entfernen, leeren Sie ihren Betrag. Nach jedem Speichern kommen zwei leere Zeilen hinzu."
+
+msgid "Steps by order value with their own price for each kind of delivery."
+msgstr "Stufen nach Bestellwert mit eigenem Preis für jede Lieferart."
+
+msgid "Below the minimum, hide delivery completely: the customer sees only pickup (when pickup is on)"
+msgstr "Unter dem Minimum die Lieferung ganz ausblenden: der Kunde sieht nur Abholung (wenn eingeschaltet)"
+
+msgid "Delivery price by order value, e.g. from 150 the 2-hour window costs 70."
+msgstr "Lieferpreis nach Bestellwert, z. B. ab 150 kostet das 2-Stunden-Fenster 70."
+
+msgid "Price calculator for customers"
+msgstr "Preisrechner für Kunden"
+
+msgid "[dayslot_delivery_calculator] shortcode: address and day → the price of every delivery option."
+msgstr "Shortcode [dayslot_delivery_calculator]: Adresse und Tag → der Preis jeder Lieferoption."
+
+msgid "How much is the delivery?"
+msgstr "Was kostet die Lieferung?"
+
+msgid "Enter your address and the day — you will see the price of every delivery option."
+msgstr "Geben Sie Ihre Adresse und den Tag ein — Sie sehen den Preis jeder Lieferoption."
+
+msgid "Check the price"
+msgstr "Preis prüfen"
+
+msgid "The final price is shown at checkout."
+msgstr "Der endgültige Preis wird an der Kasse angezeigt."
+
+msgid "Please enter the street, number and city."
+msgstr "Bitte geben Sie Straße, Hausnummer und Ort ein."
+
+msgid "There are no free delivery days at the moment."
+msgstr "Zurzeit gibt es keine freien Liefertage."
+
+msgid "Too many checks — please try again in a while."
+msgstr "Zu viele Anfragen — bitte versuchen Sie es später erneut."
+
+msgid "Something went wrong. Please try again."
+msgstr "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+
+msgid "Checking…"
+msgstr "Wird geprüft…"
+
+msgid "Price calculator"
+msgstr "Preisrechner"
+
+msgid "Text under the title"
+msgstr "Text unter dem Titel"
+
+msgid "Note under the prices"
+msgstr "Hinweis unter den Preisen"
+
+msgid "Customers check the delivery price themselves before ordering: they type the address and pick a day, and see the price of every delivery option — the same as at checkout (zone, km outside it, Sunday and holiday prices, free delivery)."
+msgstr "Kunden prüfen den Lieferpreis vor der Bestellung selbst: Sie geben die Adresse ein, wählen einen Tag und sehen den Preis jeder Lieferoption — genauso wie an der Kasse (Zone, km außerhalb, Sonn- und Feiertagspreise, kostenlose Lieferung)."
+
+msgid "The address field appears when a delivery zone is saved and the distance price is on (Delivery zone tab). Until then only the day is asked."
+msgstr "Das Adressfeld erscheint, wenn eine Lieferzone gespeichert und der Entfernungspreis eingeschaltet ist (Tab Lieferzone). Bis dahin wird nur der Tag abgefragt."
+
+msgid "A delivery price calculator for customers on any page: they type the address and pick a day, and see the price of every delivery option."
+msgstr "Ein Lieferpreisrechner für Kunden auf jeder Seite: Sie geben die Adresse ein, wählen einen Tag und sehen den Preis jeder Lieferoption."
+
+msgid "The same prices as at checkout: zone, km outside it, Sunday and holiday prices, free delivery."
+msgstr "Dieselben Preise wie an der Kasse: Zone, km außerhalb, Sonn- und Feiertagspreise, kostenlose Lieferung."
+
+msgid "no free times on this day"
+msgstr "an diesem Tag keine freien Zeiten"
+
+msgid "Empty = no title."
+msgstr "Leer = kein Titel."
+
+msgid "Empty = no text."
+msgstr "Leer = kein Text."
+
+msgid "Empty = no note."
+msgstr "Leer = kein Hinweis."
+
+msgid "Address field"
+msgstr "Adressfeld"
+
+msgid "Example in the address field"
+msgstr "Beispiel im Adressfeld"
+
+msgid "Day field"
+msgstr "Tagesfeld"
+
+msgid "Button while checking"
+msgstr "Button während der Prüfung"
+
+msgid "Above the prices"
+msgstr "Über den Preisen"
+
+msgid "Delivery on {date}"
+msgstr "Lieferung am {date}"
+
+msgid "Kind of delivery without free times"
+msgstr "Lieferart ohne freie Zeiten"
+
+msgid "Free delivery hint"
+msgstr "Hinweis auf kostenlose Lieferung"
+
+msgid "Free delivery for orders from {amount}."
+msgstr "Kostenlose Lieferung für Bestellungen ab {amount}."
+
+msgid "Day without deliveries"
+msgstr "Tag ohne Lieferungen"
+
+msgid "No deliveries on {date} — the nearest free day is {next}."
+msgstr "Am {date} keine Lieferungen — der nächste freie Tag ist der {next}."
+
+msgid "No free days at all"
+msgstr "Gar keine freien Tage"
+
+msgid "Address missing"
+msgstr "Adresse fehlt"
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid "Day field (without it: the nearest free day)"
+msgstr "Tagesfeld (ohne: der nächste freie Tag)"
+
+msgid "Address field (needs a saved delivery zone with the distance price on)"
+msgstr "Adressfeld (braucht eine gespeicherte Lieferzone mit eingeschaltetem Entfernungspreis)"
+
+msgid "Message about the zone and the km outside it"
+msgstr "Hinweis zur Zone und den km außerhalb"
+
+msgid "Hours of each kind of delivery"
+msgstr "Uhrzeiten jeder Lieferart"
+
+msgid "Kinds of delivery without free times that day (marked)"
+msgstr "Lieferarten ohne freie Zeiten an diesem Tag (markiert)"
+
+msgid "Pickup with its address"
+msgstr "Abholung mit Adresse"
+
+msgid "Frame around the calculator"
+msgstr "Rahmen um den Rechner"
+
+msgid "Paste this shortcode into any page, post, footer or Elementor \"Shortcode\" widget."
+msgstr "Fügen Sie diesen Shortcode in eine beliebige Seite, einen Beitrag, den Footer oder das Elementor-Widget „Shortcode“ ein."
+
+msgid "Different on one page: add any setting to the shortcode, e.g. [dayslot_delivery_calculator title=\"Delivery to Kraków\" date=\"no\" pickup=\"no\" kinds=\"window,exact\" width=\"0\" align=\"center\"]. Names: title, intro, button, note, date, address, zone, hours, full, pickup, free, frame (yes / no), kinds, width, align."
+msgstr "Anders auf einer Seite: fügen Sie eine Einstellung zum Shortcode hinzu, z. B. [dayslot_delivery_calculator title=\"Lieferung in Berlin\" date=\"no\" pickup=\"no\" kinds=\"window,exact\" width=\"0\" align=\"center\"]. Namen: title, intro, button, note, date, address, zone, hours, full, pickup, free, frame (yes / no), kinds, width, align."
+
+msgid "Kinds of delivery"
+msgstr "Lieferarten"
+
+msgid "Unticked kinds are not shown in the calculator (at checkout they stay). The short names are for kinds=\"…\" in the shortcode."
+msgstr "Nicht angehakte Arten erscheinen nicht im Rechner (an der Kasse bleiben sie). Die Kurznamen sind für kinds=\"…\" im Shortcode."
+
+msgid "Width"
+msgstr "Breite"
+
+msgid "Position"
+msgstr "Position"
+
+msgid "on the left"
+msgstr "links"
+
+msgid "in the middle"
+msgstr "mittig"
+
+msgid "0 = the full width of the place where it stands. Colours, corners and font come from Checkout → Appearance, like the delivery box."
+msgstr "0 = die volle Breite des Platzes, an dem er steht. Farben, Ecken und Schrift kommen aus Kasse → Aussehen, wie beim Lieferfeld."
+
+msgid "An empty field goes back to the standard text (in the language of the site); an empty title, text under the title or note is not shown."
+msgstr "Ein leeres Feld kehrt zum Standardtext zurück (in der Sprache der Seite); ein leerer Titel, Text unter dem Titel oder Hinweis wird nicht gezeigt."
+
+msgid "The zone, km and \"please contact us\" messages are the same as at checkout: Delivery zone tab."
+msgstr "Die Hinweise zu Zone, km und „bitte kontaktieren Sie uns“ sind dieselben wie an der Kasse: Tab Lieferzone."
+
+msgid "Delivery details as custom fields on the order (visible in the WooCommerce mobile app, \"View custom fields\")"
+msgstr "Lieferdaten als benutzerdefinierte Felder der Bestellung (sichtbar in der WooCommerce-App, „Benutzerdefinierte Felder anzeigen“)"
+
+msgid "%d times blocked"
+msgstr "%d Zeiten gesperrt"
+
+msgid "Unblock the times"
+msgstr "Zeiten freigeben"
+
+msgid "Block delivery or pickup"
+msgstr "Lieferung oder Abholung sperren"
+
+msgid "In the delivery calendar, block only delivery or only pickup on a day."
+msgstr "Im Lieferkalender an einem Tag nur die Lieferung oder nur die Abholung sperren."
+
+msgid "Block delivery"
+msgstr "Lieferung sperren"
+
+msgid "Unblock delivery"
+msgstr "Lieferung freigeben"
+
+msgid "Block pickup"
+msgstr "Abholung sperren"
+
+msgid "Unblock pickup"
+msgstr "Abholung freigeben"
+
+msgid "Delivery blocked"
+msgstr "Lieferung gesperrt"
+
+msgid "Pickup blocked"
+msgstr "Abholung gesperrt"
+
+msgid "\"Preparation time\" in General is %d days."
+msgstr "„Vorbereitungszeit“ unter Allgemein: %d Tage."
+
+msgid "This weekday is closed in the settings."
+msgstr "Dieser Wochentag ist in den Einstellungen geschlossen."
+
+msgid "The day is blocked (calendar or \"Days off\")."
+msgstr "Der Tag ist gesperrt (Kalender oder „Freie Tage“)."
+
+msgid "The limit of %d orders per day is reached."
+msgstr "Das Tageslimit von %d Bestellungen ist erreicht."
+
+msgid "A Pro rule closes it (e.g. an imported calendar)."
+msgstr "Eine Pro-Regel schließt ihn (z. B. ein importierter Kalender)."
+
+msgid "No free time is left on this day."
+msgstr "An diesem Tag ist keine Zeit mehr frei."
+
+msgid "No kind of delivery is switched on (Delivery tab)."
+msgstr "Keine Lieferart ist eingeschaltet (Tab Lieferung)."
+
+msgid "No free time is left: %1$d times are too soon (\"Minimum notice\" %2$d min), %3$d are blocked, %4$d are full."
+msgstr "Keine freie Zeit: %1$d zu früh („Mindestvorlauf“ %2$d Min.), %3$d gesperrt, %4$d ausgebucht."
+
+msgid "Cut-off time %s has passed (Rules tab)."
+msgstr "Annahmeschluss %s ist vorbei (Tab Regeln)."
+
+msgid "Pickup is blocked on this day (🏠 in the calendar)."
+msgstr "Abholung ist an diesem Tag gesperrt (🏠 im Kalender)."
+
+msgid "Delivery is blocked on this day (🚚 in the calendar)."
+msgstr "Lieferung ist an diesem Tag gesperrt (🚚 im Kalender)."
+
+msgid "%s: open"
+msgstr "%s: offen"
+
+msgid "%1$s: closed. %2$s"
+msgstr "%1$s: geschlossen. %2$s"
+
+msgid "The site time zone is UTC: if your shop is elsewhere, set your city in Settings → General → Timezone."
+msgstr "Die Zeitzone der Website ist UTC: Liegt Ihr Shop woanders, wählen Sie Ihre Stadt unter Einstellungen → Allgemein → Zeitzone."
+
+msgid "Today at checkout (now %s):"
+msgstr "Heute an der Kasse (jetzt %s):"
+
+msgid "It's too close to the pickup date to change it online — please contact us."
+msgstr "Es ist zu kurz vor dem Abholtermin, um ihn online zu ändern — bitte kontaktieren Sie uns."
+
+msgid "Your pickup date has been changed."
+msgstr "Ihr Abholtermin wurde geändert."
+
+msgid "Change pickup date"
+msgstr "Abholtermin ändern"
+
+msgid "Customer changed the pickup date: %1$s → %2$s"
+msgstr "Kunde hat den Abholtermin geändert: %1$s → %2$s"
+
+msgid "Delivery possible today"
+msgstr "Lieferung schon heute möglich"
+
+msgid "Delivery possible from tomorrow"
+msgstr "Lieferung ab morgen möglich"
+

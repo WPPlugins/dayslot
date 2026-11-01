@@ -1,0 +1,3530 @@
+# uk translation of dayslot.
+msgid ""
+msgstr ""
+"Project-Id-Version: dayslot\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: dayslot\n"
+
+msgid "Dayslot requires WooCommerce to be installed and active."
+msgstr "Dayslot потребує встановленого й активного WooCommerce."
+
+msgid "Calendar"
+msgstr "Календар"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "The delivery price has been updated for your choice. Please check the total and place the order again."
+msgstr "Ціну доставки оновлено відповідно до вашого вибору. Перевірте суму та оформіть замовлення ще раз."
+
+msgid "Basic"
+msgstr "Основне"
+
+msgid "Time choice"
+msgstr "Вибір часу"
+
+msgid "Step \"time\" at checkout with time windows, exact times and night. Off = customers choose only a date; the price comes from the first row of the price table."
+msgstr "Крок «час» в оформленні замовлення з інтервалами, точним часом і ніччю. Вимкнено = клієнти обирають лише дату; ціна береться з першого рядка таблиці цін."
+
+msgid "Delivery price (own shipping method)"
+msgstr "Ціна доставки (власний спосіб доставки)"
+
+msgid "The price table becomes the WooCommerce shipping cost. Off = keep your own WooCommerce shipping methods and prices."
+msgstr "Таблиця цін стає вартістю доставки WooCommerce. Вимкнено = залишити власні способи доставки та ціни WooCommerce."
+
+msgid "Admin calendar"
+msgstr "Календар адміністратора"
+
+msgid "Month / week / day view of orders with drag & drop and blocking."
+msgstr "Перегляд замовлень за місяць / тиждень / день з перетягуванням і блокуванням."
+
+msgid "Calendar export (.ics)"
+msgstr "Експорт календаря (.ics)"
+
+msgid "Private link for Google Calendar, iPhone and Outlook."
+msgstr "Приватне посилання для Google Календаря, iPhone та Outlook."
+
+msgid "Manual placement"
+msgstr "Ручне розміщення"
+
+msgid "Shortcode [dayslot_checkout_field], Gutenberg block and Elementor widget."
+msgstr "Шорткод [dayslot_checkout_field], блок Gutenberg і віджет Elementor."
+
+msgid "Column in the orders list"
+msgstr "Колонка у списку замовлень"
+
+msgid "Delivery date and time next to each order."
+msgstr "Дата й час доставки біля кожного замовлення."
+
+msgid "Features"
+msgstr "Функції"
+
+msgid "Choose what your shop needs. Switched-off features are not loaded at all, so they don't slow the site down. Your settings are kept and come back when you switch a feature on again."
+msgstr "Оберіть, що потрібно вашому магазину. Вимкнені функції взагалі не завантажуються, тож не сповільнюють сайт. Ваші налаштування зберігаються й повертаються, коли ви знову ввімкнете функцію."
+
+msgid "On"
+msgstr "Увімкнено"
+
+msgid "Delivery calendar"
+msgstr "Календар доставок"
+
+msgid "Remove all rows?"
+msgstr "Видалити всі рядки?"
+
+msgid "Copied"
+msgstr "Скопійовано"
+
+msgid "Pickup"
+msgstr "Самовивіз"
+
+msgid "free"
+msgstr "безкоштовно"
+
+msgid "General"
+msgstr "Загальні"
+
+msgid "Delivery options & prices"
+msgstr "Варіанти доставки та ціни"
+
+msgid "Checkout"
+msgstr "Оформлення замовлення"
+
+msgid "Appearance"
+msgstr "Вигляд"
+
+msgid "Calendar sync"
+msgstr "Синхронізація календаря"
+
+msgid "Delivery calendar – settings"
+msgstr "Календар доставок – налаштування"
+
+msgid "Maximum deliveries per day"
+msgstr "Максимум доставок на день"
+
+msgid "When a day reaches this number, customers can no longer pick it. 0 = no limit. Limits per time window are in \"Delivery options & prices\"."
+msgstr "Коли день досягає цього числа, клієнти більше не можуть його обрати. 0 = без обмежень. Обмеження для інтервалів — у «Варіанти доставки та ціни»."
+
+msgid "Preparation time"
+msgstr "Час підготовки"
+
+msgid "days from today"
+msgstr "днів від сьогодні"
+
+msgid "Earliest date a customer can choose. 0 = today, 2 = the day after tomorrow."
+msgstr "Найраніша дата, яку може обрати клієнт. 0 = сьогодні, 2 = післязавтра."
+
+msgid "Book ahead up to"
+msgstr "Бронювання наперед до"
+
+msgid "days"
+msgstr "днів"
+
+msgid "Working days"
+msgstr "Робочі дні"
+
+msgid "Untick days when you don't work."
+msgstr "Зніміть позначку з днів, коли ви не працюєте."
+
+msgid "Days off (blocked dates)"
+msgstr "Вихідні (заблоковані дати)"
+
+msgid "No orders at all on these dates. One date per line, YYYY-MM-DD. You can also block a day with one click in the calendar."
+msgstr "Жодних замовлень у ці дати. Одна дата в рядку, РРРР-ММ-ДД. День також можна заблокувати одним кліком у календарі."
+
+msgid "Holidays (Sunday prices)"
+msgstr "Свята (недільні ціни)"
+
+msgid "Only my list below"
+msgstr "Лише мій список нижче"
+
+msgid "Public holidays in Poland (automatic) + my list"
+msgstr "Державні свята Польщі (автоматично) + мій список"
+
+msgid "Deliveries are possible on holidays, at the holiday price (by default the same as Sunday). To close a holiday, add it to \"Days off\" too."
+msgstr "У свята доставка можлива за святковою ціною (за замовчуванням як у неділю). Щоб не працювати у свято, додайте його також до «Вихідні»."
+
+msgid "Order statuses that occupy a date"
+msgstr "Статуси замовлень, що займають дату"
+
+msgid "Only these orders count toward limits. Cancelled and refunded orders free the date again."
+msgstr "Лише ці замовлення рахуються в обмеженнях. Скасовані та повернені замовлення знову звільняють дату."
+
+msgid "Changing the date of an order"
+msgstr "Зміна дати замовлення"
+
+msgid "\"Email the customer\" is ticked by default"
+msgstr "«Надіслати клієнту лист» позначено за замовчуванням"
+
+msgid "What the customer can choose in the \"time\" step and what it costs. The price depends on the day: Monday–Saturday, Sunday or holiday. It becomes the shipping cost of the order (method \"Delivery by date\" in WooCommerce → Settings → Shipping)."
+msgstr "Що клієнт може обрати на кроці «час» і скільки це коштує. Ціна залежить від дня: понеділок–субота, неділя чи свято. Вона стає вартістю доставки замовлення (спосіб «Доставка на дату» у WooCommerce → Налаштування → Доставка)."
+
+msgid "+ Add delivery kind"
+msgstr "+ Додати вид доставки"
+
+msgid "The customer first chooses one of these kinds (in this order), then a time of that kind. Drag a block or use ↑ ↓ to change the order. Empty holiday price = same as Sunday."
+msgstr "Клієнт спершу обирає один із цих видів (у такому порядку), потім час цього виду. Перетягніть блок або використовуйте ↑ ↓, щоб змінити порядок. Порожня святкова ціна = як у неділю."
+
+msgid "Minimum notice"
+msgstr "Мінімальний запас часу"
+
+msgid "minutes"
+msgstr "хвилин"
+
+msgid "A time disappears when it starts sooner than this. Example: 120 = at 9:00 the earliest time offered is 11:00."
+msgstr "Час зникає, якщо починається раніше, ніж через цей проміжок. Приклад: 120 = о 9:00 найраніший запропонований час 11:00."
+
+msgid "Blocked time windows"
+msgstr "Заблоковані інтервали"
+
+msgid "One per line: a date or a weekday (mon … sun), then the window. Easier: click the lock next to a window in the calendar (day view)."
+msgstr "По одному в рядку: дата або день тижня (mon … sun), потім інтервал. Простіше: натисніть замок біля інтервалу в календарі (вигляд дня)."
+
+msgid "Shipping method name"
+msgstr "Назва способу доставки"
+
+msgid "Other shipping methods"
+msgstr "Інші способи доставки"
+
+msgid "Hide other WooCommerce shipping methods (this plugin replaces them)"
+msgstr "Приховати інші способи доставки WooCommerce (цей плагін їх замінює)"
+
+msgid "Time windows (e.g. 10:00–12:00)"
+msgstr "Інтервали часу (напр. 10:00–12:00)"
+
+msgid "Exact time"
+msgstr "Точний час"
+
+msgid "Night — exact time over midnight"
+msgstr "Ніч — точний час через північ"
+
+msgid "Delivery kind"
+msgstr "Вид доставки"
+
+msgid "Drag to change the order"
+msgstr "Перетягніть, щоб змінити порядок"
+
+msgid "New delivery kind"
+msgstr "Новий вид доставки"
+
+msgid "Move up"
+msgstr "Вгору"
+
+msgid "Move down"
+msgstr "Вниз"
+
+msgid "Remove"
+msgstr "Видалити"
+
+msgid "Name for customers"
+msgstr "Назва для клієнтів"
+
+msgid "Kind"
+msgstr "Вид"
+
+msgid "Text under the name (optional)"
+msgstr "Текст під назвою (необов’язково)"
+
+msgid "e.g. the courier calls 15 minutes before"
+msgstr "напр. кур’єр зателефонує за 15 хвилин"
+
+msgid "From"
+msgstr "Від"
+
+msgid "To"
+msgstr "До"
+
+msgid "Window length (min)"
+msgstr "Тривалість інтервалу (хв)"
+
+msgid "Step (min)"
+msgstr "Крок (хв)"
+
+msgid "120 = 08:00–10:00, 10:00–12:00 …"
+msgstr "120 = 08:00–10:00, 10:00–12:00 …"
+
+msgid "15 = 02:00, 02:15, 02:30 …"
+msgstr "15 = 02:00, 02:15, 02:30 …"
+
+msgid "Max orders per window"
+msgstr "Макс. замовлень на інтервал"
+
+msgid "Max orders at the same time"
+msgstr "Макс. замовлень на той самий час"
+
+msgid "Max orders per night"
+msgstr "Макс. замовлень на ніч"
+
+msgid "0 = no limit"
+msgstr "0 = без обмежень"
+
+msgid "Price Mon–Sat (%s)"
+msgstr "Ціна пн–сб (%s)"
+
+msgid "Price Sunday (%s)"
+msgstr "Ціна неділя (%s)"
+
+msgid "Price holiday (%s)"
+msgstr "Ціна свято (%s)"
+
+msgid "= Sunday"
+msgstr "= неділя"
+
+msgid "The customer picks one window. Exact-time orders also take a place in the window they fall into."
+msgstr "Клієнт обирає один інтервал. Замовлення на точний час теж займають місце в інтервалі, в який потрапляють."
+
+msgid "The customer picks an exact time between From and To."
+msgstr "Клієнт обирає точний час між Від і До."
+
+msgid "The customer picks an exact time between From and To over midnight (e.g. 21:00–08:00, 02:15). Times after midnight belong to the night after the chosen date."
+msgstr "Клієнт обирає точний час між Від і До через північ (напр. 21:00–08:00, 02:15). Час після півночі належить до ночі після обраної дати."
+
+msgid "Before the address"
+msgstr "Перед адресою"
+
+msgid "After the address (recommended)"
+msgstr "Після адреси (рекомендовано)"
+
+msgid "Before the order notes"
+msgstr "Перед приміткою до замовлення"
+
+msgid "After the order notes"
+msgstr "Після примітки до замовлення"
+
+msgid "Where on the checkout"
+msgstr "Де в оформленні замовлення"
+
+msgid "Works in the classic checkout and the Checkout block. To place it yourself, use the \"Delivery date & time\" block, the Elementor widget or the shortcode"
+msgstr "Працює в класичному оформленні та в блоці Checkout. Щоб розмістити самостійно, використайте блок «Дата й час доставки», віджет Elementor або шорткод"
+
+msgid "When the checkout page contains one of them, the automatic insertion is switched off."
+msgstr "Коли сторінка оформлення містить один із них, автоматичне вставлення вимикається."
+
+msgid "Behaviour"
+msgstr "Поведінка"
+
+msgid "Date and time are required"
+msgstr "Дата й час обов’язкові"
+
+msgid "Pre-select the first available date and time"
+msgstr "Попередньо обирати першу вільну дату й час"
+
+msgid "Hide the picker when the cart has only virtual products"
+msgstr "Приховувати вибір, коли в кошику лише віртуальні товари"
+
+msgid "Step 1 title"
+msgstr "Заголовок кроку 1"
+
+msgid "Button: delivery"
+msgstr "Кнопка: доставка"
+
+msgid "Step 2 title (date)"
+msgstr "Заголовок кроку 2 (дата)"
+
+msgid "Step 3 title (time)"
+msgstr "Заголовок кроку 3 (час)"
+
+msgid "Message: date missing"
+msgstr "Повідомлення: немає дати"
+
+msgid "Message: date not available"
+msgstr "Повідомлення: дата недоступна"
+
+msgid "Message: time missing"
+msgstr "Повідомлення: немає часу"
+
+msgid "Message: time not available"
+msgstr "Повідомлення: час недоступний"
+
+msgid "Main colour (selected day, active button)"
+msgstr "Основний колір (обраний день, активна кнопка)"
+
+msgid "Text on the main colour"
+msgstr "Текст на основному кольорі"
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Borders"
+msgstr "Рамки"
+
+msgid "Unavailable days"
+msgstr "Недоступні дні"
+
+msgid "Mark of days with a higher price"
+msgstr "Позначка днів з вищою ціною"
+
+msgid "Ready-made looks"
+msgstr "Готові стилі"
+
+msgid "Reset to default (theme colours)"
+msgstr "Скинути до стандартних (кольори теми)"
+
+msgid "Colours"
+msgstr "Кольори"
+
+msgid "Empty = take it from your theme."
+msgstr "Порожнє = взяти з теми."
+
+msgid "theme"
+msgstr "тема"
+
+msgid "Shape and size"
+msgstr "Форма й розмір"
+
+msgid "Rounded corners — everything (px)"
+msgstr "Заокруглені кути — усе (px)"
+
+msgid "Buttons: delivery / pickup, kinds, times"
+msgstr "Кнопки: доставка / самовивіз, види, час"
+
+msgid "Calendar days"
+msgstr "Дні календаря"
+
+msgid "Boxes: calendar, time list"
+msgstr "Блоки: календар, список часу"
+
+msgid "Fields and drop-downs"
+msgstr "Поля та випадні списки"
+
+msgid "Font size (px)"
+msgstr "Розмір шрифту (px)"
+
+msgid "Spacing (px)"
+msgstr "Відступи (px)"
+
+msgid "as above"
+msgstr "як вище"
+
+msgid "Square"
+msgstr "Квадрат"
+
+msgid "Rounded"
+msgstr "Заокруглені"
+
+msgid "Pill"
+msgstr "Пігулка"
+
+msgid "Layout"
+msgstr "Макет"
+
+msgid "Delivery / pickup buttons"
+msgstr "Кнопки доставка / самовивіз"
+
+msgid "Switch"
+msgstr "Перемикач"
+
+msgid "Cards with icons"
+msgstr "Картки з іконками"
+
+msgid "Plain buttons"
+msgstr "Звичайні кнопки"
+
+msgid "Times"
+msgstr "Час"
+
+msgid "List"
+msgstr "Список"
+
+msgid "Grid of buttons"
+msgstr "Сітка кнопок"
+
+msgid "Drop-down"
+msgstr "Випадний список"
+
+msgid "Custom CSS"
+msgstr "Власний CSS"
+
+msgid "For advanced users. Loaded only on pages with the picker."
+msgstr "Для досвідчених. Завантажується лише на сторінках з вибором."
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Computer"
+msgstr "Комп’ютер"
+
+msgid "Preview"
+msgstr "Попередній перегляд"
+
+msgid "Delivery by date (Dayslot)"
+msgstr "Доставка на дату (Dayslot)"
+
+msgid "Price comes from the time option the customer chooses and the day type (Delivery calendar → Settings → Delivery options). Pickup is free."
+msgstr "Ціна залежить від варіанту часу, який обирає клієнт, і типу дня (Календар доставок → Налаштування → Варіанти доставки). Самовивіз безкоштовний."
+
+msgid "Name at checkout"
+msgstr "Назва в оформленні замовлення"
+
+msgid "%s (price after choosing the date and time)"
+msgstr "%s (ціна після вибору дати й часу)"
+
+msgid "Price"
+msgstr "Ціна"
+
+msgid "Please choose how you want to receive the order."
+msgstr "Оберіть, як ви хочете отримати замовлення."
+
+msgid "— choose time —"
+msgstr "— оберіть час —"
+
+msgid "Choose a date first"
+msgstr "Спершу оберіть дату"
+
+msgid "full"
+msgstr "зайнято"
+
+msgid "left: %d"
+msgstr "залишилось: %d"
+
+msgid "Loading…"
+msgstr "Завантаження…"
+
+msgid "No free times on this day. Please choose another date."
+msgstr "Цього дня немає вільного часу. Оберіть іншу дату."
+
+msgid "Previous month"
+msgstr "Попередній місяць"
+
+msgid "Next month"
+msgstr "Наступний місяць"
+
+msgid "Higher price on this day"
+msgstr "Цього дня ціна вища"
+
+msgid "not available"
+msgstr "недоступно"
+
+msgid "selected"
+msgstr "обрано"
+
+msgid "Choose time"
+msgstr "Оберіть час"
+
+msgid "Choose the kind of delivery"
+msgstr "Оберіть вид доставки"
+
+msgid "Delivery date & time"
+msgstr "Дата й час доставки"
+
+msgid "%1$s (night delivery, %2$s)"
+msgstr "%1$s (нічна доставка, %2$s)"
+
+msgid "%s (night)"
+msgstr "%s (ніч)"
+
+msgid "Delivery price"
+msgstr "Ціна доставки"
+
+msgid "Email the customer if the date or time changes"
+msgstr "Надіслати клієнту лист, якщо зміниться дата чи час"
+
+msgid "Delivery date changed: %1$s → %2$s"
+msgstr "Дату доставки змінено: %1$s → %2$s"
+
+msgid "Your delivery date has changed"
+msgstr "Дата вашої доставки змінилася"
+
+msgid "[%1$s] New delivery date for order #%2$s"
+msgstr "[%1$s] Нова дата доставки замовлення №%2$s"
+
+msgid "Hi %s,"
+msgstr "Вітаємо, %s!"
+
+msgid "The delivery date for your order #%s has been changed:"
+msgstr "Дату доставки вашого замовлення №%s змінено:"
+
+msgid "If this doesn't suit you, just reply to this email."
+msgstr "Якщо вам це не підходить, просто дайте відповідь на цей лист."
+
+msgid "Customer notified about the new delivery date."
+msgstr "Клієнта повідомлено про нову дату доставки."
+
+msgid "Could not email the customer about the new delivery date."
+msgstr "Не вдалося надіслати клієнту лист про нову дату доставки."
+
+msgid "Delivery"
+msgstr "Доставка"
+
+msgid "Please enable JavaScript to choose the delivery date."
+msgstr "Увімкніть JavaScript, щоб обрати дату доставки."
+
+msgid "Put this widget on your checkout page (inside or next to the Checkout widget). Options, prices and texts are in Delivery calendar → Settings."
+msgstr "Розмістіть цей віджет на сторінці оформлення замовлення (всередині чи поруч із віджетом Checkout). Варіанти, ціни й тексти — у Календар доставок → Налаштування."
+
+msgid "Colours and shape"
+msgstr "Кольори й форма"
+
+msgid "Main colour"
+msgstr "Основний колір"
+
+msgid "Days with a higher price"
+msgstr "Дні з вищою ціною"
+
+msgid "Rounded corners"
+msgstr "Заокруглені кути"
+
+msgid "Font size"
+msgstr "Розмір шрифту"
+
+msgid "Spacing"
+msgstr "Відступи"
+
+msgid "The delivery method, date and time picker appears here on the checkout page."
+msgstr "Тут на сторінці оформлення з’явиться вибір способу, дати й часу доставки."
+
+msgid "Mon–Sat"
+msgstr "Пн–Сб"
+
+msgid "Sunday"
+msgstr "Неділя"
+
+msgid "Holiday"
+msgstr "Свято"
+
+msgid "%s (after midnight)"
+msgstr "%s (після півночі)"
+
+msgid "You are not allowed to do this."
+msgstr "Вам не дозволено це робити."
+
+msgid "Total"
+msgstr "Разом"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Note"
+msgstr "Примітка"
+
+msgid "orders"
+msgstr "замовлень"
+
+msgid "New link created. The old link no longer works — add the new one to your calendar."
+msgstr "Створено нове посилання. Старе більше не працює — додайте нове до свого календаря."
+
+msgid "Orders → your calendar"
+msgstr "Замовлення → ваш календар"
+
+msgid "Copy link"
+msgstr "Копіювати посилання"
+
+msgid "The current link will stop working. Continue?"
+msgstr "Поточне посилання перестане працювати. Продовжити?"
+
+msgid "Create new link"
+msgstr "Створити нове посилання"
+
+msgid "Google Calendar: Other calendars → + → From URL → paste the link."
+msgstr "Google Календар: Інші календарі → + → За URL-адресою → вставте посилання."
+
+msgid "iPhone / Mac: Calendar → File (or Settings → Accounts) → New Calendar Subscription → paste the link."
+msgstr "iPhone / Mac: Календар → Файл (або Параметри → Облікові записи) → Нова підписка на календар → вставте посилання."
+
+msgid "Outlook: Add calendar → Subscribe from web."
+msgstr "Outlook: Додати календар → Підписатися з Інтернету."
+
+msgid "The link contains customer data — do not share it. If it leaks, create a new link."
+msgstr "Посилання містить дані клієнтів — не діліться ним. Якщо воно потрапило до сторонніх, створіть нове."
+
+msgid "Google refreshes subscribed calendars on its own schedule (usually every few hours)."
+msgstr "Google оновлює підписані календарі за власним графіком (зазвичай раз на кілька годин)."
+
+msgid "2-hour window"
+msgstr "2-годинний інтервал"
+
+msgid "Night"
+msgstr "Ніч"
+
+msgid "Delivery method"
+msgstr "Спосіб доставки"
+
+msgid "Delivery date"
+msgstr "Дата доставки"
+
+msgid "Delivery time"
+msgstr "Час доставки"
+
+msgid "Please choose the delivery date."
+msgstr "Оберіть дату доставки."
+
+msgid "Sorry, this date is not available. Please choose another one."
+msgstr "На жаль, ця дата недоступна. Оберіть іншу."
+
+msgid "Please choose the delivery time."
+msgstr "Оберіть час доставки."
+
+msgid "Sorry, this time is no longer available. Please choose another one."
+msgstr "На жаль, цей час уже недоступний. Оберіть інший."
+
+msgid "Light"
+msgstr "Світлий"
+
+msgid "Dark"
+msgstr "Темний"
+
+msgid "Minimal"
+msgstr "Мінімалістичний"
+
+msgid "Soft"
+msgstr "М’який"
+
+msgid "Picker"
+msgstr "Вибір"
+
+msgid "Prices and day types"
+msgstr "Ціни й типи днів"
+
+msgid "Messages"
+msgstr "Повідомлення"
+
+msgid "Emails"
+msgstr "Листи"
+
+msgid "Texts"
+msgstr "Тексти"
+
+msgid "Language"
+msgstr "Мова"
+
+msgid "Language of the plugin (checkout, emails, settings)"
+msgstr "Мова плагіна (оформлення замовлення, листи, налаштування)"
+
+msgid "Automatic — like WordPress (%s)"
+msgstr "Автоматично — як у WordPress (%s)"
+
+msgid "By default the plugin speaks the language of your WordPress. Choose a language here only if you want a different one. Any single text can still be changed below."
+msgstr "За замовчуванням плагін говорить мовою вашого WordPress. Обирайте мову тут, лише якщо хочете іншу. Будь-який окремий текст усе одно можна змінити нижче."
+
+msgid "Change any text your customers see. Leave a field empty to keep the standard text. Keep the placeholders that start with a percent sign — they are replaced with dates, numbers and names."
+msgstr "Змініть будь-який текст, який бачать ваші клієнти. Залиште поле порожнім, щоб зберегти стандартний текст. Не видаляйте заповнювачі, що починаються зі знака відсотка, — їх замінюють дати, числа та імена."
+
+msgid "Step titles, button names and error messages of the checkout are on the \"Checkout\" tab; names of delivery options on \"Delivery options & prices\"."
+msgstr "Заголовки кроків, назви кнопок і повідомлення про помилки оформлення — на вкладці «Оформлення замовлення»; назви варіантів доставки — у «Варіанти доставки та ціни»."
+
+msgid "Standard text"
+msgstr "Стандартний текст"
+
+msgid "Your text"
+msgstr "Ваш текст"
+
+msgid "The calendar needs JavaScript."
+msgstr "Календарю потрібен JavaScript."
+
+msgid "Month"
+msgstr "Місяць"
+
+msgid "Week"
+msgstr "Тиждень"
+
+msgid "Day"
+msgstr "День"
+
+msgid "Today"
+msgstr "Сьогодні"
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Next"
+msgstr "Далі"
+
+msgid "Open order"
+msgstr "Відкрити замовлення"
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Change date / time"
+msgstr "Змінити дату / час"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Notify the customer by email?"
+msgstr "Повідомити клієнта листом?"
+
+msgid "Save and email the customer"
+msgstr "Зберегти й повідомити клієнта"
+
+msgid "Save without email"
+msgstr "Зберегти без листа"
+
+msgid "Move %1$s to %2$s?"
+msgstr "Перенести %1$s на %2$s?"
+
+msgid "Block day"
+msgstr "Заблокувати день"
+
+msgid "Unblock day"
+msgstr "Розблокувати день"
+
+msgid "Block"
+msgstr "Заблокувати"
+
+msgid "Unblock"
+msgstr "Розблокувати"
+
+msgid "Blocked"
+msgstr "Заблоковано"
+
+msgid "Closed"
+msgstr "Зачинено"
+
+msgid "Full"
+msgstr "Зайнято"
+
+msgid "Customer"
+msgstr "Клієнт"
+
+msgid "Address"
+msgstr "Адреса"
+
+msgid "Products"
+msgstr "Товари"
+
+msgid "Time"
+msgstr "Час"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Order total"
+msgstr "Сума замовлення"
+
+msgid "Nothing planned."
+msgstr "Нічого не заплановано."
+
+msgid "Something went wrong. Please reload the page."
+msgstr "Щось пішло не так. Перезавантажте сторінку."
+
+msgid "Time windows"
+msgstr "Інтервали часу"
+
+msgid "No time"
+msgstr "Без часу"
+
+msgid "Own entry"
+msgstr "Власний запис"
+
+msgid "External calendar"
+msgstr "Зовнішній календар"
+
+msgid "Tip: drag an order to another day or time."
+msgstr "Порада: перетягніть замовлення на інший день чи час."
+
+msgid "Order not found."
+msgstr "Замовлення не знайдено."
+
+msgid "Please choose a valid date and time."
+msgstr "Оберіть правильні дату й час."
+
+msgid "Modules"
+msgstr "Модулі"
+
+msgid "Customers"
+msgstr "Клієнти"
+
+msgid "More"
+msgstr "Більше"
+
+msgid "Settings sections"
+msgstr "Розділи налаштувань"
+
+msgid "Days and limits"
+msgstr "Дні й обмеження"
+
+msgid "Delivery times and prices"
+msgstr "Час і ціни доставки"
+
+msgid "Place and look"
+msgstr "Місце й вигляд"
+
+msgid "Ready"
+msgstr "Готово"
+
+msgid "Setup wizard"
+msgstr "Майстер налаштування"
+
+msgid "A few short steps and your shop takes delivery dates. Everything can be changed later in the settings; a skipped step changes nothing."
+msgstr "Кілька коротких кроків — і ваш магазин приймає дати доставки. Усе можна змінити пізніше в налаштуваннях; пропущений крок нічого не змінює."
+
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "Крок %1$d з %2$d: %3$s"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Skip this step"
+msgstr "Пропустити крок"
+
+msgid "Save and continue"
+msgstr "Зберегти й далі"
+
+msgid "On which days do you deliver?"
+msgstr "У які дні ви доставляєте?"
+
+msgid "How many days do you need to prepare an order?"
+msgstr "Скільки днів вам потрібно на підготовку замовлення?"
+
+msgid "0 = orders for today, 1 = from tomorrow, 2 = from the day after tomorrow."
+msgstr "0 = замовлення на сьогодні, 1 = із завтра, 2 = з післязавтра."
+
+msgid "How far ahead can customers book?"
+msgstr "На скільки наперед клієнти можуть бронювати?"
+
+msgid "How many deliveries can you do in one day?"
+msgstr "Скільки доставок ви встигаєте за один день?"
+
+msgid "When a day is full, customers can't choose it. 0 = no limit."
+msgstr "Коли день заповнений, клієнти не можуть його обрати. 0 = без обмежень."
+
+msgid "The customer picks a time window, e.g. 10:00–12:00."
+msgstr "Клієнт обирає інтервал часу, напр. 10:00–12:00."
+
+msgid "The customer picks an exact time, e.g. 14:15."
+msgstr "Клієнт обирає точний час, напр. 14:15."
+
+msgid "An exact time over midnight, e.g. 02:15 — for surprises at night."
+msgstr "Точний час через північ, напр. 02:15 — для нічних сюрпризів."
+
+msgid "Which kinds of delivery do you offer, and what do they cost?"
+msgstr "Які види доставки ви пропонуєте і скільки вони коштують?"
+
+msgid "The price becomes the shipping cost of the order. Lengths of time windows, steps and limits are in the settings (Delivery options & prices)."
+msgstr "Ціна стає вартістю доставки замовлення. Тривалість інтервалів, крок і обмеження — у налаштуваннях (Варіанти доставки та ціни)."
+
+msgid "Public holidays in Poland count as Sundays (price and limits)"
+msgstr "Державні свята Польщі рахуються як неділі (ціна й обмеження)"
+
+msgid "Where should the delivery box appear on the checkout?"
+msgstr "Де в оформленні має з’явитися блок доставки?"
+
+msgid "With Elementor, FunnelKit or another checkout builder the box finds its place by itself; it can also be placed exactly with a block, a widget or a shortcode."
+msgstr "З Elementor, FunnelKit чи іншим конструктором блок сам знаходить місце; його також можна точно розмістити блоком, віджетом або шорткодом."
+
+msgid "Look"
+msgstr "Вигляд"
+
+msgid "Like my theme (colours of the site)"
+msgstr "Як моя тема (кольори сайту)"
+
+msgid "Colours, corners and sizes one by one, with a live preview: Settings → Appearance."
+msgstr "Кольори, заокруглення й розміри окремо, з живим переглядом: Налаштування → Вигляд."
+
+msgid "Ready! Here is what is set up"
+msgstr "Готово! Ось що налаштовано"
+
+msgid "Last step: place a test order"
+msgstr "Останній крок: зробіть тестове замовлення"
+
+msgid "add any product to the cart and go to the checkout as a customer would. Then you'll see the order in the delivery calendar."
+msgstr "додайте будь-який товар у кошик і пройдіть оформлення як клієнт. Потім побачите замовлення в календарі доставок."
+
+msgid "Go to the settings"
+msgstr "До налаштувань"
+
+msgid "Open the shop and test"
+msgstr "Відкрити магазин і перевірити"
+
+msgid "The \"Delivery by date\" method is in a WooCommerce shipping zone"
+msgstr "Спосіб «Доставка на дату» є в зоні доставки WooCommerce"
+
+msgid "Add it in WooCommerce → Shipping"
+msgstr "Додайте його в WooCommerce → Доставка"
+
+msgid "Working days are set"
+msgstr "Робочі дні налаштовано"
+
+msgid "Choose the days"
+msgstr "Обрати дні"
+
+msgid "At least one kind of delivery with a price"
+msgstr "Щонайменше один вид доставки з ціною"
+
+msgid "Set times and prices"
+msgstr "Налаштувати час і ціни"
+
+msgid "The shop has a checkout page"
+msgstr "У магазині є сторінка оформлення"
+
+msgid "Choose it in WooCommerce → Advanced"
+msgstr "Оберіть її в WooCommerce → Додатково"
+
+msgid "A first order with a delivery date (a test order is enough)"
+msgstr "Перше замовлення з датою доставки (вистачить тестового)"
+
+msgid "Quick start: %1$d of %2$d done"
+msgstr "Швидкий старт: готово %1$d з %2$d"
+
+msgid "not done yet"
+msgstr "ще не готово"
+
+msgid "Run the setup wizard"
+msgstr "Запустити майстер налаштування"
+
+msgid "Help"
+msgstr "Допомога"
+
+msgid "On which days you deliver, how many days you need to prepare, how many deliveries fit in a day, days off."
+msgstr "У які дні ви доставляєте, скільки днів потрібно на підготовку, скільки доставок уміщається в день, вихідні."
+
+msgid "Delivery → General"
+msgstr "Доставка → Загальні"
+
+msgid "Time windows, exact times and night: hours, step, limits and three prices (Monday–Saturday, Sunday, holiday). The price becomes the shipping cost."
+msgstr "Інтервали, точний час і ніч: години, крок, обмеження й три ціни (понеділок–субота, неділя, свято). Ціна стає вартістю доставки."
+
+msgid "Delivery → Delivery options & prices"
+msgstr "Доставка → Варіанти доставки та ціни"
+
+msgid "Place on the checkout"
+msgstr "Місце в оформленні"
+
+msgid "Before or after the address, or exactly where you want with the block, the Elementor widget or the [dayslot_checkout_field] shortcode. FunnelKit and other builders are found automatically."
+msgstr "Перед адресою чи після неї або точно там, де хочете, — блоком, віджетом Elementor чи шорткодом [dayslot_checkout_field]. FunnelKit та інші конструктори знаходяться автоматично."
+
+msgid "Checkout → Checkout"
+msgstr "Оформлення замовлення → Оформлення замовлення"
+
+msgid "Colours, corners, sizes and ready-made looks, with a live preview on a phone and a computer."
+msgstr "Кольори, заокруглення, розміри й готові стилі, з живим переглядом на телефоні й комп’ютері."
+
+msgid "Checkout → Appearance"
+msgstr "Оформлення замовлення → Вигляд"
+
+msgid "Texts and language"
+msgstr "Тексти й мова"
+
+msgid "The plugin speaks the language of your WordPress. Any text customers see can be changed."
+msgstr "Плагін говорить мовою вашого WordPress. Будь-який текст, який бачать клієнти, можна змінити."
+
+msgid "More → Texts"
+msgstr "Більше → Тексти"
+
+msgid "Calendar and your phone"
+msgstr "Календар і ваш телефон"
+
+msgid "All orders in a month / week / day view; a private link puts them into Google Calendar, iPhone or Outlook."
+msgstr "Усі замовлення за місяць / тиждень / день; приватне посилання переносить їх у Google Календар, iPhone чи Outlook."
+
+msgid "Calendar → Calendar sync"
+msgstr "Календар → Синхронізація календаря"
+
+msgid "Pickup, delivery zone and km"
+msgstr "Самовивіз, зона доставки й км"
+
+msgid "Free pickup with its own hours; a zone for your city and a price per km outside it (your own Google key)."
+msgstr "Безкоштовний самовивіз зі своїми годинами; зона для вашого міста й ціна за км поза нею (ваш власний ключ Google)."
+
+msgid "Delivery → Pickup"
+msgstr "Доставка → Самовивіз"
+
+msgid "Delivery → Delivery zone"
+msgstr "Доставка → Зона доставки"
+
+msgid "Checkout and My Account in your design"
+msgstr "Оформлення і «Мій акаунт» у вашому вигляді"
+
+msgid "The whole checkout and My Account in the same look as the delivery box; customers change the date themselves."
+msgstr "Усе оформлення замовлення й «Мій акаунт» у тому ж вигляді, що й блок доставки; клієнти самі змінюють дату."
+
+msgid "Checkout → Checkout design"
+msgstr "Оформлення замовлення → Вигляд оформлення"
+
+msgid "Customers → My Account"
+msgstr "Клієнти → Мій акаунт"
+
+msgid "The delivery box does not show on the checkout."
+msgstr "Блок доставки не з’являється в оформленні."
+
+msgid "Check the Quick start list above: the \"Delivery by date\" method must be in a WooCommerce shipping zone that covers the customer's address. With a page builder, put the \"Delivery date & time\" widget or block on the checkout page. Products that don't need shipping (virtual) don't show it."
+msgstr "Перевірте список «Швидкий старт» вище: спосіб «Доставка на дату» має бути в зоні доставки WooCommerce, що охоплює адресу клієнта. З конструктором сторінок поставте віджет чи блок «Дата й час доставки» на сторінку оформлення. Товари без доставки (віртуальні) його не показують."
+
+msgid "A day can't be chosen."
+msgstr "День не можна обрати."
+
+msgid "It is a day off, too early (preparation time) or full: the daily limit or all time windows are taken. The admin calendar shows how many places are used (e.g. 2/5)."
+msgstr "Це вихідний, надто рано (час підготовки) або день заповнений: денне обмеження чи всі інтервали зайняті. Календар в адмінці показує, скільки місць зайнято (напр. 2/5)."
+
+msgid "A time shows \"full\"."
+msgstr "Час показує «зайнято»."
+
+msgid "The limit of that time window (or of the night) is reached. Change it in Delivery options & prices, field \"Max orders\"; 0 = no limit."
+msgstr "Досягнуто обмеження цього інтервалу (чи ночі). Змініть його у «Варіанти доставки та ціни», поле «Макс. замовлень»; 0 = без обмежень."
+
+msgid "The price does not change on Sunday or a holiday."
+msgstr "Ціна не змінюється в неділю чи свято."
+
+msgid "Fill in the Sunday price of each delivery kind; an empty holiday price is the same as Sunday. Polish holidays are counted automatically when chosen in General."
+msgstr "Заповніть недільну ціну кожного виду доставки; порожня святкова ціна = як у неділю. Польські свята рахуються автоматично, якщо обрати це в «Загальних»."
+
+msgid "Kilometres are not counted."
+msgstr "Кілометри не рахуються."
+
+msgid "A delivery zone must be saved (Delivery zone tab: find your city, \"Use this boundary\", Save) and a Google API key added. Without the key only the city name is checked."
+msgstr "Має бути збережена зона доставки (вкладка «Зона доставки»: знайдіть місто, «Використати цю межу», Зберегти) і доданий ключ Google API. Без ключа перевіряється лише назва міста."
+
+msgid "How do I move an order to another day?"
+msgstr "Як перенести замовлення на інший день?"
+
+msgid "In the admin calendar drag the order to another day or time, or change it on the order page. You are asked whether to e-mail the customer."
+msgstr "У календарі в адмінці перетягніть замовлення на інший день чи час або змініть його на сторінці замовлення. Вас запитають, чи надіслати клієнту лист."
+
+msgid "Can I switch off what I don't need?"
+msgstr "Чи можна вимкнути те, що мені не потрібно?"
+
+msgid "Yes: More → Modules. A switched-off module isn't loaded at all, so it doesn't slow the site down. Your settings stay and come back when you switch it on."
+msgstr "Так: Більше → Модулі. Вимкнений модуль узагалі не завантажується, тож не сповільнює сайт. Налаштування лишаються й повертаються після ввімкнення."
+
+msgid "Does it slow down my shop?"
+msgstr "Чи сповільнює це мій магазин?"
+
+msgid "No: on the home page, the catalogue and product pages the plugin loads no files and makes no database queries. On the checkout it adds about 10 KB."
+msgstr "Ні: на головній, у каталозі й на сторінках товарів плагін не завантажує файлів і не робить запитів до бази. В оформленні додає близько 10 КБ."
+
+msgid "Customers choose delivery or pickup, a date and a time at checkout; the price depends on the kind of delivery and the day. Here is what to set and where."
+msgstr "Клієнти в оформленні обирають доставку чи самовивіз, дату й час; ціна залежить від виду доставки й дня. Ось що й де налаштувати."
+
+msgid "Quick start"
+msgstr "Швидкий старт"
+
+msgid "Guide with pictures and videos"
+msgstr "Посібник із зображеннями й відео"
+
+msgid "What to set and where"
+msgstr "Що й де налаштувати"
+
+msgid "Questions"
+msgstr "Питання"
+
+msgid "January"
+msgstr "Січень"
+
+msgid "February"
+msgstr "Лютий"
+
+msgid "March"
+msgstr "Березень"
+
+msgid "April"
+msgstr "Квітень"
+
+msgid "May"
+msgstr "Травень"
+
+msgid "June"
+msgstr "Червень"
+
+msgid "July"
+msgstr "Липень"
+
+msgid "August"
+msgstr "Серпень"
+
+msgid "September"
+msgstr "Вересень"
+
+msgid "October"
+msgstr "Жовтень"
+
+msgid "November"
+msgstr "Листопад"
+
+msgid "December"
+msgstr "Грудень"
+
+msgid "%d January"
+msgstr "%d січня"
+
+msgid "%d February"
+msgstr "%d лютого"
+
+msgid "%d March"
+msgstr "%d березня"
+
+msgid "%d April"
+msgstr "%d квітня"
+
+msgid "%d May"
+msgstr "%d травня"
+
+msgid "%d June"
+msgstr "%d червня"
+
+msgid "%d July"
+msgstr "%d липня"
+
+msgid "%d August"
+msgstr "%d серпня"
+
+msgid "%d September"
+msgstr "%d вересня"
+
+msgid "%d October"
+msgstr "%d жовтня"
+
+msgid "%d November"
+msgstr "%d листопада"
+
+msgid "%d December"
+msgstr "%d грудня"
+
+msgid "Monday"
+msgstr "Понеділок"
+
+msgid "Tuesday"
+msgstr "Вівторок"
+
+msgid "Wednesday"
+msgstr "Середа"
+
+msgid "Thursday"
+msgstr "Четвер"
+
+msgid "Friday"
+msgstr "Пʼятниця"
+
+msgid "Saturday"
+msgstr "Субота"
+
+msgid "Sun"
+msgstr "Нд"
+
+msgid "Mon"
+msgstr "Пн"
+
+msgid "Tue"
+msgstr "Вт"
+
+msgid "Wed"
+msgstr "Ср"
+
+msgid "Thu"
+msgstr "Чт"
+
+msgid "Fri"
+msgstr "Пт"
+
+msgid "Sat"
+msgstr "Сб"
+
+msgid "e.g. 2-hour window"
+msgstr "напр. 2-годинне вікно"
+
+msgid "Dayslot PRO needs the free plugin \"Dayslot for WooCommerce\". Please install and activate it."
+msgstr "Dayslot PRO потребує безкоштовного плагіна «Dayslot for WooCommerce». Встановіть і активуйте його."
+
+msgid "Calendar entries"
+msgstr "Записи календаря"
+
+msgid "Please choose a valid date."
+msgstr "Оберіть правильну дату."
+
+msgid "Entry"
+msgstr "Запис"
+
+msgid "+ Add entry"
+msgstr "+ Додати запис"
+
+msgid "New calendar entry"
+msgstr "Новий запис у календарі"
+
+msgid "Edit entry"
+msgstr "Редагувати запис"
+
+msgid "Title (e.g. \"Order by phone – Anna\")"
+msgstr "Назва (напр. «Замовлення телефоном – Анна»)"
+
+msgid "To (optional)"
+msgstr "До (необов’язково)"
+
+msgid "Takes a place (counts toward the day and time-window limits)"
+msgstr "Займає місце (рахується в обмеженнях дня та інтервалу)"
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "Delete this entry?"
+msgstr "Видалити цей запис?"
+
+msgid "yes"
+msgstr "так"
+
+msgid "no"
+msgstr "ні"
+
+msgid "Pickup date"
+msgstr "Дата самовивозу"
+
+msgid "Pickup time"
+msgstr "Час самовивозу"
+
+msgid "Please choose pickup."
+msgstr "Оберіть самовивіз."
+
+msgid "Pickup address"
+msgstr "Адреса самовивозу"
+
+msgid "Customers can choose delivery or pickup"
+msgstr "Клієнти можуть обрати доставку або самовивіз"
+
+msgid "Pickup only (no delivery)"
+msgstr "Лише самовивіз (без доставки)"
+
+msgid "Pickup is free. The customer chooses an exact time."
+msgstr "Самовивіз безкоштовний. Клієнт обирає точний час."
+
+msgid "Opening hours"
+msgstr "Години роботи"
+
+msgid "every"
+msgstr "кожні"
+
+msgid "min"
+msgstr "хв"
+
+msgid "Closed for pickup on:"
+msgstr "Самовивозу немає:"
+
+msgid "Limits"
+msgstr "Обмеження"
+
+msgid "Max pickups per day"
+msgstr "Макс. самовивозів на день"
+
+msgid "Max pickups at the same time"
+msgstr "Макс. самовивозів на той самий час"
+
+msgid "0 = no limit. Pickups don't use up delivery places."
+msgstr "0 = без обмежень. Самовивіз не займає місць доставки."
+
+msgid "Button: pickup"
+msgstr "Кнопка: самовивіз"
+
+msgid "Text under the button"
+msgstr "Текст під кнопкою"
+
+msgid "Price text"
+msgstr "Текст ціни"
+
+msgid "Date title for pickup"
+msgstr "Заголовок дати для самовивозу"
+
+msgid "Time title for pickup"
+msgstr "Заголовок часу для самовивозу"
+
+msgid "We can't take delivery orders to this address online. Please contact us and we'll find a solution."
+msgstr "Ми не можемо прийняти онлайн доставку на цю адресу. Зв’яжіться з нами — знайдемо рішення."
+
+msgid "Zone"
+msgstr "Зона"
+
+msgid "mi"
+msgstr "милі"
+
+msgid "km"
+msgstr "км"
+
+msgid "Outside the zone: %1$d %2$s × %3$s"
+msgstr "Поза зоною: %1$d %2$s × %3$s"
+
+msgid "Your address is in our delivery zone (%s)."
+msgstr "Ваша адреса в нашій зоні доставки (%s)."
+
+msgid "%1$s = %2$s is added to the delivery price."
+msgstr "До ціни доставки додається %1$s = %2$s."
+
+msgid "We couldn't find this address on the map. Please check it — otherwise we'll confirm the delivery price with you."
+msgstr "Ми не знайшли цю адресу на карті. Перевірте її — інакше ми підтвердимо з вами ціну доставки."
+
+msgid "We couldn't calculate the distance automatically right now. You can place the order — we'll confirm the delivery price with you."
+msgstr "Зараз не вдалося автоматично обчислити відстань. Ви можете оформити замовлення — ми підтвердимо з вами ціну доставки."
+
+msgid "Distance could not be calculated automatically — check the delivery price manually."
+msgstr "Не вдалося автоматично обчислити відстань — перевірте ціну доставки вручну."
+
+msgid "Check the distance manually: it could not be calculated automatically for this address."
+msgstr "Перевірте відстань вручну: для цієї адреси її не вдалося обчислити автоматично."
+
+msgid "Distance outside the zone"
+msgstr "Відстань поза зоною"
+
+msgid "%1$d %2$s (%3$s %2$s by road from the zone border)"
+msgstr "%1$d %2$s (%3$s %2$s дорогою від межі зони)"
+
+msgid "Delivery zone"
+msgstr "Зона доставки"
+
+msgid "Distance"
+msgstr "Відстань"
+
+msgid "check manually"
+msgstr "перевірити вручну"
+
+msgid "Type a city name."
+msgstr "Введіть назву міста."
+
+msgid "No city boundary found. Try \"City, Country\" or draw your own zone."
+msgstr "Межу міста не знайдено. Спробуйте «Місто, Країна» або намалюйте власну зону."
+
+msgid "Address not found."
+msgstr "Адресу не знайдено."
+
+msgid "Paste the key first."
+msgstr "Спершу вставте ключ."
+
+msgid "Geocoding API: "
+msgstr "Geocoding API: "
+
+msgid "Geocoding works, but Routes API: "
+msgstr "Геокодування працює, але Routes API: "
+
+msgid "The key works: found \"%s\" and calculated a test route."
+msgstr "Ключ працює: знайдено «%s» і обчислено тестовий маршрут."
+
+msgid "City (OpenStreetMap boundary)"
+msgstr "Місто (межа OpenStreetMap)"
+
+msgid "Own zone (draw on the map)"
+msgstr "Власна зона (малювання на карті)"
+
+msgid "Radius around the shop"
+msgstr "Радіус навколо магазину"
+
+msgid "Zone name"
+msgstr "Назва зони"
+
+msgid "Extra price in this zone"
+msgstr "Доплата в цій зоні"
+
+msgid "Find boundary"
+msgstr "Знайти межу"
+
+msgid "Update boundary"
+msgstr "Оновити межу"
+
+msgid "Use this boundary"
+msgstr "Використати цю межу"
+
+msgid "Edit on the map"
+msgstr "Редагувати на карті"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Remove zone"
+msgstr "Видалити зону"
+
+msgid "+ Add zone"
+msgstr "+ Додати зону"
+
+msgid "Radius"
+msgstr "Радіус"
+
+msgid "Centre: shop address"
+msgstr "Центр: адреса магазину"
+
+msgid "Find address"
+msgstr "Знайти адресу"
+
+msgid "Click the map to add points, drag points to move them, double-click a point to delete it."
+msgstr "Клацніть по карті, щоб додати точки, перетягуйте точки, щоб їх перемістити, двічі клацніть по точці, щоб її видалити."
+
+msgid "Searching…"
+msgstr "Пошук…"
+
+msgid "%d points"
+msgstr "Точок: %d"
+
+msgid "No zones yet. Add the first one."
+msgstr "Зон ще немає. Додайте першу."
+
+msgid "Don't forget to save the changes."
+msgstr "Не забудьте зберегти зміни."
+
+msgid "Testing…"
+msgstr "Перевірка…"
+
+msgid "Remove this zone?"
+msgstr "Видалити цю зону?"
+
+msgid "No delivery zone is saved yet, so the distance surcharge is not calculated."
+msgstr "Зону доставки ще не збережено, тому доплата за відстань не обчислюється."
+
+msgid "Add a zone below (for a city: type its name, click \"Find boundary\", then \"Use this boundary\") and click \"Save Changes\"."
+msgstr "Додайте зону нижче (для міста: введіть назву, натисніть «Знайти межу», потім «Використати цю межу») і натисніть «Зберегти зміни»."
+
+msgid "Without a Google API key only the city name is checked and the distance can't be measured."
+msgstr "Без ключа Google API перевіряється лише назва міста, а відстань не можна виміряти."
+
+msgid "Where you deliver at the table price. Outside the zone the road distance from its border to the address is added: rounded up × the price per km. This works for any city or country."
+msgstr "Куди ви доставляєте за ціною з таблиці. Поза зоною додається відстань дорогою від її межі до адреси: з округленням угору × ціна за км. Працює для будь-якого міста чи країни."
+
+msgid "Distance surcharge"
+msgstr "Доплата за відстань"
+
+msgid "Check the address against the delivery zones at checkout"
+msgstr "Перевіряти адресу за зонами доставки під час оформлення"
+
+msgid "Zones"
+msgstr "Зони"
+
+msgid "Zones are checked from the top. The first zone that contains the address wins. Map data © OpenStreetMap contributors."
+msgstr "Зони перевіряються згори. Діє перша зона, що містить адресу. Дані карти © учасники OpenStreetMap."
+
+msgid "Price outside the zone"
+msgstr "Ціна поза зоною"
+
+msgid "Price per distance unit"
+msgstr "Ціна за одиницю відстані"
+
+msgid "mile"
+msgstr "миля"
+
+msgid "One way, by road, from the nearest point of the zone border. The distance is rounded up (7.2 → 8)."
+msgstr "В один бік, дорогою, від найближчої точки межі зони. Відстань округлюється вгору (7,2 → 8)."
+
+msgid "Maximum distance"
+msgstr "Максимальна відстань"
+
+msgid "Further than this, delivery can't be ordered online and the customer sees the message below. 0 = no maximum."
+msgstr "Далі доставку не можна замовити онлайн, і клієнт бачить повідомлення нижче. 0 = без максимуму."
+
+msgid "Message \"please contact us\""
+msgstr "Повідомлення «зв’яжіться з нами»"
+
+msgid "Shop address"
+msgstr "Адреса магазину"
+
+msgid "Centre of a radius zone and the start point of the calculator map."
+msgstr "Центр зони-радіуса та початкова точка карти калькулятора."
+
+msgid "Google API key"
+msgstr "Ключ Google API"
+
+msgid "Key"
+msgstr "Ключ"
+
+msgid "Check that the key works"
+msgstr "Перевірити, чи працює ключ"
+
+msgid "Used only on your server — it never appears in the pages customers see. Without a key the distance surcharge is off: addresses whose city matches a \"City\" zone get the table price, all others see the \"contact us\" message."
+msgstr "Використовується лише на вашому сервері — ніколи не з’являється на сторінках, які бачать клієнти. Без ключа доплата за відстань вимкнена: адреси, місто яких збігається із зоною «Місто», отримують ціну з таблиці, усі інші бачать повідомлення «зв’яжіться з нами»."
+
+msgid "How to get a key (about 10 minutes)"
+msgstr "Як отримати ключ (близько 10 хвилин)"
+
+msgid "Open console.cloud.google.com and sign in with a Google account."
+msgstr "Відкрийте console.cloud.google.com і увійдіть через обліковий запис Google."
+
+msgid "Create a project (top bar → Select a project → New project), e.g. \"Delivery\"."
+msgstr "Створіть проєкт (верхня панель → Вибрати проєкт → Новий проєкт), напр. «Доставка»."
+
+msgid "Billing → link a billing account (a card is required; Google gives a free monthly allowance — a small shop normally pays nothing)."
+msgstr "Оплата → прив’яжіть платіжний обліковий запис (потрібна картка; Google дає безкоштовний місячний ліміт — малий магазин зазвичай нічого не платить)."
+
+msgid "APIs & Services → Library: enable \"Geocoding API\" and \"Routes API\"."
+msgstr "API та сервіси → Бібліотека: увімкніть «Geocoding API» і «Routes API»."
+
+msgid "APIs & Services → Credentials → Create credentials → API key. Copy it."
+msgstr "API та сервіси → Облікові дані → Створити облікові дані → Ключ API. Скопіюйте його."
+
+msgid "Click the new key → Application restrictions: \"IP addresses\" → add your server's IP (ask your hosting). API restrictions: \"Restrict key\" → tick Geocoding API and Routes API. Save."
+msgstr "Натисніть новий ключ → Обмеження додатків: «IP-адреси» → додайте IP вашого сервера (запитайте хостинг). Обмеження API: «Обмежити ключ» → позначте Geocoding API та Routes API. Збережіть."
+
+msgid "Billing → Budgets & alerts: set a small monthly budget (e.g. 10) with email alerts."
+msgstr "Оплата → Бюджети та сповіщення: встановіть невеликий місячний бюджет (напр. 10) зі сповіщеннями на email."
+
+msgid "Paste the key here, click \"Check that the key works\" and save."
+msgstr "Вставте ключ сюди, натисніть «Перевірити, чи працює ключ» і збережіть."
+
+msgid "Your server IP (as seen by this site): %s"
+msgstr "IP вашого сервера (як його бачить цей сайт): %s"
+
+msgid "Protection against abuse"
+msgstr "Захист від зловживань"
+
+msgid "new addresses per hour from one visitor (IP). Known addresses come from the cache and don't count."
+msgstr "нових адрес на годину від одного відвідувача (IP). Відомі адреси беруться з кешу й не рахуються."
+
+msgid "Rules"
+msgstr "Правила"
+
+msgid "Cut-off times"
+msgstr "Час прийому замовлень"
+
+msgid "Same-day orders until"
+msgstr "Замовлення на сьогодні до"
+
+msgid "After this time today can't be chosen. Needs \"Preparation time\" = 0 in General. Empty = no cut-off."
+msgstr "Після цього часу сьогоднішній день обрати не можна. Потрібно «Час підготовки» = 0 у Загальних. Порожнє = без обмеження."
+
+msgid "Next-day orders until"
+msgstr "Замовлення на завтра до"
+
+msgid "After this time tomorrow can't be chosen. Example: 18:00."
+msgstr "Після цього часу завтрашній день обрати не можна. Приклад: 18:00."
+
+msgid "Extra preparation time by category"
+msgstr "Додатковий час підготовки за категорією"
+
+msgid "For products that take longer — e.g. balloon arches need 3 days. The longest time in the cart wins."
+msgstr "Для товарів, що потребують більше часу, — напр. арки з кульок потребують 3 дні. Діє найдовший час у кошику."
+
+msgid "Category"
+msgstr "Категорія"
+
+msgid "Earliest date (days from today)"
+msgstr "Найраніша дата (днів від сьогодні)"
+
+msgid "Categories without a date"
+msgstr "Категорії без дати"
+
+msgid "If every product in the cart is in these categories (gift cards, shipped items…), the date field is hidden."
+msgstr "Якщо всі товари в кошику з цих категорій (подарункові сертифікати, товари з відправкою…), поле дати приховується."
+
+msgid "Customers can choose free pickup with an exact time."
+msgstr "Клієнти можуть обрати безкоштовний самовивіз на точний час."
+
+msgid "Delivery zones and distance surcharge"
+msgstr "Зони доставки та доплата за відстань"
+
+msgid "Zone (city / polygon / radius) and price per km outside it (Google API key)."
+msgstr "Зона (місто / полігон / радіус) і ціна за км поза нею (ключ Google API)."
+
+msgid "Delivery cost calculator"
+msgstr "Калькулятор вартості доставки"
+
+msgid "Admin page: address → price, route on a map, text for the customer."
+msgstr "Сторінка адміністратора: адреса → ціна, маршрут на карті, текст для клієнта."
+
+msgid "Own calendar entries"
+msgstr "Власні записи в календарі"
+
+msgid "Orders by phone / Instagram and personal things in the calendar; can take a place."
+msgstr "Замовлення телефоном / з Instagram і особисті справи в календарі; можуть займати місце."
+
+msgid "Extra checkout fields"
+msgstr "Додаткові поля в оформленні"
+
+msgid "Field builder: text, list, checkbox, phone, time, photo upload, prices and conditions."
+msgstr "Конструктор полів: текст, список, прапорець, телефон, час, завантаження фото, ціни та умови."
+
+msgid "Ordering rules"
+msgstr "Правила замовлень"
+
+msgid "Cut-off times, extra preparation days per category, categories without a date."
+msgstr "Час прийому замовлень, додаткові дні підготовки за категорією, категорії без дати."
+
+msgid "Rescheduling in My Account"
+msgstr "Перенесення в Моєму акаунті"
+
+msgid "Customers change the date of their order themselves."
+msgstr "Клієнти самі змінюють дату свого замовлення."
+
+msgid "Reminders and daily plan"
+msgstr "Нагадування та план дня"
+
+msgid "Reminder emails to customers and the plan of the day for you."
+msgstr "Листи-нагадування клієнтам і план дня для вас."
+
+msgid "Orders filter"
+msgstr "Фільтр замовлень"
+
+msgid "Filter the orders list by delivery date."
+msgstr "Фільтрувати список замовлень за датою доставки."
+
+msgid "Availability widget"
+msgstr "Віджет доступності"
+
+msgid "[dayslot_availability] shortcode and a calendar on product pages."
+msgstr "Шорткод [dayslot_availability] і календар на сторінках товарів."
+
+msgid "Import of external calendars"
+msgstr "Імпорт зовнішніх календарів"
+
+msgid "Busy days from Google / Apple calendars."
+msgstr "Зайняті дні з календарів Google / Apple."
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Needs: %s."
+msgstr "Потрібно: %s."
+
+msgid "Details"
+msgstr "Деталі"
+
+msgid "Long text"
+msgstr "Довгий текст"
+
+msgid "Number"
+msgstr "Число"
+
+msgid "Choice from a list"
+msgstr "Вибір зі списку"
+
+msgid "Checkbox"
+msgstr "Прапорець"
+
+msgid "Photo upload"
+msgstr "Завантаження фото"
+
+msgid "Uploading…"
+msgstr "Завантаження…"
+
+msgid "The photo is too big."
+msgstr "Фото завелике."
+
+msgid "(optional)"
+msgstr "(необов’язково)"
+
+msgid "Please upload the photo for \"%s\" again."
+msgstr "Завантажте ще раз фото для «%s»."
+
+msgid "Please fill in: %s"
+msgstr "Заповніть: %s"
+
+msgid "Please reload the page and try again."
+msgstr "Перезавантажте сторінку та спробуйте ще раз."
+
+msgid "Too many uploads. Please try again later."
+msgstr "Забагато завантажень. Спробуйте пізніше."
+
+msgid "Upload failed."
+msgstr "Не вдалося завантажити."
+
+msgid "Only photos (JPG, PNG, WebP, GIF) can be uploaded."
+msgstr "Можна завантажувати лише фото (JPG, PNG, WebP, GIF)."
+
+msgid "Extra fields"
+msgstr "Додаткові поля"
+
+msgid "Label"
+msgstr "Підпис"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Show at step"
+msgstr "Показати на кроці"
+
+msgid "1 – after the method"
+msgstr "1 – після способу"
+
+msgid "2 – after the date"
+msgstr "2 – після дати"
+
+msgid "3 – after the time"
+msgstr "3 – після часу"
+
+msgid "4 – \"Details\" at the end"
+msgstr "4 – «Деталі» в кінці"
+
+msgid "Hint under the field"
+msgstr "Підказка під полем"
+
+msgid "List options — one per line, optional price after \"|\" (e.g. \"Upper floor without lift | 20\")"
+msgstr "Варіанти списку — по одному в рядку, необов’язкова ціна після «|» (напр. «Верхній поверх без ліфта | 20»)"
+
+msgid "Price and conditions"
+msgstr "Ціна та умови"
+
+msgid "Adds a price (%s) when filled / ticked"
+msgstr "Додає ціну (%s), коли заповнено / позначено"
+
+msgid "Show for"
+msgstr "Показувати для"
+
+msgid "Delivery and pickup"
+msgstr "Доставка й самовивіз"
+
+msgid "Delivery only"
+msgstr "Лише доставка"
+
+msgid "Pickup only"
+msgstr "Лише самовивіз"
+
+msgid "Only for product categories"
+msgstr "Лише для категорій товарів"
+
+msgid "Only for delivery options"
+msgstr "Лише для варіантів доставки"
+
+msgid "Nothing selected = no condition. Hold Ctrl / Cmd to select several."
+msgstr "Нічого не обрано = без умови. Утримуйте Ctrl / Cmd, щоб обрати кілька."
+
+msgid "Required"
+msgstr "Обов’язкове"
+
+msgid "Extra questions in the delivery box at checkout. The order here is the order on the checkout: drag a row by ⋮⋮ or use ↑ ↓. \"Show at step\" decides where a field appears (after the method, the date, the time, or in \"Details\" at the end). Click \"Save Changes\" afterwards."
+msgstr "Додаткові питання в блоці доставки під час оформлення. Порядок тут = порядок в оформленні: перетягніть рядок за ⋮⋮ або використовуйте ↑ ↓. «Показати на кроці» визначає, де з’явиться поле (після способу, дати, часу чи в «Деталі» в кінці). Потім натисніть «Зберегти зміни»."
+
+msgid "+ Add field"
+msgstr "+ Додати поле"
+
+msgid "Add example fields"
+msgstr "Додати приклади полів"
+
+msgid "Title of step 4"
+msgstr "Заголовок кроку 4"
+
+msgid "Maximum photo size"
+msgstr "Максимальний розмір фото"
+
+msgid "Only images (JPG, PNG, WebP, GIF) are accepted; the file is checked and renamed, and the folder can't run scripts."
+msgstr "Приймаються лише зображення (JPG, PNG, WebP, GIF); файл перевіряється й перейменовується, а папка не може запускати скрипти."
+
+msgid "Cost calculator"
+msgstr "Калькулятор вартості"
+
+msgid "Calculating…"
+msgstr "Обчислення…"
+
+msgid "Copied — paste it into Messenger, Instagram or SMS."
+msgstr "Скопійовано — вставте в Messenger, Instagram чи SMS."
+
+msgid "Added to the calendar."
+msgstr "Додано до календаря."
+
+msgid "Open the calendar"
+msgstr "Відкрити календар"
+
+msgid "Zone border"
+msgstr "Межа зони"
+
+msgid "Set up your delivery zone first:"
+msgstr "Спершу налаштуйте зону доставки:"
+
+msgid "Settings → Delivery zone"
+msgstr "Налаштування → Зона доставки"
+
+msgid "Delivery address"
+msgstr "Адреса доставки"
+
+msgid "Delivery option and time"
+msgstr "Варіант і час доставки"
+
+msgid "Customer (for the calendar, optional)"
+msgstr "Клієнт (для календаря, необов’язково)"
+
+msgid "Phone (optional)"
+msgstr "Телефон (необов’язково)"
+
+msgid "Calculate"
+msgstr "Обчислити"
+
+msgid "Final price (you can change it)"
+msgstr "Остаточна ціна (можна змінити)"
+
+msgid "Text for the customer"
+msgstr "Текст для клієнта"
+
+msgid "Copy price for the customer"
+msgstr "Копіювати ціну для клієнта"
+
+msgid "Add to calendar"
+msgstr "Додати до календаря"
+
+msgid "Recent calculations"
+msgstr "Останні обчислення"
+
+msgid "Use"
+msgstr "Використати"
+
+msgid "Nothing yet."
+msgstr "Поки нічого."
+
+msgid "Text template for customers:"
+msgstr "Шаблон тексту для клієнтів:"
+
+msgid "Please fill in the address, date and time."
+msgstr "Заповніть адресу, дату й час."
+
+msgid "Inside the delivery zone"
+msgstr "У зоні доставки"
+
+msgid "Outside the delivery zone"
+msgstr "Поза зоною доставки"
+
+msgid "Too far for online orders"
+msgstr "Задалеко для онлайн-замовлень"
+
+msgid "Not in a zone (no Google key — only city names are checked)"
+msgstr "Не в зоні (немає ключа Google — перевіряються лише назви міст)"
+
+msgid "Could not calculate — check the address"
+msgstr "Не вдалося обчислити — перевірте адресу"
+
+msgid "Not enough address details"
+msgstr "Недостатньо даних адреси"
+
+msgid "No delivery zone saved yet — the distance is not calculated. Open Settings → Delivery zone, find your city boundary, click \"Use this boundary\" and save."
+msgstr "Зону доставки ще не збережено — відстань не обчислюється. Відкрийте Налаштування → Зона доставки, знайдіть межу свого міста, натисніть «Використати цю межу» і збережіть."
+
+msgid "Calculator: text for customers"
+msgstr "Калькулятор: текст для клієнтів"
+
+msgid "Placeholders: {date} {time} {address} {total} {breakdown}"
+msgstr "Заповнювачі: {date} {time} {address} {total} {breakdown}"
+
+msgid "Any delivery date"
+msgstr "Будь-яка дата доставки"
+
+msgid "Delivery today"
+msgstr "Доставка сьогодні"
+
+msgid "Delivery tomorrow"
+msgstr "Доставка завтра"
+
+msgid "Delivery in the next 7 days"
+msgstr "Доставка в найближчі 7 днів"
+
+msgid "All upcoming deliveries"
+msgstr "Усі майбутні доставки"
+
+msgid "Delivery on…"
+msgstr "Доставка на…"
+
+msgid "See you soon!"
+msgstr "До зустрічі!"
+
+msgid "Your delivery is coming"
+msgstr "Ваша доставка вже скоро"
+
+msgid "[%1$s] Reminder about order #%2$s"
+msgstr "[%1$s] Нагадування про замовлення №%2$s"
+
+msgid "A quick reminder about picking up your order:"
+msgstr "Коротке нагадування про самовивіз вашого замовлення:"
+
+msgid "A quick reminder about the delivery of your order:"
+msgstr "Коротке нагадування про доставку вашого замовлення:"
+
+msgid "If anything has changed, just reply to this email."
+msgstr "Якщо щось змінилося, просто дайте відповідь на цей лист."
+
+msgid "Delivery reminder sent to the customer."
+msgstr "Нагадування про доставку надіслано клієнту."
+
+msgid "Plan for %1$s — %2$d orders"
+msgstr "План на %1$s — замовлень: %2$d"
+
+msgid "No deliveries or pickups today."
+msgstr "Сьогодні немає доставок і самовивозів."
+
+msgid "Busy"
+msgstr "Зайнято"
+
+msgid "Your calendar → busy days on the website"
+msgstr "Ваш календар → зайняті дні на сайті"
+
+msgid "Calendars synced."
+msgstr "Календарі синхронізовано."
+
+msgid "Paste iCal links of calendars where you note orders taken by phone, Instagram etc. One per line."
+msgstr "Вставте iCal-посилання календарів, де ви записуєте замовлення з телефону, Instagram тощо. По одному в рядку."
+
+msgid "Google Calendar: calendar settings → Integrate calendar → Secret address in iCal format."
+msgstr "Google Календар: налаштування календаря → Інтегрувати календар → Секретна адреса у форматі iCal."
+
+msgid "Tip: you can also add entries directly in the plugin calendar (\"+ Add entry\")."
+msgstr "Порада: записи також можна додавати прямо в календарі плагіна («+ Додати запис»)."
+
+msgid "Each event counts as one order toward the daily limit"
+msgstr "Кожна подія рахується як одне замовлення в денному обмеженні"
+
+msgid "Any event blocks the whole day"
+msgstr "Будь-яка подія блокує весь день"
+
+msgid "Last sync: %1$s — %2$d of %3$d calendars OK."
+msgstr "Остання синхронізація: %1$s — %2$d з %3$d календарів OK."
+
+msgid "Sync now"
+msgstr "Синхронізувати зараз"
+
+msgid "The website checks your calendar every 30 minutes. Repeating events: only the first occurrence is used."
+msgstr "Сайт перевіряє ваш календар кожні 30 хвилин. Повторювані події: використовується лише перша."
+
+msgid "This order can no longer be rescheduled online."
+msgstr "Це замовлення більше не можна перенести онлайн."
+
+msgid "It's too close to the delivery date to change it online — please contact us."
+msgstr "До дати доставки залишилось замало часу, щоб змінити її онлайн — зв’яжіться з нами."
+
+msgid "The date of this order has already been changed — please contact us for further changes."
+msgstr "Дату цього замовлення вже змінювали — для інших змін зв’яжіться з нами."
+
+msgid "Your delivery date has been changed."
+msgstr "Дату вашої доставки змінено."
+
+msgid "Change delivery date"
+msgstr "Змінити дату доставки"
+
+msgid "Save new date"
+msgstr "Зберегти нову дату"
+
+msgid "Customer changed the delivery date: %1$s → %2$s"
+msgstr "Клієнт змінив дату доставки: %1$s → %2$s"
+
+msgid "Order #%s: delivery date changed by the customer"
+msgstr "Замовлення №%s: клієнт змінив дату доставки"
+
+msgid "Open the order"
+msgstr "Відкрити замовлення"
+
+msgid "Changing the date in My Account"
+msgstr "Зміна дати в Моєму акаунті"
+
+msgid "Rescheduling"
+msgstr "Перенесення"
+
+msgid "Customers can change the date of their order"
+msgstr "Клієнти можуть змінювати дату свого замовлення"
+
+msgid "Email me when a customer changes a date"
+msgstr "Надсилати мені лист, коли клієнт змінює дату"
+
+msgid "Allowed until"
+msgstr "Дозволено до"
+
+msgid "days before the delivery date"
+msgstr "днів до дати доставки"
+
+msgid "Maximum changes per order"
+msgstr "Максимум змін на замовлення"
+
+msgid "0 = unlimited"
+msgstr "0 = без обмежень"
+
+msgid "For orders with status"
+msgstr "Для замовлень зі статусом"
+
+msgid "The delivery price is not recalculated when a customer changes the date (e.g. weekday → Sunday)."
+msgstr "Ціна доставки не перераховується, коли клієнт змінює дату (напр. будній день → неділя)."
+
+msgid "Reminder to customers"
+msgstr "Нагадування клієнтам"
+
+msgid "Send a reminder"
+msgstr "Надсилати нагадування"
+
+msgid "days before, at"
+msgstr "днів до, о"
+
+msgid "Daily plan for you"
+msgstr "План дня для вас"
+
+msgid "Email the list of today's deliveries and pickups at"
+msgstr "Надсилати список сьогоднішніх доставок і самовивозів о"
+
+msgid "Several addresses separated by commas (e.g. you and your driver). Empty = site admin email."
+msgstr "Кілька адрес через кому (напр. ви та ваш водій). Порожнє = email адміністратора сайту."
+
+msgid "Emails are sent by WordPress cron, which runs when someone visits the site. On low-traffic sites they may arrive a little later."
+msgstr "Листи надсилає cron WordPress, який запускається, коли хтось відвідує сайт. На сайтах з малою відвідуваністю вони можуть приходити трохи пізніше."
+
+msgid "Available dates"
+msgstr "Вільні дати"
+
+msgid "Calendar widget"
+msgstr "Віджет календаря"
+
+msgid "Product pages"
+msgstr "Сторінки товарів"
+
+msgid "Show available dates under the \"Add to cart\" button"
+msgstr "Показувати вільні дати під кнопкою «Додати в кошик»"
+
+msgid "Title"
+msgstr "Заголовок"
+
+msgid "On any page"
+msgstr "На будь-якій сторінці"
+
+msgid "Paste this shortcode into any page or Elementor \"Shortcode\" widget. For pickup: [dayslot_availability mode=\"pickup\"]."
+msgstr "Вставте цей шорткод на будь-яку сторінку або у віджет Elementor «Shortcode». Для самовивозу: [dayslot_availability mode=\"pickup\"]."
+
+msgid "My Account and reminders"
+msgstr "Мій акаунт і нагадування"
+
+msgid "Checkout page and style"
+msgstr "Сторінка оформлення та вигляд оформлення"
+
+msgid "The whole checkout in the look of the delivery box; a ready checkout page with one click."
+msgstr "Усе оформлення замовлення у вигляді блоку доставки; готова сторінка оформлення одним кліком."
+
+msgid "Checkout design"
+msgstr "Вигляд оформлення"
+
+msgid "The checkout page is created. It is not used yet: click \"Use as the shop's checkout\" when you are ready."
+msgstr "Сторінку оформлення створено. Вона ще не використовується: натисніть «Використати як оформлення магазину», коли будете готові."
+
+msgid "The checkout page is created and is now the shop's checkout."
+msgstr "Сторінку оформлення створено, і тепер це оформлення магазину."
+
+msgid "This page is now the shop's checkout."
+msgstr "Тепер ця сторінка — оформлення магазину."
+
+msgid "The previous checkout page is back."
+msgstr "Попередню сторінку оформлення повернено."
+
+msgid "Make the whole checkout look as neat as the delivery box: fields, order summary, payment and the order button. Payment methods, coupons and taxes stay WooCommerce's own, so every payment plugin keeps working."
+msgstr "Усе оформлення замовлення таке ж акуратне, як блок доставки: поля, підсумок, оплата й кнопка замовлення. Способи оплати, купони й податки лишаються від WooCommerce, тож кожен платіжний плагін далі працює."
+
+msgid "Style the whole checkout"
+msgstr "Оформити весь чекаут"
+
+msgid "Works with the WooCommerce checkout (classic and block) and with checkout builders such as FunnelKit, CartFlows, Fluid Checkout and Elementor. Off = the checkout looks as your theme or builder draws it."
+msgstr "Працює з оформленням WooCommerce (класичним і блоковим) та з конструкторами, як-от FunnelKit, CartFlows, Fluid Checkout і Elementor. Вимкнено = чекаут виглядає так, як його малює тема чи конструктор."
+
+msgid "Empty = the same as the delivery box (Appearance tab)."
+msgstr "Порожньо = як у блоці доставки (вкладка «Вигляд»)."
+
+msgid "Order button"
+msgstr "Кнопка замовлення"
+
+msgid "Text on the order button"
+msgstr "Текст на кнопці замовлення"
+
+msgid "Text and labels"
+msgstr "Текст і підписи"
+
+msgid "Borders of fields and boxes"
+msgstr "Рамки полів і блоків"
+
+msgid "Field background"
+msgstr "Фон полів"
+
+msgid "Background of the order summary and payment"
+msgstr "Фон підсумку замовлення й оплати"
+
+msgid "Rounded corners of fields (px)"
+msgstr "Заокруглення полів (px)"
+
+msgid "as in the delivery box"
+msgstr "як у блоці доставки"
+
+msgid "Rounded corners of boxes (px)"
+msgstr "Заокруглення блоків (px)"
+
+msgid "Rounded corners of the order button (px)"
+msgstr "Заокруглення кнопки замовлення (px)"
+
+msgid "Text size in fields (px)"
+msgstr "Розмір тексту в полях (px)"
+
+msgid "Text size of the order button (px)"
+msgstr "Розмір тексту кнопки замовлення (px)"
+
+msgid "Height of the order button (px)"
+msgstr "Висота кнопки замовлення (px)"
+
+msgid "Ready checkout page"
+msgstr "Готова сторінка оформлення"
+
+msgid "Page"
+msgstr "Сторінка"
+
+msgid "Page: %s"
+msgstr "Сторінка: %s"
+
+msgid "this is the shop's checkout now"
+msgstr "тепер це оформлення магазину"
+
+msgid "not used yet"
+msgstr "ще не використовується"
+
+msgid "Use as the shop's checkout"
+msgstr "Використати як оформлення магазину"
+
+msgid "Go back to the previous checkout page"
+msgstr "Повернути попередню сторінку оформлення"
+
+msgid "Use it as the shop's checkout right away"
+msgstr "Одразу використати як оформлення магазину"
+
+msgid "Create the checkout page"
+msgstr "Створити сторінку оформлення"
+
+msgid "A page with the WooCommerce checkout and the delivery box in the right place. If FunnelKit or CartFlows replaces your checkout, they keep showing their own page — the design above still applies to it."
+msgstr "Сторінка з оформленням WooCommerce і блоком доставки в правильному місці. Якщо FunnelKit або CartFlows замінюють ваш чекаут, вони й далі показують свою сторінку — вигляд вище все одно до неї застосовується."
+
+msgid "Layout of this page"
+msgstr "Макет цієї сторінки"
+
+msgid "Two columns on computers: the form on the left, the order summary and payment on the right"
+msgstr "Дві колонки на комп’ютері: форма ліворуч, підсумок і оплата праворуч"
+
+msgid "One column everywhere"
+msgstr "Одна колонка всюди"
+
+msgid "The order summary stays in view while scrolling (two columns)"
+msgstr "Підсумок замовлення лишається видимим під час прокручування (дві колонки)"
+
+msgid "On phones it is always one column."
+msgstr "На телефонах завжди одна колонка."
+
+msgid "My Account"
+msgstr "Мій акаунт"
+
+msgid "The next delivery on the dashboard, delivery dates in the orders, and optionally the whole My Account in your design."
+msgstr "Найближча доставка на головній, дати доставки в замовленнях і за бажанням увесь «Мій акаунт» у вашому вигляді."
+
+msgid "Log in"
+msgstr "Увійти"
+
+msgid "Create an account"
+msgstr "Створити акаунт"
+
+msgid "Your next pickup"
+msgstr "Ваш найближчий самовивіз"
+
+msgid "Your next delivery"
+msgstr "Ваша найближча доставка"
+
+msgid "Change the date"
+msgstr "Змінити дату"
+
+msgid "Order #%s"
+msgstr "Замовлення №%s"
+
+msgid "Quick links"
+msgstr "Швидкі посилання"
+
+msgid "Order again"
+msgstr "Замовити ще раз"
+
+msgid "Log in without a password"
+msgstr "Увійти без пароля"
+
+msgid "We'll e-mail you a link. Click it and you are logged in — it works once, for 15 minutes."
+msgstr "Ми надішлемо вам посилання на email. Натисніть його — і ви увійшли. Діє один раз, 15 хвилин."
+
+msgid "E-mail address"
+msgstr "Адреса email"
+
+msgid "Send me a login link"
+msgstr "Надіслати посилання для входу"
+
+msgid "Your login link — %s"
+msgstr "Ваше посилання для входу — %s"
+
+msgid "Click the button to log in. The link works once, for 15 minutes."
+msgstr "Натисніть кнопку, щоб увійти. Посилання діє один раз, 15 хвилин."
+
+msgid "If you didn't ask for it, just ignore this e-mail."
+msgstr "Якщо ви цього не просили, просто проігноруйте цей лист."
+
+msgid "If an account with this e-mail exists, we have sent a login link to it."
+msgstr "Якщо акаунт із цим email існує, ми надіслали на нього посилання для входу."
+
+msgid "This login link has expired or was already used. Ask for a new one."
+msgstr "Це посилання для входу прострочене або вже використане. Попросіть нове."
+
+msgid "My Account in the same design as the delivery box and the checkout (colours and corners from the Appearance and Checkout design tabs). The next delivery, the delivery column and the \"Change the date\" buttons are always shown."
+msgstr "«Мій акаунт» у тому ж вигляді, що й блок доставки та оформлення (кольори й заокруглення з вкладок «Вигляд» і «Вигляд оформлення»). Найближча доставка, колонка доставки й кнопки «Змінити дату» показуються завжди."
+
+msgid "Design"
+msgstr "Вигляд"
+
+msgid "Style My Account"
+msgstr "Оформити «Мій акаунт»"
+
+msgid "Login and registration as tabs on a card, a menu with icons, orders as cards, product photos on the order page, neat forms."
+msgstr "Вхід і реєстрація вкладками на картці, меню з іконками, замовлення картками, фото товарів на сторінці замовлення, акуратні форми."
+
+msgid "Menu on phones"
+msgstr "Меню на телефонах"
+
+msgid "Tabs at the top (scroll sideways)"
+msgstr "Вкладки зверху (гортаються вбік)"
+
+msgid "Bar at the bottom of the screen"
+msgstr "Панель унизу екрана"
+
+msgid "Login by e-mail link"
+msgstr "Вхід за посиланням з email"
+
+msgid "Customers can log in with a link sent to their e-mail, without a password"
+msgstr "Клієнти можуть увійти за посиланням, надісланим на email, без пароля"
+
+msgid "The link works once, for 15 minutes. Not for shop staff (they log in with a password). At most 5 requests per hour from one visitor."
+msgstr "Посилання діє один раз, 15 хвилин. Не для персоналу магазину (вони входять з паролем). Не більше 5 запитів на годину від одного відвідувача."
+
+msgid "Menu items"
+msgstr "Пункти меню"
+
+msgid "Untick to hide an item, type a new name to rename it. Empty name = the standard one."
+msgstr "Зніміть позначку, щоб приховати пункт; введіть нову назву, щоб перейменувати. Порожньо = стандартна назва."
+
+msgid "Show"
+msgstr "Показувати"
+
+msgid "Standard name"
+msgstr "Стандартна назва"
+
+msgid "Your name"
+msgstr "Ваша назва"
+
+msgid "hours before the delivery starts"
+msgstr "годин до початку доставки"
+
+msgid "24 = until the same time the day before: a delivery tomorrow at 10:00 can be changed until 10:00 today."
+msgstr "24 = до тієї ж години напередодні: доставку завтра о 10:00 можна змінити до сьогодні 10:00."
+
+msgid "The customer can pick only free dates and times — the same limits as at checkout."
+msgstr "Клієнт може обрати лише вільні дати й час — ті самі обмеження, що й при оформленні."
+
+msgid "Product photos"
+msgstr "Фото товарів"
+
+msgid "Show photos of the ordered products"
+msgstr "Показувати фото замовлених товарів"
+
+msgid "On the order page in My Account, on the thank-you page and in the e-mails to the customer."
+msgstr "На сторінці замовлення в «Моєму акаунті», на сторінці подяки та в листах клієнту."
+
+msgid "Delivery zone and km"
+msgstr "Зона доставки й км"
+
+msgid "Customers can also pick up the order themselves (free)"
+msgstr "Клієнти також можуть забрати замовлення самі (безкоштовно)"
+
+msgid "Customers see it on the pickup button and in their e-mail."
+msgstr "Клієнти бачать її на кнопці самовивозу й у листі."
+
+msgid "Days off, step, limits and texts of pickup: Settings → Pickup."
+msgstr "Вихідні, крок, обмеження й тексти самовивозу: Налаштування → Самовивіз."
+
+msgid "Inside your zone (e.g. your city) the delivery costs the table price. Outside, the road distance is added: km × price per km. Too far away, customers see \"please contact us\"."
+msgstr "У вашій зоні (напр. вашому місті) доставка коштує ціну з таблиці. Поза нею додається відстань дорогою: км × ціна за км. Задалеко — клієнти бачать «зв’яжіться з нами»."
+
+msgid "Saved zones: %s"
+msgstr "Збережені зони: %s"
+
+msgid "No zone yet."
+msgstr "Зони ще немає."
+
+msgid "Set the zone on the map"
+msgstr "Задати зону на карті"
+
+msgid "Price per km outside the zone (%s)"
+msgstr "Ціна за км поза зоною (%s)"
+
+msgid "Further than this, delivery can't be ordered online. 0 = no maximum."
+msgstr "Далі доставку не можна замовити онлайн. 0 = без максимуму."
+
+msgid "Needed to measure km. Without it only the city name is checked. A step-by-step guide and a \"Check the key\" button are in Settings → Delivery zone."
+msgstr "Потрібен, щоб рахувати км. Без нього перевіряється лише назва міста. Покрокова інструкція й кнопка «Перевірити ключ» — у Налаштування → Зона доставки."
+
+msgid "Style the whole checkout in the same design (fields, summary, payment, order button)"
+msgstr "Оформити весь чекаут у тому ж вигляді (поля, підсумок, оплата, кнопка замовлення)"
+
+msgid "Style My Account in the same design (login, orders as cards, menu with icons)"
+msgstr "Оформити «Мій акаунт» у тому ж вигляді (вхід, замовлення картками, меню з іконками)"
+
+msgid "Pickup address is filled in"
+msgstr "Адресу самовивозу заповнено"
+
+msgid "Fill in the address"
+msgstr "Заповнити адресу"
+
+msgid "A delivery zone is saved (otherwise km are not counted)"
+msgstr "Зону доставки збережено (інакше км не рахуються)"
+
+msgid "Google API key for measuring km"
+msgstr "Ключ Google API для підрахунку км"
+
+msgid "Add the key"
+msgstr "Додати ключ"
+
+msgid "e.g. 1 Main Street, City"
+msgstr "напр. вул. Головна, 1, Місто"
+
+msgid "City, e.g. Berlin"
+msgstr "Місто, напр. Київ"
+
+msgid "e.g. 1 Main Street, 00-000 City, Country"
+msgstr "напр. вул. Головна, 1, 00000 Місто, Країна"
+
+msgid "The photo is too big (max %d MB). Please choose a smaller one."
+msgstr "Фото завелике (макс. %d МБ). Оберіть менше."
+
+msgid "Choose photo"
+msgstr "Обрати фото"
+
+msgid "Change photo"
+msgstr "Змінити фото"
+
+msgid "Occasion"
+msgstr "Привід"
+
+msgid "Birthday\nWedding\nBaby shower\nChristening\nOther"
+msgstr "День народження\nВесілля\nБебі-шауер\nХрестини\nІнше"
+
+msgid "Text on the balloons"
+msgstr "Напис на кульках"
+
+msgid "E.g. \"Happy birthday, Anna!\""
+msgstr "Напр. «З днем народження, Аню!»"
+
+msgid "E.g. pink, gold, white"
+msgstr "Напр. рожевий, золотий, білий"
+
+msgid "Contact on site (name and phone)"
+msgstr "Контакт на місці (імʼя і телефон)"
+
+msgid "Who will receive the delivery?"
+msgstr "Хто прийме доставку?"
+
+msgid "Floor / lift"
+msgstr "Поверх / ліфт"
+
+msgid "Ground floor or lift | 0\nUpper floor without lift | 20"
+msgstr "Перший поверх або ліфт | 0\nПоверх без ліфта | 20"
+
+msgid "When does the party start?"
+msgstr "О котрій починається свято?"
+
+msgid "Decoration example (photo)"
+msgstr "Приклад декору (фото)"
+
+msgid "Have an inspiration? Add a photo."
+msgstr "Маєте натхнення? Додайте фото."
+
+msgid "Hello! Delivery on {date}, {time} to: {address}.\nDelivery cost: {total} ({breakdown}).\nKind regards!"
+msgstr "Вітаємо! Доставка {date}, {time} за адресою: {address}.\nВартість доставки: {total} ({breakdown}).\nЗ повагою!"
+
+msgid "Settings, delivery zones and the delivery dates of your orders were moved from \"Delivery & Event Date Calendar\". The old plugin is switched off and can be deleted."
+msgstr "Налаштування, зони доставки та дати доставки ваших замовлень перенесено з «Delivery & Event Date Calendar». Старий плагін вимкнено, його можна видалити."
+
+msgid "Plugins"
+msgstr "Плагіни"
+
+msgid "OK, hide this"
+msgstr "OK, сховати"
+
+msgid "Candy pink"
+msgstr "Цукерковий рожевий"
+
+msgid "Special date"
+msgstr "Особлива дата"
+
+msgid "Special dates"
+msgstr "Особливі дати"
+
+msgid "Busy days like Valentine's Day or Mother's Day: an extra delivery price and your own limit of deliveries for that day. Customers see the day marked in the calendar and the price with the extra."
+msgstr "Гарячі дні, як День закоханих чи День матері: доплата за доставку та власний ліміт доставок на цей день. Клієнти бачать день позначеним у календарі та ціну з доплатою."
+
+msgid "Every year"
+msgstr "Щороку"
+
+msgid "Name (shown to customers)"
+msgstr "Назва (бачать клієнти)"
+
+msgid "Extra price (%s)"
+msgstr "Доплата (%s)"
+
+msgid "Deliveries that day"
+msgstr "Доставок цього дня"
+
+msgid "e.g. Valentine's Day"
+msgstr "напр. День закоханих"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Extra price"
+msgstr "Доплата"
+
+msgid "as usual"
+msgstr "як зазвичай"
+
+msgid "To remove a date, clear its date field and save. Three empty rows are added after each save. Empty \"deliveries that day\" = the usual daily limit. To close a day completely, block it in the calendar."
+msgstr "Щоб видалити дату, очистіть її поле та збережіть. Після кожного збереження додаються три порожні рядки. Порожнє «Доставок цього дня» = звичайний денний ліміт. Щоб повністю закрити день, заблокуйте його в календарі."
+
+msgid "Pickup time, own opening hours, limits, days off and texts."
+msgstr "Час самовивозу, власні години роботи, ліміти, вихідні та тексти."
+
+msgid "An extra delivery price and an own daily limit on days like Valentine's Day."
+msgstr "Доплата за доставку та власний денний ліміт у дні на кшталт Дня закоханих."
+
+msgid "Express delivery"
+msgstr "Експрес-доставка"
+
+msgid "\"As soon as possible\" delivery today and extra prices for same-day and next-day delivery."
+msgstr "Доставка «Якнайшвидше» сьогодні та доплати за доставку в той самий і наступний день."
+
+msgid "Google Calendar (live)"
+msgstr "Google Календар (наживо)"
+
+msgid "Orders appear in your Google Calendar within a minute and follow their changes."
+msgstr "Замовлення з'являються у вашому Google Календарі за хвилину й оновлюються разом зі змінами."
+
+msgid "After the order"
+msgstr "Після замовлення"
+
+msgid "Orders marked as completed after delivery, \"your order is ready\" e-mail and a review request."
+msgstr "Замовлення позначаються виконаними після доставки, лист «замовлення готове» та прохання про відгук."
+
+msgid "As soon as possible"
+msgstr "Якнайшвидше"
+
+msgid "Delivered within {hours} hours"
+msgstr "Доставка протягом {hours} год"
+
+msgid "Same-day delivery"
+msgstr "Доставка в той самий день"
+
+msgid "Next-day delivery"
+msgstr "Доставка наступного дня"
+
+msgid "Today by %s"
+msgstr "Сьогодні до %s"
+
+msgid "Express"
+msgstr "Експрес"
+
+msgid "Offer \"As soon as possible\" for today, as the first kind of delivery"
+msgstr "Пропонувати «Якнайшвидше» на сьогодні як перший вид доставки"
+
+msgid "Delivered within"
+msgstr "Доставка протягом"
+
+msgid "hours"
+msgstr "год"
+
+msgid "can be ordered from"
+msgstr "можна замовити з"
+
+msgid "until"
+msgstr "до"
+
+msgid "Price (%s)"
+msgstr "Ціна (%s)"
+
+msgid "Text under the name"
+msgstr "Текст під назвою"
+
+msgid "The order is saved as the window it covers (e.g. 14:15–17:15) and counts against the daily limit and that time window. {hours} = the number of hours."
+msgstr "Замовлення зберігається як проміжок, який охоплює (напр. 14:15–17:15), і рахується в денний ліміт та в цей проміжок. {hours} = кількість годин."
+
+msgid "Extra for urgent delivery"
+msgstr "Доплата за термінову доставку"
+
+msgid "Same day (%s)"
+msgstr "Той самий день (%s)"
+
+msgid "Next day (%s)"
+msgstr "Наступний день (%s)"
+
+msgid "Added to the delivery price for orders for today or tomorrow; the kinds of delivery show the price with it. 0 = none."
+msgstr "Додається до ціни доставки для замовлень на сьогодні або завтра; види доставки показують ціну з доплатою. 0 = немає."
+
+msgid "closed: %s"
+msgstr "зачинено: %s"
+
+msgid "Please choose a pickup point."
+msgstr "Оберіть пункт самовивозу."
+
+msgid "Branch"
+msgstr "Філія"
+
+msgid "Pickup points"
+msgstr "Пункти самовивозу"
+
+msgid "Coordinates (optional)"
+msgstr "Координати (необов'язково)"
+
+msgid "e.g. Shop in the centre"
+msgstr "напр. Магазин у центрі"
+
+msgid "Open from"
+msgstr "Відчинено з"
+
+msgid "Open until"
+msgstr "Відчинено до"
+
+msgid "Delivery:"
+msgstr "Доставка:"
+
+msgid "Delivery from"
+msgstr "Доставка з"
+
+msgid "Delivery until"
+msgstr "Доставка до"
+
+msgid "Own days off"
+msgstr "Власні вихідні"
+
+msgid "This point has its own days off:"
+msgstr "Цей пункт має власні вихідні:"
+
+msgid "Coordinates"
+msgstr "Координати"
+
+msgid "Points are branches (e.g. in different cities): the customer chooses the point first, then delivery or pickup. Each branch delivers within its own delivery hours and has its own limits."
+msgstr "Пункти — це філії (напр. у різних містах): клієнт спочатку обирає пункт, потім доставку чи самовивіз. Кожна філія доставляє у свої години доставки й має власні ліміти."
+
+msgid "Leave empty for one pickup place (the address above). With two or more points the customer chooses one; each point has its own limits. Coordinates put the nearest point first: in Google Maps right-click the place and click the numbers to copy them. To remove a point, clear its name. Empty opening hours = the common pickup hours below; days off likewise unless the point has its own. One empty row is added after each save."
+msgstr "Залиште порожнім для одного місця самовивозу (адреса вище). Якщо пунктів два чи більше, клієнт обирає один; кожен пункт має власні ліміти. Координати ставлять найближчий пункт першим: у Google Maps клацніть правою кнопкою на місці й натисніть на числа, щоб скопіювати їх. Щоб видалити пункт, очистіть його назву. Порожні години роботи = спільні години самовивозу нижче; вихідні так само, якщо пункт не має власних. Після кожного збереження додається один порожній рядок."
+
+msgid "Please note: changing the date does not change the price, and we do not refund the difference — e.g. when you move a night delivery to regular hours or a Sunday delivery to Monday."
+msgstr "Зверніть увагу: зміна дати не змінює ціну, і ми не повертаємо різницю — напр. коли ви переносите нічну доставку на звичайні години або недільну на понеділок."
+
+msgid "I have read this and agree"
+msgstr "Я прочитав(ла) і погоджуюся"
+
+msgid "Please confirm that you have read the note about changing the date."
+msgstr "Підтвердьте, що ви прочитали примітку про зміну дати."
+
+msgid "Note when changing the date"
+msgstr "Примітка при зміні дати"
+
+msgid "Show this note above the calendar"
+msgstr "Показувати цю примітку над календарем"
+
+msgid "The customer must tick \"I have read this and agree\" before saving the new date"
+msgstr "Клієнт має поставити позначку «Я прочитав(ла) і погоджуюся» перед збереженням нової дати"
+
+msgid "E.g. about refunds, prices or deposits. Write it in your own words."
+msgstr "Напр. про повернення коштів, ціни чи передоплату. Напишіть своїми словами."
+
+msgid "The service account key is missing."
+msgstr "Немає ключа сервісного облікового запису."
+
+msgid "The private key in the JSON file could not be used."
+msgstr "Не вдалося використати приватний ключ із файлу JSON."
+
+msgid "Pickup #%1$s – %2$s"
+msgstr "Самовивіз №%1$s – %2$s"
+
+msgid "Delivery #%1$s – %2$s"
+msgstr "Доставка №%1$s – %2$s"
+
+msgid "This is not a service account JSON key. Download the key again (Keys → Add key → JSON)."
+msgstr "Це не JSON-ключ сервісного облікового запису. Завантажте ключ ще раз (Ключі → Додати ключ → JSON)."
+
+msgid "Upcoming orders are being sent to Google Calendar in the background (about a minute)."
+msgstr "Майбутні замовлення надсилаються до Google Календаря у фоні (близько хвилини)."
+
+msgid "Is the calendar shared with the service account (\"Make changes to events\") and the Calendar ID right?"
+msgstr "Чи надано календарю доступ для сервісного облікового запису («Вносити зміни в події») і чи правильний ідентифікатор календаря?"
+
+msgid "Connected: Dayslot can write to this calendar."
+msgstr "Підключено: Dayslot може записувати в цей календар."
+
+msgid "Every order with a delivery date appears in your Google Calendar within about a minute and follows its changes: a new date or time moves the event, a cancelled order removes it. (The link above works with Google too, but Google refreshes it only every few hours.)"
+msgstr "Кожне замовлення з датою доставки з'являється у вашому Google Календарі приблизно за хвилину й оновлюється разом зі змінами: нова дата чи час переносять подію, скасоване замовлення її видаляє. (Посилання вище теж працює з Google, але Google оновлює його лише раз на кілька годин.)"
+
+msgid "Last problem (%1$s): %2$s. Dayslot tries again every hour."
+msgstr "Остання проблема (%1$s): %2$s. Dayslot пробує знову щогодини."
+
+msgid "Send orders to Google Calendar"
+msgstr "Надсилати замовлення до Google Календаря"
+
+msgid "Service account key (JSON)"
+msgstr "Ключ сервісного облікового запису (JSON)"
+
+msgid "Saved: %s"
+msgstr "Збережено: %s"
+
+msgid "Remove the key"
+msgstr "Видалити ключ"
+
+msgid "Paste the whole content of the JSON file. It is stored in your database only and never shown again."
+msgstr "Вставте весь вміст файлу JSON. Він зберігається лише у вашій базі даних і більше ніколи не показується."
+
+msgid "Calendar ID"
+msgstr "Ідентифікатор календаря"
+
+msgid "After saving, send all upcoming orders"
+msgstr "Після збереження надіслати всі майбутні замовлення"
+
+msgid "Test the connection"
+msgstr "Перевірити з'єднання"
+
+msgid "How to connect (about 10 minutes, once)"
+msgstr "Як підключити (близько 10 хвилин, один раз)"
+
+msgid "Open console.cloud.google.com, create a project (any name) and in \"APIs & Services → Library\" switch on \"Google Calendar API\"."
+msgstr "Відкрийте console.cloud.google.com, створіть проєкт (будь-яка назва) і в «API та сервіси → Бібліотека» увімкніть «Google Calendar API»."
+
+msgid "In \"IAM & Admin → Service accounts\" create a service account (no roles needed). Open it, \"Keys → Add key → Create new key → JSON\": a file is downloaded."
+msgstr "У «IAM і адміністрування → Сервісні облікові записи» створіть сервісний обліковий запис (ролі не потрібні). Відкрийте його, «Ключі → Додати ключ → Створити новий ключ → JSON»: завантажиться файл."
+
+msgid "Paste the content of that file above."
+msgstr "Вставте вміст цього файлу вище."
+
+msgid "In Google Calendar open the calendar's \"Settings and sharing\", in \"Share with specific people\" add the service account e-mail (…@….iam.gserviceaccount.com) with \"Make changes to events\"."
+msgstr "У Google Календарі відкрийте «Налаштування й надання доступу» календаря і в «Надати доступ певним людям» додайте e-mail сервісного облікового запису (…@….iam.gserviceaccount.com) з правом «Вносити зміни в події»."
+
+msgid "Copy the \"Calendar ID\" from the same page (for your main calendar it is your Gmail address) into the field above, tick the boxes and save. Then click \"Test the connection\"."
+msgstr "Скопіюйте «Ідентифікатор календаря» з тієї ж сторінки (для основного календаря це ваша адреса Gmail) у поле вище, поставте позначки й збережіть. Потім натисніть «Перевірити з'єднання»."
+
+msgid "Your order #{order} is ready"
+msgstr "Ваше замовлення №{order} готове"
+
+msgid "Hi {name},\n\nyour order is ready. {when}\n\nSee you soon!"
+msgstr "Вітаємо, {name}!\n\nВаше замовлення готове. {when}\n\nДо зустрічі!"
+
+msgid "Hi {name},\n\nyour order is ready to pick up at {place}. {when}\n\nSee you soon!"
+msgstr "Вітаємо, {name}!\n\nВаше замовлення можна забрати: {place}. {when}\n\nДо зустрічі!"
+
+msgid "How did we do?"
+msgstr "Як ми впоралися?"
+
+msgid "Hi {name},\n\nthank you for your order #{order}. We hope everything was just right!\nWould you leave us a short review? It helps us a lot."
+msgstr "Вітаємо, {name}!\n\nДякуємо за замовлення №{order}. Сподіваємося, усе було саме так, як треба!\nЗалишите нам короткий відгук? Це дуже допомагає."
+
+msgid "Leave a review"
+msgstr "Залишити відгук"
+
+msgid "Delivery time is over: marked as completed by Dayslot."
+msgstr "Час доставки минув: Dayslot позначив як виконане."
+
+msgid "Pickup: %s."
+msgstr "Самовивіз: %s."
+
+msgid "Delivery: %s."
+msgstr "Доставка: %s."
+
+msgid "\"Your order is ready\" e-mail sent to the customer."
+msgstr "Клієнту надіслано лист «Замовлення готове»."
+
+msgid "Review request sent to the customer."
+msgstr "Клієнту надіслано прохання про відгук."
+
+msgid "Send \"Your order is ready\" e-mail"
+msgstr "Надіслати лист «Замовлення готове»"
+
+msgid "\"Your order is ready\" e-mails sent: %d"
+msgstr "Надіслано листів «Замовлення готове»: %d"
+
+msgid "The e-mail could not be sent."
+msgstr "Не вдалося надіслати лист."
+
+msgid "Send \"order is ready\""
+msgstr "Надіслати «замовлення готове»"
+
+msgid "Order status"
+msgstr "Статус замовлення"
+
+msgid "Mark orders \"Processing\" as \"Completed\" by themselves"
+msgstr "Самі позначати замовлення «В обробці» як «Виконано»"
+
+msgid "after the end of the delivery or pickup time +"
+msgstr "після закінчення часу доставки чи самовивозу +"
+
+msgid "WooCommerce then sends the customer its usual \"order completed\" e-mail. Checked every hour."
+msgstr "Тоді WooCommerce надсилає клієнту свій звичайний лист «замовлення виконано». Перевіряється щогодини."
+
+msgid "\"Your order is ready\" e-mail"
+msgstr "Лист «Замовлення готове»"
+
+msgid "Sent when you click it: on the order (Order actions), for many orders at once on the orders list (Bulk actions), or on the order card in the delivery calendar."
+msgstr "Надсилається, коли ви натискаєте: у замовленні (Дії із замовленням), для багатьох замовлень одразу в списку (Масові дії) або на картці замовлення в календарі доставок."
+
+msgid "Subject"
+msgstr "Тема"
+
+msgid "Text for delivery"
+msgstr "Текст для доставки"
+
+msgid "Text for pickup"
+msgstr "Текст для самовивозу"
+
+msgid "Review request"
+msgstr "Прохання про відгук"
+
+msgid "Ask for a review"
+msgstr "Просити відгук"
+
+msgid "days after the delivery (completed orders, after 10:00)"
+msgstr "днів після доставки (виконані замовлення, після 10:00)"
+
+msgid "Review link"
+msgstr "Посилання для відгуку"
+
+msgid "E.g. your Google reviews link. Empty = the reviews of the first product in the order."
+msgstr "Напр. ваше посилання на відгуки Google. Порожньо = відгуки першого товару замовлення."
+
+msgid "Button"
+msgstr "Кнопка"
+
+msgid "In the texts: {name} = first name, {order} = order number, {when} = date and time, {place} = pickup point, {shop} = shop name."
+msgstr "У текстах: {name} = ім'я, {order} = номер замовлення, {when} = дата й час, {place} = пункт самовивозу, {shop} = назва магазину."
+
+msgid "pickup points: %d"
+msgstr "пунктів самовивозу: %d"
+
+msgid "Pickup is free. The customer chooses the day; you are open on the same days as for delivery."
+msgstr "Самовивіз безкоштовний. Клієнт обирає день; ви працюєте в ті самі дні, що й для доставки."
+
+msgid "The customer chooses the pickup time, e.g. every 15 minutes."
+msgstr "Клієнт обирає час самовивозу, напр. кожні 15 хвилин."
+
+msgid "Own opening hours and days off for pickup."
+msgstr "Власні години роботи та вихідні для самовивозу."
+
+msgid "Limits: pickups per day and at the same time."
+msgstr "Ліміти: самовивозів на день і одночасно."
+
+msgid "Own texts on the pickup button and in the steps."
+msgstr "Власні тексти на кнопці самовивозу та в кроках."
+
+msgid "Free delivery from (%s)"
+msgstr "Безкоштовна доставка від (%s)"
+
+msgid "Orders with products worth at least this get free delivery (shown to customers under \"Delivery\"). 0 = off."
+msgstr "Замовлення з товарами щонайменше на цю суму мають безкоштовну доставку (клієнти бачать це під «Доставка»). 0 = вимкнено."
+
+msgid "Small orders"
+msgstr "Малі замовлення"
+
+msgid "Below (%s)"
+msgstr "Менше (%s)"
+
+msgid "add to delivery (%s)"
+msgstr "додати до доставки (%s)"
+
+msgid "An extra delivery charge for orders with products worth less than this. 0 = off."
+msgstr "Доплата за доставку для замовлень із товарами на меншу суму. 0 = вимкнено."
+
+msgid "Booked times"
+msgstr "Зайнятий час"
+
+msgid "Show them greyed out (\"full\")"
+msgstr "Показувати сірими («зайнято»)"
+
+msgid "Hide them"
+msgstr "Ховати їх"
+
+msgid "Hide them and show a message with the booked times"
+msgstr "Ховати їх і показувати повідомлення із зайнятим часом"
+
+msgid "Message about booked times"
+msgstr "Повідомлення про зайнятий час"
+
+msgid "An exact time inside a full time window counts as booked too (e.g. two orders for 10–12 with a limit of 2 close 10:00–11:45). {times} = the booked times. Add your phone number, e.g. \"Call us: 600 100 200\"."
+msgstr "Точний час усередині заповненого проміжку теж вважається зайнятим (напр. два замовлення на 10–12 при ліміті 2 закривають 10:00–11:45). {times} = зайнятий час. Додайте свій телефон, напр. «Телефонуйте: 600 100 200»."
+
+msgid "Date outside the checkout"
+msgstr "Дата поза оформленням"
+
+msgid "In the cart: the chosen date and time, or the first free date"
+msgstr "У кошику: обрана дата й час або перша вільна дата"
+
+msgid "On product pages: the first free date, under the price"
+msgstr "На сторінках товарів: перша вільна дата, під ціною"
+
+msgid "\"Add to calendar\" for customers (Google, Apple, Outlook): on the thank-you page, in My Account and in e-mails"
+msgstr "«Додати в календар» для клієнтів (Google, Apple, Outlook): на сторінці подяки, у Моєму акаунті та в листах"
+
+msgid "Text before a date is chosen"
+msgstr "Текст до вибору дати"
+
+msgid "Text when a date is chosen"
+msgstr "Текст після вибору дати"
+
+msgid "{date} = the date. Preparation days of the products are taken into account. You can also put the first free date anywhere with the shortcode"
+msgstr "{date} = дата. Враховуються дні підготовки товарів. Першу вільну дату можна також вставити будь-де шорткодом"
+
+msgid "The product page line costs one small database query; leave it off if speed matters most."
+msgstr "Рядок на сторінці товару коштує один невеликий запит до бази; залиште вимкненим, якщо найважливіша швидкість."
+
+msgid "Match my checkout"
+msgstr "Підлаштуватися під мою касу"
+
+msgid "Take the colours, corners and font from my checkout's own fields and order button"
+msgstr "Брати кольори, заокруглення й шрифт із полів і кнопки замовлення моєї каси"
+
+msgid "For FunnelKit, CartFlows, Elementor and other checkout designs: the picker looks like the rest of the form. Colours and corners you set below stay as you set them. The preview here can't show it — check your checkout page."
+msgstr "Для FunnelKit, CartFlows, Elementor та інших дизайнів каси: вибір дати виглядає як решта форми. Кольори й заокруглення, задані нижче, лишаються такими, як ви їх задали. Попередній перегляд тут цього не покаже — перевірте сторінку оформлення."
+
+msgid "Dates"
+msgstr "Дати"
+
+msgid "Drop-down list of free dates"
+msgstr "Випадний список вільних дат"
+
+msgid "Free delivery from %s"
+msgstr "Безкоштовна доставка від %s"
+
+msgid "Order under %s"
+msgstr "Замовлення менше %s"
+
+msgid "free from %s"
+msgstr "безкоштовно від %s"
+
+msgid "— choose a date —"
+msgstr "— оберіть дату —"
+
+msgid "Pickup point"
+msgstr "Пункт самовивозу"
+
+msgid "Show the nearest to me first"
+msgstr "Спочатку найближчі до мене"
+
+msgid "Delivery possible from {date}"
+msgstr "Доставка можлива з {date}"
+
+msgid "Your delivery: {date}"
+msgstr "Ваша доставка: {date}"
+
+msgid "today"
+msgstr "сьогодні"
+
+msgid "tomorrow"
+msgstr "завтра"
+
+msgid "Try Pro free for 14 days"
+msgstr "Спробуйте Pro безкоштовно 14 днів"
+
+msgid "See Pro plans"
+msgstr "Переглянути плани Pro"
+
+msgid "No card needed for the trial. When a license ends, Pro keeps working; only updates stop."
+msgstr "Для пробного періоду картка не потрібна. Коли ліцензія закінчується, Pro працює далі; припиняються лише оновлення."
+
+msgid "Days like Valentine's Day or Mother's Day: an extra delivery price and your own limit of deliveries."
+msgstr "Дні на кшталт Дня закоханих чи Дня матері: доплата за доставку та власний ліміт доставок."
+
+msgid "Marked in the checkout calendar and in your calendar; can repeat every year."
+msgstr "Позначені в календарі каси та у вашому календарі; можуть повторюватися щороку."
+
+msgid "Orders marked as completed by themselves after the delivery time."
+msgstr "Замовлення самі позначаються виконаними після часу доставки."
+
+msgid "\"Your order is ready\" e-mail with one click, and a review request a day after delivery."
+msgstr "Лист «Замовлення готове» одним кліком і прохання про відгук через день після доставки."
+
+msgid "\"As soon as possible\" delivery today, within the hours you choose and at its own price."
+msgstr "Доставка «Якнайшвидше» сьогодні, у вибрані вами години й за окремою ціною."
+
+msgid "Extra prices for same-day and next-day delivery."
+msgstr "Доплати за доставку в той самий і наступний день."
+
+msgid "Delivery zones for any city: city border from the map, your own drawn zone or a radius around the shop."
+msgstr "Зони доставки для будь-якого міста: межа міста з мапи, власна намальована зона або радіус навколо магазину."
+
+msgid "Outside the zone the road distance is added: km × your price per km. Too far → \"please contact us\"."
+msgstr "Поза зоною додається відстань дорогою: км × ваша ціна за км. Задалеко → «зв'яжіться з нами»."
+
+msgid "Delivery cost calculator for phone orders, with the route on a map."
+msgstr "Калькулятор вартості доставки для замовлень телефоном, з маршрутом на мапі."
+
+msgid "Order cut-off times (e.g. same-day delivery only until 12:00)."
+msgstr "Крайній час замовлення (напр. доставка в той самий день лише до 12:00)."
+
+msgid "Extra preparation days for chosen product categories."
+msgstr "Додаткові дні підготовки для вибраних категорій товарів."
+
+msgid "Your own checkout fields: text, list, checkbox, phone, time, photo upload."
+msgstr "Власні поля в касі: текст, список, прапорець, телефон, час, завантаження фото."
+
+msgid "Required or optional, shown for delivery or pickup, for chosen categories, with an extra price."
+msgstr "Обов'язкові чи необов'язкові, для доставки чи самовивозу, для вибраних категорій, з доплатою."
+
+msgid "The whole checkout in the same design as the delivery box: fields, summary, payment and the order button."
+msgstr "Уся каса в тому ж дизайні, що й блок доставки: поля, підсумок, оплата і кнопка замовлення."
+
+msgid "A ready one-click checkout page."
+msgstr "Готова сторінка каси одним кліком."
+
+msgid "Customers change the delivery date themselves in My Account (once, until the time you set)."
+msgstr "Клієнти самі змінюють дату доставки в Моєму акаунті (один раз, до встановленого вами часу)."
+
+msgid "Reminder e-mails before the delivery and a daily plan for you."
+msgstr "Листи-нагадування перед доставкою та щоденний план для вас."
+
+msgid "My Account in the same design: next delivery at the top, orders as cards, \"Order again\", login by e-mail link."
+msgstr "Мій акаунт у тому ж дизайні: найближча доставка вгорі, замовлення картками, «Замовити знову», вхід за посиланням з листа."
+
+msgid "Show free days on product pages or any page with a shortcode."
+msgstr "Показувати вільні дні на сторінках товарів або будь-якій сторінці шорткодом."
+
+msgid "Already booked: {times}. Want delivery at that time? Please contact us."
+msgstr "Уже зайнято: {times}. Хочете доставку в цей час? Зв'яжіться з нами."
+
+msgid "Pickup: %s"
+msgstr "Самовивіз: %s"
+
+msgid "Delivery: %s"
+msgstr "Доставка: %s"
+
+msgid "Add to calendar:"
+msgstr "Додати в календар:"
+
+msgid "Apple / Outlook (.ics)"
+msgstr "Apple / Outlook (.ics)"
+
+msgid "Delivery or pickup"
+msgstr "Доставка чи самовивіз"
+
+msgid "All statuses"
+msgstr "Усі статуси"
+
+msgid "All products"
+msgstr "Усі товари"
+
+msgid "Login link (My Account)"
+msgstr "Посилання для входу (Мій акаунт)"
+
+msgid "Your login link — {shop}"
+msgstr "Ваше посилання для входу — {shop}"
+
+msgid "Click the button to log in. The link works once, for 15 minutes.\n\n{button}\n\nIf you didn't ask for it, just ignore this e-mail."
+msgstr "Натисніть кнопку, щоб увійти. Посилання працює один раз, 15 хвилин.\n\n{button}\n\nЯкщо ви його не запитували, просто проігноруйте цей лист."
+
+msgid "{button} = the login button (required)."
+msgstr "{button} = кнопка входу (обов'язково)."
+
+msgid "Reminder before the delivery"
+msgstr "Нагадування перед доставкою"
+
+msgid "[{shop}] Reminder about order #{order}"
+msgstr "[{shop}] Нагадування про замовлення №{order}"
+
+msgid "Hi {name},\n\na quick reminder about the delivery of your order:\n\n{details}\n\nIf anything has changed, just reply to this email."
+msgstr "Вітаємо, {name}!\n\nНагадуємо про доставку вашого замовлення:\n\n{details}\n\nЯкщо щось змінилося, просто дайте відповідь на цей лист."
+
+msgid "Reminder before the pickup"
+msgstr "Нагадування перед самовивозом"
+
+msgid "Hi {name},\n\na quick reminder about picking up your order:\n\n{details}\n\nIf anything has changed, just reply to this email."
+msgstr "Вітаємо, {name}!\n\nНагадуємо про самовивіз вашого замовлення:\n\n{details}\n\nЯкщо щось змінилося, просто дайте відповідь на цей лист."
+
+msgid "A customer changed the date"
+msgstr "Клієнт змінив дату"
+
+msgid "Order #{order}: delivery date changed by the customer"
+msgstr "Замовлення №{order}: клієнт змінив дату доставки"
+
+msgid "Delivery date changed"
+msgstr "Дату доставки змінено"
+
+msgid "{before} → {after}\n\n{button}"
+msgstr "{before} → {after}\n\n{button}"
+
+msgid "{before} = the old date, {after} = the new date, {button} = button to open the order."
+msgstr "{before} = стара дата, {after} = нова дата, {button} = кнопка, що відкриває замовлення."
+
+msgid "\"Your order is ready\" (delivery)"
+msgstr "«Замовлення готове» (доставка)"
+
+msgid "\"Your order is ready\" (pickup)"
+msgstr "«Замовлення готове» (самовивіз)"
+
+msgid "Hi {name},\n\nthank you for your order #{order}. We hope everything was just right!\nWould you leave us a short review? It helps us a lot.\n\n{button}"
+msgstr "Вітаємо, {name}!\n\nДякуємо за замовлення №{order}. Сподіваємося, усе було саме так, як треба!\nЗалишите нам короткий відгук? Це дуже допомагає.\n\n{button}"
+
+msgid "{button} = the review button (its text and link are on the \"After the order\" tab)."
+msgstr "{button} = кнопка відгуку (її текст і посилання — на вкладці «Після замовлення»)."
+
+msgid "Subject and text: Settings → E-mails"
+msgstr "Тема й текст: Налаштування → Листи"
+
+msgid "New delivery date (when you change it)"
+msgstr "Нова дата доставки (коли ви її змінюєте)"
+
+msgid "[{shop}] New delivery date for order #{order}"
+msgstr "[{shop}] Нова дата доставки замовлення №{order}"
+
+msgid "Hi {name},\n\nthe delivery date for your order #{order} has been changed:\n\n{details}\n\nIf this doesn't suit you, just reply to this email."
+msgstr "Вітаємо, {name}!\n\nДату доставки вашого замовлення №{order} змінено:\n\n{details}\n\nЯкщо вам не підходить, просто дайте відповідь на цей лист."
+
+msgid "E-mails"
+msgstr "Листи"
+
+msgid "Change the subject, heading and text of every e-mail Dayslot sends. Empty lines make paragraphs. To go back to the original, clear the field and save."
+msgstr "Змінюйте тему, заголовок і текст кожного листа, який надсилає Dayslot. Порожні рядки створюють абзаци. Щоб повернути оригінал, очистіть поле й збережіть."
+
+msgid "{name} = first name, {order} = order number, {when} = date and time, {place} = pickup point, {shop} = shop name, {details} = the delivery details table. Some e-mails have more, listed under them."
+msgstr "{name} = ім'я, {order} = номер замовлення, {when} = дата й час, {place} = пункт самовивозу, {shop} = назва магазину, {details} = таблиця з деталями доставки. Деякі листи мають більше — вказано під ними."
+
+msgid "to you"
+msgstr "вам"
+
+msgid "to the customer"
+msgstr "клієнту"
+
+msgid "Heading"
+msgstr "Заголовок"
+
+msgid "Delivery details (date, time, address)"
+msgstr "Деталі доставки (дата, час, адреса)"
+
+msgid "Products with photos"
+msgstr "Товари з фото"
+
+msgid "Prices and total"
+msgstr "Ціни та сума"
+
+msgid "\"Add to calendar\" links"
+msgstr "Посилання «Додати в календар»"
+
+msgid "Shop contact in the footer"
+msgstr "Контакти магазину в підвалі"
+
+msgid "Classic"
+msgstr "Класичний"
+
+msgid "Bold"
+msgstr "Яскравий"
+
+msgid "Fresh"
+msgstr "Свіжий"
+
+msgid "Elegant"
+msgstr "Елегантний"
+
+msgid "Your order"
+msgstr "Ваше замовлення"
+
+msgid "Saturday, 10:00–12:00"
+msgstr "субота, 10:00–12:00"
+
+msgid "Sunday, 14:00–16:00"
+msgstr "неділя, 14:00–16:00"
+
+msgid "Open"
+msgstr "Відкрити"
+
+msgid "Unknown e-mail."
+msgstr "Невідомий лист."
+
+msgid "Test e-mail sent to %s."
+msgstr "Тестовий лист надіслано на %s."
+
+msgid "Look of all e-mails"
+msgstr "Вигляд усіх листів"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid "\"WooCommerce\" = the same look as your other WooCommerce e-mails (WooCommerce → Settings → E-mails)."
+msgstr "«WooCommerce» = такий самий вигляд, як інші ваші листи WooCommerce (WooCommerce → Налаштування → Листи)."
+
+msgid "Colour"
+msgstr "Колір"
+
+msgid "Header and buttons. Empty = the colour of the chosen look."
+msgstr "Шапка й кнопки. Порожньо = колір вибраного вигляду."
+
+msgid "Logo"
+msgstr "Логотип"
+
+msgid "Address of an image (Media → the image → \"Copy URL\"). Empty = the shop name as text."
+msgstr "Адреса зображення (Медіафайли → зображення → «Копіювати URL»). Порожньо = назва магазину текстом."
+
+msgid "Footer"
+msgstr "Підвал"
+
+msgid "{shop} = shop name, {address} = the address from WooCommerce → Settings, {site} = your website. Add your phone number."
+msgstr "{shop} = назва магазину, {address} = адреса з WooCommerce → Налаштування, {site} = ваш сайт. Додайте свій телефон."
+
+msgid "Show in this e-mail:"
+msgstr "Показувати в цьому листі:"
+
+msgid "Send a test to me"
+msgstr "Надіслати тест мені"
+
+msgid "The preview and the test use your newest order with a delivery date and the saved texts: save first to see your changes."
+msgstr "Перегляд і тест використовують ваше найновіше замовлення з датою доставки та збережені тексти: спершу збережіть, щоб побачити зміни."
+
+msgid "E-mail designs and texts"
+msgstr "Дизайн і тексти листів"
+
+msgid "Six designs for the e-mails, your colour and logo, own texts and contents of every e-mail."
+msgstr "Шість дизайнів листів, ваш колір і логотип, власні тексти та вміст кожного листа."
+
+msgid "Six beautiful designs for every e-mail Dayslot sends, with your colour, logo and footer."
+msgstr "Шість гарних дизайнів для кожного листа від Dayslot, з вашим кольором, логотипом і підвалом."
+
+msgid "Change the subject, heading and text of every e-mail and choose what it shows: delivery details, products with photos, prices, \"Add to calendar\", contact. Preview and test e-mail."
+msgstr "Змінюйте тему, заголовок і текст кожного листа та обирайте, що в ньому: деталі доставки, товари з фото, ціни, «Додати в календар», контакти. Перегляд і тестовий лист."
+
+msgid "Free delivery rules"
+msgstr "Правила безкоштовної доставки"
+
+msgid "Free delivery from its own amount for each kind of delivery, not on Sundays or holidays, extra charges still paid."
+msgstr "Безкоштовна доставка від власної суми для кожного виду доставки, не в неділю та свята, доплати лишаються платними."
+
+msgid "Kind of delivery"
+msgstr "Вид доставки"
+
+msgid "Free delivery"
+msgstr "Безкоштовна доставка"
+
+msgid "like above"
+msgstr "як вище"
+
+msgid "from its own amount"
+msgstr "від власної суми"
+
+msgid "never free"
+msgstr "ніколи безкоштовно"
+
+msgid "%1$s: free from (%2$s)"
+msgstr "%1$s: безкоштовно від (%2$s)"
+
+msgid "No free delivery on Sundays"
+msgstr "Без безкоштовної доставки в неділю"
+
+msgid "No free delivery on holidays"
+msgstr "Без безкоштовної доставки у свята"
+
+msgid "Extra charges stay paid (distance, special dates, urgent delivery): only the price of the kind of delivery is free"
+msgstr "Доплати лишаються платними (відстань, особливі дати, термінова доставка): безкоштовна лише ціна виду доставки"
+
+msgid "Example: 2-hour window and exact time \"like above\" (free from 300), night \"never free\". The kinds that are free for the customer's cart show \"free\" at checkout."
+msgstr "Приклад: проміжок 2 год і точний час «як вище» (безкоштовно від 300), ніч «ніколи безкоштовно». Види, безкоштовні для кошика клієнта, показують у касі «безкоштовно»."
+
+msgid "Its own amount for each kind of delivery, e.g. 2-hour window free from 300, night never free."
+msgstr "Власна сума для кожного виду доставки, напр. проміжок 2 год безкоштовно від 300, ніч ніколи безкоштовно."
+
+msgid "No free delivery on Sundays or holidays, if you want."
+msgstr "Без безкоштовної доставки в неділю та свята, якщо хочете."
+
+msgid "Extra charges (distance, special dates, urgent delivery) can stay paid."
+msgstr "Доплати (відстань, особливі дати, термінова доставка) можуть лишатися платними."
+
+msgid "Minimum order for delivery"
+msgstr "Мінімальне замовлення для доставки"
+
+msgid "Delivery only from an order value, with its own amount for each kind of delivery. Pickup is always possible."
+msgstr "Доставка лише від певної суми замовлення, з власною сумою для кожного виду доставки. Самовивіз можливий завжди."
+
+msgid "Delivery is possible for orders from {amount}. Add a little more to your cart or choose pickup."
+msgstr "Доставка можлива для замовлень від {amount}. Додайте ще трохи в кошик або оберіть самовивіз."
+
+msgid "for orders from %s"
+msgstr "для замовлень від %s"
+
+msgid "orders from %s"
+msgstr "замовлення від %s"
+
+msgid "Minimum order for delivery (%s)"
+msgstr "Мінімальне замовлення для доставки (%s)"
+
+msgid "Delivery only for orders with products worth at least this. 0 = no minimum. Pickup is always possible."
+msgstr "Доставка лише для замовлень із товарами щонайменше на цю суму. 0 = без мінімуму. Самовивіз можливий завжди."
+
+msgid "Minimum order"
+msgstr "Мінімальне замовлення"
+
+msgid "its own amount"
+msgstr "власна сума"
+
+msgid "no minimum"
+msgstr "без мінімуму"
+
+msgid "%1$s: minimum order (%2$s)"
+msgstr "%1$s: мінімальне замовлення (%2$s)"
+
+msgid "Message for the customer"
+msgstr "Повідомлення для клієнта"
+
+msgid "{amount} = the minimum order. Kinds of delivery below their minimum are shown as not available, with \"for orders from …\"."
+msgstr "{amount} = мінімальне замовлення. Види доставки нижче свого мінімуму показуються недоступними, з «для замовлень від …»."
+
+msgid "Delivery is always free (whatever the order value; the prices in the table are not charged)"
+msgstr "Доставка завжди безкоштовна (за будь-якої суми замовлення; ціни з таблиці не стягуються)"
+
+msgid "free delivery"
+msgstr "безкоштовна доставка"
+
+msgid "Minimum order for delivery (e.g. delivery only from 100), with its own amount for each kind of delivery."
+msgstr "Мінімальне замовлення для доставки (напр. доставка лише від 100), з власною сумою для кожного виду доставки."
+
+msgid "Delivery price by order value"
+msgstr "Ціна доставки залежно від суми замовлення"
+
+msgid "Order from (%s)"
+msgstr "Замовлення від (%s)"
+
+msgid "Order from"
+msgstr "Замовлення від"
+
+msgid "Example: from 150 — 2-hour window 70, exact time 80; from 300 — 2-hour window 0. Empty = the price from the price table. On Sundays and holidays the usual extra of the price table is added on top. To remove a step, clear its amount. Two empty rows are added after each save."
+msgstr "Приклад: від 150 — проміжок 2 год 70, точний час 80; від 300 — проміжок 2 год 0. Порожньо = ціна з таблиці цін. У неділю та свята звичайна надбавка з таблиці додається зверху. Щоб видалити поріг, очистіть його суму. Після кожного збереження додаються два порожні рядки."
+
+msgid "Steps by order value with their own price for each kind of delivery."
+msgstr "Пороги за сумою замовлення з власною ціною для кожного виду доставки."
+
+msgid "Below the minimum, hide delivery completely: the customer sees only pickup (when pickup is on)"
+msgstr "Нижче мінімуму повністю ховати доставку: клієнт бачить лише самовивіз (коли він увімкнений)"
+
+msgid "Delivery price by order value, e.g. from 150 the 2-hour window costs 70."
+msgstr "Ціна доставки залежно від суми, напр. від 150 проміжок 2 год коштує 70."
+
+msgid "Price calculator for customers"
+msgstr "Калькулятор ціни для клієнтів"
+
+msgid "[dayslot_delivery_calculator] shortcode: address and day → the price of every delivery option."
+msgstr "Шорткод [dayslot_delivery_calculator]: адреса й день → ціна кожного варіанту доставки."
+
+msgid "How much is the delivery?"
+msgstr "Скільки коштує доставка?"
+
+msgid "Enter your address and the day — you will see the price of every delivery option."
+msgstr "Введіть адресу й день — побачите ціну кожного варіанту доставки."
+
+msgid "Check the price"
+msgstr "Перевірити ціну"
+
+msgid "The final price is shown at checkout."
+msgstr "Остаточна ціна показується під час оформлення замовлення."
+
+msgid "Please enter the street, number and city."
+msgstr "Введіть вулицю, номер і місто."
+
+msgid "There are no free delivery days at the moment."
+msgstr "Зараз немає вільних днів доставки."
+
+msgid "Too many checks — please try again in a while."
+msgstr "Забагато перевірок — спробуйте трохи пізніше."
+
+msgid "Something went wrong. Please try again."
+msgstr "Щось пішло не так. Спробуйте ще раз."
+
+msgid "Checking…"
+msgstr "Перевіряю…"
+
+msgid "Price calculator"
+msgstr "Калькулятор ціни"
+
+msgid "Text under the title"
+msgstr "Текст під заголовком"
+
+msgid "Note under the prices"
+msgstr "Примітка під цінами"
+
+msgid "Customers check the delivery price themselves before ordering: they type the address and pick a day, and see the price of every delivery option — the same as at checkout (zone, km outside it, Sunday and holiday prices, free delivery)."
+msgstr "Клієнти самі перевіряють ціну доставки до замовлення: вводять адресу, обирають день і бачать ціну кожного варіанту — таку ж, як під час оформлення (зона, км поза нею, ціни в неділю та свята, безкоштовна доставка)."
+
+msgid "The address field appears when a delivery zone is saved and the distance price is on (Delivery zone tab). Until then only the day is asked."
+msgstr "Поле адреси з'явиться, коли зону доставки збережено й ціну за відстань увімкнено (вкладка Зона доставки). До того питаємо лише день."
+
+msgid "A delivery price calculator for customers on any page: they type the address and pick a day, and see the price of every delivery option."
+msgstr "Калькулятор ціни доставки для клієнтів на будь-якій сторінці: вводять адресу, обирають день і бачать ціну кожного варіанту."
+
+msgid "The same prices as at checkout: zone, km outside it, Sunday and holiday prices, free delivery."
+msgstr "Ті самі ціни, що й під час оформлення: зона, км поза нею, ціни в неділю та свята, безкоштовна доставка."
+
+msgid "no free times on this day"
+msgstr "у цей день немає вільних годин"
+
+msgid "Empty = no title."
+msgstr "Порожньо = без заголовка."
+
+msgid "Empty = no text."
+msgstr "Порожньо = без тексту."
+
+msgid "Empty = no note."
+msgstr "Порожньо = без примітки."
+
+msgid "Address field"
+msgstr "Поле адреси"
+
+msgid "Example in the address field"
+msgstr "Приклад у полі адреси"
+
+msgid "Day field"
+msgstr "Поле дня"
+
+msgid "Button while checking"
+msgstr "Кнопка під час перевірки"
+
+msgid "Above the prices"
+msgstr "Над цінами"
+
+msgid "Delivery on {date}"
+msgstr "Доставка: {date}"
+
+msgid "Kind of delivery without free times"
+msgstr "Вид доставки без вільних годин"
+
+msgid "Free delivery hint"
+msgstr "Підказка про безкоштовну доставку"
+
+msgid "Free delivery for orders from {amount}."
+msgstr "Безкоштовна доставка для замовлень від {amount}."
+
+msgid "Day without deliveries"
+msgstr "День без доставок"
+
+msgid "No deliveries on {date} — the nearest free day is {next}."
+msgstr "{date} доставок немає — найближчий вільний день {next}."
+
+msgid "No free days at all"
+msgstr "Немає вільних днів"
+
+msgid "Address missing"
+msgstr "Немає адреси"
+
+msgid "Error"
+msgstr "Помилка"
+
+msgid "Day field (without it: the nearest free day)"
+msgstr "Поле дня (без нього: найближчий вільний день)"
+
+msgid "Address field (needs a saved delivery zone with the distance price on)"
+msgstr "Поле адреси (потрібна збережена зона доставки з увімкненою ціною за відстань)"
+
+msgid "Message about the zone and the km outside it"
+msgstr "Повідомлення про зону й км поза нею"
+
+msgid "Hours of each kind of delivery"
+msgstr "Години кожного виду доставки"
+
+msgid "Kinds of delivery without free times that day (marked)"
+msgstr "Види доставки без вільних годин цього дня (позначені)"
+
+msgid "Pickup with its address"
+msgstr "Самовивіз з адресою"
+
+msgid "Frame around the calculator"
+msgstr "Рамка навколо калькулятора"
+
+msgid "Paste this shortcode into any page, post, footer or Elementor \"Shortcode\" widget."
+msgstr "Вставте цей шорткод на будь-яку сторінку, запис, у футер або віджет Elementor «Shortcode»."
+
+msgid "Different on one page: add any setting to the shortcode, e.g. [dayslot_delivery_calculator title=\"Delivery to Kraków\" date=\"no\" pickup=\"no\" kinds=\"window,exact\" width=\"0\" align=\"center\"]. Names: title, intro, button, note, date, address, zone, hours, full, pickup, free, frame (yes / no), kinds, width, align."
+msgstr "Інакше на одній сторінці: допишіть налаштування в шорткод, напр. [dayslot_delivery_calculator title=\"Доставка по Києву\" date=\"no\" pickup=\"no\" kinds=\"window,exact\" width=\"0\" align=\"center\"]. Назви: title, intro, button, note, date, address, zone, hours, full, pickup, free, frame (yes / no), kinds, width, align."
+
+msgid "Kinds of delivery"
+msgstr "Види доставки"
+
+msgid "Unticked kinds are not shown in the calculator (at checkout they stay). The short names are for kinds=\"…\" in the shortcode."
+msgstr "Невідмічені види не показуються в калькуляторі (під час оформлення залишаються). Короткі назви — для kinds=\"…\" у шорткоді."
+
+msgid "Width"
+msgstr "Ширина"
+
+msgid "Position"
+msgstr "Розташування"
+
+msgid "on the left"
+msgstr "ліворуч"
+
+msgid "in the middle"
+msgstr "посередині"
+
+msgid "0 = the full width of the place where it stands. Colours, corners and font come from Checkout → Appearance, like the delivery box."
+msgstr "0 = повна ширина місця, де він стоїть. Кольори, кути й шрифт беруться з Оформлення → Вигляд, як у блоці доставки."
+
+msgid "An empty field goes back to the standard text (in the language of the site); an empty title, text under the title or note is not shown."
+msgstr "Порожнє поле повертає стандартний текст (мовою сайту); порожній заголовок, текст під заголовком чи примітка не показуються."
+
+msgid "The zone, km and \"please contact us\" messages are the same as at checkout: Delivery zone tab."
+msgstr "Повідомлення про зону, км і «зв'яжіться з нами» — такі самі, як під час оформлення: вкладка Зона доставки."
+
+msgid "Delivery details as custom fields on the order (visible in the WooCommerce mobile app, \"View custom fields\")"
+msgstr "Дані доставки як довільні поля замовлення (видно в мобільному застосунку WooCommerce, «Переглянути довільні поля»)"
+
+msgid "%d times blocked"
+msgstr "Заблоковано часів: %d"
+
+msgid "Unblock the times"
+msgstr "Розблокувати час"
+
+msgid "Block delivery or pickup"
+msgstr "Блокування доставки або самовивозу"
+
+msgid "In the delivery calendar, block only delivery or only pickup on a day."
+msgstr "У календарі доставок заблокуйте в певний день лише доставку або лише самовивіз."
+
+msgid "Block delivery"
+msgstr "Заблокувати доставку"
+
+msgid "Unblock delivery"
+msgstr "Розблокувати доставку"
+
+msgid "Block pickup"
+msgstr "Заблокувати самовивіз"
+
+msgid "Unblock pickup"
+msgstr "Розблокувати самовивіз"
+
+msgid "Delivery blocked"
+msgstr "Доставку заблоковано"
+
+msgid "Pickup blocked"
+msgstr "Самовивіз заблоковано"
+
+msgid "\"Preparation time\" in General is %d days."
+msgstr "«Час підготовки» в Загальних: %d днів."
+
+msgid "This weekday is closed in the settings."
+msgstr "Цей день тижня закритий у налаштуваннях."
+
+msgid "The day is blocked (calendar or \"Days off\")."
+msgstr "День заблоковано (календар або «Вихідні»)."
+
+msgid "The limit of %d orders per day is reached."
+msgstr "Досягнуто ліміту замовлень на день: %d."
+
+msgid "A Pro rule closes it (e.g. an imported calendar)."
+msgstr "Його закриває правило Pro (напр. імпортований календар)."
+
+msgid "No free time is left on this day."
+msgstr "На цей день вільного часу вже немає."
+
+msgid "No kind of delivery is switched on (Delivery tab)."
+msgstr "Жоден вид доставки не ввімкнено (вкладка Доставка)."
+
+msgid "No free time is left: %1$d times are too soon (\"Minimum notice\" %2$d min), %3$d are blocked, %4$d are full."
+msgstr "Вільного часу немає: %1$d зарано («Мінімальний запас часу» %2$d хв), %3$d заблоковано, %4$d зайнято."
+
+msgid "Cut-off time %s has passed (Rules tab)."
+msgstr "Минув граничний час %s (вкладка Правила)."
+
+msgid "Pickup is blocked on this day (🏠 in the calendar)."
+msgstr "Самовивіз заблоковано в цей день (🏠 у календарі)."
+
+msgid "Delivery is blocked on this day (🚚 in the calendar)."
+msgstr "Доставку заблоковано в цей день (🚚 у календарі)."
+
+msgid "%s: open"
+msgstr "%s: відкрито"
+
+msgid "%1$s: closed. %2$s"
+msgstr "%1$s: закрито. %2$s"
+
+msgid "The site time zone is UTC: if your shop is elsewhere, set your city in Settings → General → Timezone."
+msgstr "Часовий пояс сайту UTC: якщо магазин в іншому місці, виберіть своє місто в Налаштування → Загальні → Часовий пояс."
+
+msgid "Today at checkout (now %s):"
+msgstr "Сьогодні в оформленні замовлення (зараз %s):"
+
+msgid "It's too close to the pickup date to change it online — please contact us."
+msgstr "До дати самовивозу залишилось замало часу, щоб змінити її онлайн — зв’яжіться з нами."
+
+msgid "Your pickup date has been changed."
+msgstr "Дату вашого самовивозу змінено."
+
+msgid "Change pickup date"
+msgstr "Змінити дату самовивозу"
+
+msgid "Customer changed the pickup date: %1$s → %2$s"
+msgstr "Клієнт змінив дату самовивозу: %1$s → %2$s"
+
+msgid "Delivery possible today"
+msgstr "Доставка можлива вже сьогодні"
+
+msgid "Delivery possible from tomorrow"
+msgstr "Доставка можлива з завтрашнього дня"
+
