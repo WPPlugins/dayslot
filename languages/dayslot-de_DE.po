@@ -3528,3 +3528,336 @@ msgstr "Lieferung schon heute möglich"
 msgid "Delivery possible from tomorrow"
 msgstr "Lieferung ab morgen möglich"
 
+msgid "switched off"
+msgstr "ausgeschaltet"
+
+msgid "Send this e-mail"
+msgstr "Diese E-Mail senden"
+
+msgid "Untick to stop sending it. \"Send a test to me\" still works."
+msgstr "Abwählen, um sie nicht mehr zu senden. „Test an mich senden“ funktioniert weiterhin."
+
+msgid "Festive"
+msgstr "Festlich"
+
+msgid "Right away, when a customer asks for a login link."
+msgstr "Sofort, wenn ein Kunde einen Login-Link anfordert."
+
+msgid "Before the delivery, every day at the hour below."
+msgstr "Vor der Lieferung, täglich zur unten angegebenen Uhrzeit."
+
+msgid "Days before"
+msgstr "Tage vorher"
+
+msgid "At (hour)"
+msgstr "Um (Uhr)"
+
+msgid "Before the pickup, every day at the hour below (the same as the delivery reminder)."
+msgstr "Vor der Abholung, täglich zur unten angegebenen Uhrzeit (wie die Liefererinnerung)."
+
+msgid "When it is sent:"
+msgstr "Wann sie gesendet wird:"
+
+msgid "Also in WooCommerce → Settings → Emails."
+msgstr "Auch unter WooCommerce → Einstellungen → E-Mails."
+
+msgid "Right away, when a customer changes the date in My Account."
+msgstr "Sofort, wenn ein Kunde das Datum in „Mein Konto“ ändert."
+
+msgid "When you send it from the order (Order actions → Send \"Your order is ready\" e-mail), the orders list or the calendar."
+msgstr "Wenn Sie sie aus der Bestellung senden (Bestellaktionen → E-Mail „Ihre Bestellung ist fertig“ senden), aus der Bestellliste oder dem Kalender."
+
+msgid "After the delivery (completed orders): the days and the hour below."
+msgstr "Nach der Lieferung (abgeschlossene Bestellungen): Tage und Uhrzeit unten."
+
+msgid "Days after the delivery"
+msgstr "Tage nach der Lieferung"
+
+msgid "From (hour)"
+msgstr "Ab (Uhr)"
+
+msgid "days after the delivery (completed orders), from"
+msgstr "Tage nach der Lieferung (abgeschlossene Bestellungen), ab"
+
+msgid "Enable/Disable"
+msgstr "Aktivieren/Deaktivieren"
+
+msgid "Recipient(s)"
+msgstr "Empfänger"
+
+msgid "E-mail addresses separated by commas. Empty = %s."
+msgstr "E-Mail-Adressen, durch Kommas getrennt. Leer = %s."
+
+msgid "Texts and look"
+msgstr "Texte und Aussehen"
+
+msgid "The subject, text, contents and design of this e-mail are set in Delivery calendar → Settings → E-mails."
+msgstr "Betreff, Text, Inhalt und Design dieser E-Mail legen Sie unter Lieferkalender → Einstellungen → E-Mails fest."
+
+msgid "Right away, when you change the date or time of an order and choose to e-mail the customer."
+msgstr "Sofort, wenn Sie Datum oder Uhrzeit einer Bestellung ändern und den Kunden per E-Mail informieren."
+
+msgid "Phone app"
+msgstr "Handy-App"
+
+msgid "The price calculator on the phone (an icon on the home screen) with a personal link: prices, free times and booking a time for a customer."
+msgstr "Der Preisrechner auf dem Handy (Symbol auf dem Startbildschirm) mit persönlichem Link: Preise, freie Zeiten und Reservierung für einen Kunden."
+
+msgid "Tomorrow"
+msgstr "Morgen"
+
+msgid "Please choose a day."
+msgstr "Bitte wählen Sie einen Tag."
+
+msgid "Please enter the delivery address."
+msgstr "Bitte geben Sie die Lieferadresse ein."
+
+msgid "This address was not found. Write the street, number and city."
+msgstr "Diese Adresse wurde nicht gefunden. Geben Sie Straße, Hausnummer und Stadt ein."
+
+msgid "Any time that day"
+msgstr "Jederzeit an diesem Tag"
+
+msgid "Please write the customer's name."
+msgstr "Bitte geben Sie den Namen des Kunden ein."
+
+msgid "Booked in the phone app by %s"
+msgstr "Im Handy-App reserviert von %s"
+
+msgid "This link is switched off. Ask the shop for a new one."
+msgstr "Dieser Link ist deaktiviert. Bitten Sie den Shop um einen neuen."
+
+msgid "Street and number, city"
+msgstr "Straße und Hausnummer, Stadt"
+
+msgid "Other day"
+msgstr "Anderer Tag"
+
+msgid "Map"
+msgstr "Karte"
+
+msgid "Choose a time to book it or send the price to the customer."
+msgstr "Wählen Sie eine Uhrzeit, um sie zu reservieren oder dem Kunden den Preis zu senden."
+
+msgid "Copy for the customer"
+msgstr "Für den Kunden kopieren"
+
+msgid "Send"
+msgstr "Senden"
+
+msgid "Book this time"
+msgstr "Diese Zeit reservieren"
+
+msgid "Customer name"
+msgstr "Name des Kunden"
+
+msgid "Order description"
+msgstr "Beschreibung der Bestellung"
+
+msgid "e.g. 5 helium balloons, number 30, pink and gold"
+msgstr "z. B. 5 Heliumballons, Zahl 30, rosa und gold"
+
+msgid "Book"
+msgstr "Reservieren"
+
+msgid "Booked! The time is reserved in the delivery calendar."
+msgstr "Reserviert! Die Zeit ist im Lieferkalender eingetragen."
+
+msgid "New calculation"
+msgstr "Neue Berechnung"
+
+msgid "No internet connection."
+msgstr "Keine Internetverbindung."
+
+msgid "This link is switched off"
+msgstr "Dieser Link ist deaktiviert"
+
+msgid "Ask the shop for a new one."
+msgstr "Bitten Sie den Shop um einen neuen."
+
+msgid "The delivery price calculator on the phone, as an app: address and day → the price of every kind of delivery and the free times, a text for the customer, and booking the time in the delivery calendar with the customer's name, phone and a description. No login: each person gets a personal link. Products can be added to a booking later, in the calendar."
+msgstr "Der Lieferpreisrechner auf dem Handy als App: Adresse und Tag → Preis jeder Lieferart und freie Zeiten, ein Text für den Kunden und die Reservierung im Lieferkalender mit Name, Telefon und Beschreibung. Ohne Login: Jede Person bekommt einen persönlichen Link. Produkte fügen Sie der Reservierung später im Kalender hinzu."
+
+msgid "Without a delivery zone the app shows the prices of the price table only (no distance). Set the zone in Settings → Delivery zone."
+msgstr "Ohne Lieferzone zeigt die App nur die Preise der Preistabelle (ohne Entfernung). Legen Sie die Zone unter Einstellungen → Lieferzone fest."
+
+msgid "Add a person"
+msgstr "Person hinzufügen"
+
+msgid "Name, e.g. Anna"
+msgstr "Name, z. B. Anna"
+
+msgid "Create a link"
+msgstr "Link erstellen"
+
+msgid "People with the app"
+msgstr "Personen mit der App"
+
+msgid "Last used: %s"
+msgstr "Zuletzt verwendet: %s"
+
+msgid "Not used yet"
+msgstr "Noch nicht verwendet"
+
+msgid "QR code and link"
+msgstr "QR-Code und Link"
+
+msgid "Point the phone camera at the QR code and open the link (or send the link to the phone)."
+msgstr "Richten Sie die Handykamera auf den QR-Code und öffnen Sie den Link (oder senden Sie den Link aufs Handy)."
+
+msgid "iPhone: Share → Add to Home Screen. Android: menu ⋮ → Add to home screen / Install app."
+msgstr "iPhone: Teilen → Zum Home-Bildschirm. Android: Menü ⋮ → Zum Startbildschirm hinzufügen / App installieren."
+
+msgid "From now on the app opens from its icon, without any login."
+msgstr "Ab jetzt öffnet sich die App über ihr Symbol, ohne Login."
+
+msgid "Send via WhatsApp"
+msgstr "Per WhatsApp senden"
+
+msgid "Send by e-mail"
+msgstr "Per E-Mail senden"
+
+msgid "The link is like a key: whoever has it can check prices and book times. Don't post it publicly."
+msgstr "Der Link ist wie ein Schlüssel: Wer ihn hat, kann Preise prüfen und Zeiten reservieren. Nicht öffentlich teilen."
+
+msgid "Switch off"
+msgstr "Ausschalten"
+
+msgid "Switch on"
+msgstr "Einschalten"
+
+msgid "New link"
+msgstr "Neuer Link"
+
+msgid "The old link will stop working. Continue?"
+msgstr "Der alte Link funktioniert dann nicht mehr. Fortfahren?"
+
+msgid "Delete this person and their link?"
+msgstr "Diese Person und ihren Link löschen?"
+
+msgid "Starting point"
+msgstr "Startpunkt"
+
+msgid "Nearest"
+msgstr "Nächster"
+
+msgid "Choose the starting point by hand in the app"
+msgstr "Startpunkt in der App von Hand wählen"
+
+msgid "The starting points are your delivery zones (Settings → Delivery zone). Off: the price counts from the nearest zone, like at checkout. On: the app shows the zones as buttons (\"Nearest\" plus each zone) and the price counts from the chosen one — inside it the zone price, outside it the kilometres from its border."
+msgstr "Die Startpunkte sind Ihre Lieferzonen (Einstellungen → Lieferzone). Aus: Der Preis zählt ab der nächsten Zone, wie an der Kasse. An: Die App zeigt die Zonen als Buttons („Nächster“ und jede Zone), und der Preis zählt ab der gewählten — darin der Zonenpreis, außerhalb die Kilometer ab ihrer Grenze."
+
+msgid "Add at least two delivery zones (e.g. two shops or warehouses) for a choice to appear."
+msgstr "Fügen Sie mindestens zwei Lieferzonen hinzu (z. B. zwei Läden oder Lager), damit eine Auswahl erscheint."
+
+msgid "Points: %s"
+msgstr "Punkte: %s"
+
+msgid "Quick block"
+msgstr "Schnellsperre"
+
+msgid "Stop new orders for a while: a problem, a big order outside the site. Orders already placed stay."
+msgstr "Neue Bestellungen für eine Weile stoppen: ein Problem, ein großer Auftrag außerhalb der Website. Bestehende Bestellungen bleiben."
+
+msgid "From now:"
+msgstr "Ab jetzt:"
+
+msgid "1 hour"
+msgstr "1 Stunde"
+
+msgid "2 hours"
+msgstr "2 Stunden"
+
+msgid "4 hours"
+msgstr "4 Stunden"
+
+msgid "Until the end of today"
+msgstr "Bis Ende des Tages"
+
+msgid "Or your own hours on the day above:"
+msgstr "Oder eigene Zeiten am Tag oben:"
+
+msgid "What to stop"
+msgstr "Was stoppen"
+
+msgid "One hour or one interval: click it"
+msgstr "Eine Uhrzeit oder ein Zeitfenster: anklicken"
+
+msgid "Several hours at once"
+msgstr "Mehrere Stunden auf einmal"
+
+msgid "Blocked for new orders:"
+msgstr "Für neue Bestellungen gesperrt:"
+
+msgid "Everything"
+msgstr "Alles"
+
+msgid "All points"
+msgstr "Alle Punkte"
+
+msgid "Please check the day and the hours."
+msgstr "Bitte Tag und Uhrzeiten prüfen."
+
+msgid "This point does not offer this. Please choose another point or way of getting the order."
+msgstr "Dieser Punkt bietet das nicht an. Bitte wählen Sie einen anderen Punkt oder eine andere Art."
+
+msgid "Pickup at this point"
+msgstr "Abholung an diesem Punkt"
+
+msgid "Delivery from this point"
+msgstr "Lieferung von diesem Punkt"
+
+msgid "Hours"
+msgstr "Zeiten"
+
+msgid "The price counts from"
+msgstr "Preis zählt ab"
+
+msgid "the nearest zone"
+msgstr "der nächsten Zone"
+
+msgid "Days off and map position"
+msgstr "Ruhetage und Kartenposition"
+
+msgid "They put the nearest point first: in Google Maps right-click the place and click the numbers to copy them."
+msgstr "Damit steht der nächste Punkt oben: In Google Maps den Ort rechts anklicken und auf die Zahlen klicken, um sie zu kopieren."
+
+msgid "Remove this point"
+msgstr "Diesen Punkt entfernen"
+
+msgid "Your points"
+msgstr "Ihre Punkte"
+
+msgid "A point is your shop or warehouse. With no points there is one pickup place: the address above. Once you add a point, customers see the address of the point in the checkout and in e-mails."
+msgstr "Ein Punkt ist Ihr Laden oder Lager. Ohne Punkte gibt es einen Abholort: die Adresse oben. Sobald Sie einen Punkt hinzufügen, sehen Kunden dessen Adresse an der Kasse und in E-Mails."
+
+msgid "The pickup address above (%s) is not used now, because you have points."
+msgstr "Die Abholadresse oben (%s) wird jetzt nicht verwendet, weil Sie Punkte haben."
+
+msgid "Add it as a point"
+msgstr "Als Punkt hinzufügen"
+
+msgid "How points work"
+msgstr "Wie Punkte funktionieren"
+
+msgid "The customer chooses the point first"
+msgstr "Der Kunde wählt zuerst den Punkt"
+
+msgid "then delivery or pickup, as that point offers. Each point has its own hours and limits."
+msgstr "dann Lieferung oder Abholung, je nach Angebot des Punkts. Jeder Punkt hat eigene Zeiten und Limits."
+
+msgid "One delivery for the whole shop"
+msgstr "Eine Lieferung für den ganzen Shop"
+
+msgid "the customer chooses a point only for pickup."
+msgstr "der Kunde wählt einen Punkt nur für die Abholung."
+
+msgid "Add a point"
+msgstr "Punkt hinzufügen"
+
+msgid "One point: the customer has nothing to choose and sees its address. Two or more: the customer chooses. Empty pickup hours = the common opening hours below; empty delivery hours = all delivery times. For pickup to work, \"Customers can choose delivery or pickup\" above must be on. Remember to save."
+msgstr "Ein Punkt: Der Kunde hat keine Wahl und sieht dessen Adresse. Zwei oder mehr: Der Kunde wählt. Leere Abholzeiten = die gemeinsamen Öffnungszeiten unten; leere Lieferzeiten = alle Lieferzeiten. Damit die Abholung funktioniert, muss die Option zur Wahl von Lieferung oder Abholung oben aktiv sein. Speichern nicht vergessen."
+
+msgid "Point"
+msgstr "Punkt"
+

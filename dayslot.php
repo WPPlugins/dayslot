@@ -4,7 +4,7 @@
  * Plugin Name:       Dayslot – Delivery Date, Time Slots & Pickup for WooCommerce
  * Plugin URI:        https://creonix.pl/
  * Description:       Customers choose delivery or pickup, a date and a time at checkout (classic and block). Prices per time option and day type, daily and per-window limits, holidays and an order calendar with Google / Apple calendar sync.
- * Version:           1.1.14
+ * Version:           1.1.19
  * Author:            Creonix
  * Author URI:        https://creonix.pl
  * Requires at least: 6.2
@@ -70,10 +70,14 @@ if ( function_exists( 'dayslot_fs' ) ) {
         dayslot_fs()->add_filter( 'show_trial', '__return_false' );
         // After activation Dayslot opens its own setup wizard (includes/plugin.php), not the Freemius license page.
         dayslot_fs()->add_filter( 'redirect_on_activation', '__return_false' );
+        // Our logo on the Freemius screens (not the default plug picture).
+        dayslot_fs()->add_filter( 'plugin_icon', function () {
+            return dirname( __FILE__ ) . '/assets/dayslot-icon.png';
+        } );
         // Signal that SDK was initiated.
         do_action( 'dayslot_fs_loaded' );
     }
-    define( 'DAYSLOT_VERSION', '1.1.14' );
+    define( 'DAYSLOT_VERSION', '1.1.19' );
     define( 'DAYSLOT_FILE', __FILE__ );
     define( 'DAYSLOT_DIR', plugin_dir_path( __FILE__ ) );
     define( 'DAYSLOT_URL', plugin_dir_url( __FILE__ ) );

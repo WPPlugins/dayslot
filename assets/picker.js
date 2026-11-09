@@ -227,7 +227,39 @@
 			} );
 			dom.mode.body.appendChild( group );
 		}
+		/* Branches: only what the chosen point offers; another way is chosen by itself when needed. */
+		function fitPointModes() {
+			if ( ! dom.branch || ! points.length ) {
+				return;
+			}
+			var list = sortedPoints();
+			var cur = list.filter( function ( p ) {
+				return p.id === state.location;
+			} )[ 0 ];
+			if ( ! cur ) {
+				cur = list[ 0 ];
+				state.location = cur.id;
+			}
+			var allowed = modes.filter( function ( m ) {
+				return ! cur.modes || cur.modes.indexOf( m.id ) !== -1;
+			} );
+			if ( dom.mode ) {
+				dom.mode.body.querySelectorAll( '.dys-mode-btn' ).forEach( function ( b ) {
+					b.hidden = ! allowed.some( function ( m ) {
+						return m.id === b.getAttribute( 'data-mode' );
+					} );
+				} );
+			}
+			if ( allowed.length && ! allowed.some( function ( m ) {
+				return m.id === state.mode;
+			} ) ) {
+				state.mode = allowed[ 0 ].id;
+				state.slot = '';
+				state.variant = '';
+			}
+		}
 		function syncModes() {
+			fitPointModes();
 			if ( dom.mode ) {
 				dom.mode.body.querySelectorAll( '.dys-mode-btn' ).forEach( function ( b ) {
 					var on = b.getAttribute( 'data-mode' ) === state.mode;
@@ -464,7 +496,7 @@
 							state.slot = '';
 							state.variant = '';
 							view = null;
-							drawPoints();
+							syncModes();
 							drawCalendar();
 							emit();
 							loadTimes();

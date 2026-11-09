@@ -304,6 +304,157 @@ function dayslot_slot_is_blocked( $date, $slot, $blocked = null, $variant_id = '
 }
 
 /**
+ * Quick blocks from the calendar that are not over yet: array( id, date, from, to, mode, location, variant, slot ).
+ * Empty mode / location / variant = all. With a slot: only that one hour or interval of that one kind. They stop new orders for a while; orders already placed stay.
+ */
+function dayslot_quick_blocks() {
+	$today = dayslot_today()->format( 'Y-m-d' );
+	$out   = array();
+	foreach ( (array) dayslot_get_settings()['quick_blocks'] as $b ) {
+		if ( is_array( $b ) && isset( $b['date'], $b['from'], $b['to'] ) && $b['date'] >= $today ) {
+			$out[] = wp_parse_args(
+				$b,
+				array(
+					'id'       => '',
+					'mode'     => '',
+					'location' => '',
+					'variant'  => '',
+					'slot'     => '',
+				)
+			);
+		}
+	}
+	return $out;
+}
+
+/**
+ * Add a quick block. A time over midnight becomes two blocks (one for each date). "To" 23:59 = until the end of the day.
+ */
+function dayslot_quick_block_add( $date, $from, $to, $mode = '', $location = '', $variant = '' ) {
+	$day = dayslot_parse_date( $date );
+	if ( ! $day || ! dayslot_valid_time( $from ) || ! dayslot_valid_time( $to ) || $from === $to ) {
+		return false;
+	}
+	$mode  = in_array( $mode, array( 'delivery', 'pickup' ), true ) ? $mode : '';
+	$parts = $from < $to ? array( array( $date, $from, $to ) ) : array( array( $date, $from, '23:59' ), array( $day->modify( '+1 day' )->format( 'Y-m-d' ), '00:00', $to ) );
+	$list  = dayslot_quick_blocks();
+	foreach ( $parts as $part ) {
+		$list[] = array(
+			'id'       => strtolower( wp_generate_password( 8, false, false ) ),
+			'date'     => $part[0],
+			'from'     => $part[1],
+			'to'       => $part[2],
+			'mode'     => $mode,
+			'location' => (string) $location,
+			'variant'  => (string) $variant,
+			'slot'     => '',
+		);
+	}
+	dayslot_update_settings( array( 'quick_blocks' => $list ) );
+	return true;
+}
+
+/**
+ * Block one hour or interval of one kind on a date (other kinds keep their times).
+ */
+function dayslot_quick_block_slot( $date, $slot, $variant, $mode = 'delivery', $location = '' ) {
+	if ( ! dayslot_parse_date( $date ) || ! dayslot_valid_slot_key( $slot ) ) {
+		return false;
+	}
+	$list   = dayslot_quick_blocks();
+	$list[] = array(
+		'id'       => strtolower( wp_generate_password( 8, false, false ) ),
+		'date'     => $date,
+		'from'     => substr( $slot, 0, 5 ),
+		'to'       => substr( $slot, 0, 5 ),
+		'mode'     => 'pickup' === $mode ? 'pickup' : 'delivery',
+		'location' => (string) $location,
+		'variant'  => (string) $variant,
+		'slot'     => $slot,
+	);
+	dayslot_update_settings( array( 'quick_blocks' => $list ) );
+	return true;
+}
+
+function dayslot_quick_block_remove( $id ) {
+	$list = array();
+	foreach ( dayslot_quick_blocks() as $b ) {
+		if ( $b['id'] !== $id ) {
+			$list[] = $b;
+		}
+	}
+	dayslot_update_settings( array( 'quick_blocks' => $list ) );
+}
+
+/**
+ * Is a time of a kind, listed under a date, stopped by a quick block?
+ */
+function dayslot_quick_blocked( $date, $slot, $variant, $ctx ) {
+	$real  = dayslot_real_date( $date, $slot, $variant );
+	$range = false !== strpos( (string) $slot, '-' ) ? dayslot_slot_range( $slot ) : null;
+	$start = dayslot_minutes( $range ? $range[0] : substr( (string) $slot, 0, 5 ) );
+	$end   = $range ? dayslot_minutes( $range[1] ) : $start;
+	foreach ( dayslot_quick_blocks() as $b ) {
+		if ( ( '' !== $b['mode'] && $b['mode'] !== $ctx['mode'] ) || ( '' !== $b['location'] && $b['location'] !== $ctx['location'] ) || ( '' !== $b['variant'] && $b['variant'] !== $variant ) ) {
+			continue;
+		}
+		if ( '' !== $b['slot'] ) {
+			if ( $b['date'] === $date && $b['slot'] === $slot ) {
+				return true;
+			}
+			continue;
+		}
+		if ( $b['date'] !== $real ) {
+			continue;
+		}
+		$from = dayslot_minutes( $b['from'] );
+		$to   = '23:59' === $b['to'] ? 1440 : dayslot_minutes( $b['to'] );
+		if ( $range ? ( $start < $to && $end > $from ) : ( $start >= $from && $start < $to ) ) {
+			return true;
+		}
+	}
+	return false;
+}
+
+/**
+ * The calendar day a time really happens on: a night time after midnight = the next day.
+ */
+function dayslot_real_date( $date, $slot, $variant_id ) {
+	foreach ( dayslot_variants() as $v ) {
+		if ( $v['id'] === $variant_id && dayslot_night_next_day( $v, $slot ) ) {
+			return dayslot_parse_date( $date )->modify( '+1 day' )->format( 'Y-m-d' );
+		}
+	}
+	return $date;
+}
+
+// Times stopped by a quick block are not offered (delivery and pickup, whatever added them).
+add_filter(
+	'dayslot_time_options',
+	function ( $groups, $date, $ctx ) {
+		if ( ! $groups || ! dayslot_quick_blocks() ) {
+			return $groups;
+		}
+		$out = array();
+		foreach ( $groups as $g ) {
+			$keep = array();
+			foreach ( $g['options'] as $o ) {
+				if ( ! dayslot_quick_blocked( $date, $o['key'], $g['variant'], $ctx ) ) {
+					$keep[] = $o;
+				}
+			}
+			if ( $keep ) {
+				$g['options'] = $keep;
+				$out[]        = $g;
+			}
+		}
+		return $out;
+	},
+	900,
+	3
+);
+
+/**
  * Start of a slot on a date as DateTimeImmutable (site time zone).
  */
 function dayslot_slot_start( $date, $slot ) {

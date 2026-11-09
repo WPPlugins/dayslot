@@ -3528,3 +3528,336 @@ msgstr "Bezorging vandaag nog mogelijk"
 msgid "Delivery possible from tomorrow"
 msgstr "Bezorging mogelijk vanaf morgen"
 
+msgid "switched off"
+msgstr "uitgeschakeld"
+
+msgid "Send this e-mail"
+msgstr "Deze e-mail versturen"
+
+msgid "Untick to stop sending it. \"Send a test to me\" still works."
+msgstr "Vink uit om hem niet meer te versturen. ‘Stuur mij een test’ werkt nog steeds."
+
+msgid "Festive"
+msgstr "Feestelijk"
+
+msgid "Right away, when a customer asks for a login link."
+msgstr "Meteen, als een klant om een inloglink vraagt."
+
+msgid "Before the delivery, every day at the hour below."
+msgstr "Vóór de bezorging, elke dag op het uur hieronder."
+
+msgid "Days before"
+msgstr "Dagen ervoor"
+
+msgid "At (hour)"
+msgstr "Om (uur)"
+
+msgid "Before the pickup, every day at the hour below (the same as the delivery reminder)."
+msgstr "Vóór het afhalen, elke dag op het uur hieronder (hetzelfde als de bezorgherinnering)."
+
+msgid "When it is sent:"
+msgstr "Wanneer hij wordt verstuurd:"
+
+msgid "Also in WooCommerce → Settings → Emails."
+msgstr "Ook in WooCommerce → Instellingen → E-mails."
+
+msgid "Right away, when a customer changes the date in My Account."
+msgstr "Meteen, als een klant de datum wijzigt in Mijn account."
+
+msgid "When you send it from the order (Order actions → Send \"Your order is ready\" e-mail), the orders list or the calendar."
+msgstr "Als je hem verstuurt vanuit de bestelling (Bestelacties → E-mail ‘Je bestelling is klaar’ versturen), de bestellijst of de kalender."
+
+msgid "After the delivery (completed orders): the days and the hour below."
+msgstr "Na de bezorging (voltooide bestellingen): de dagen en het uur hieronder."
+
+msgid "Days after the delivery"
+msgstr "Dagen na de bezorging"
+
+msgid "From (hour)"
+msgstr "Vanaf (uur)"
+
+msgid "days after the delivery (completed orders), from"
+msgstr "dagen na de bezorging (voltooide bestellingen), vanaf"
+
+msgid "Enable/Disable"
+msgstr "In-/uitschakelen"
+
+msgid "Recipient(s)"
+msgstr "Ontvanger(s)"
+
+msgid "E-mail addresses separated by commas. Empty = %s."
+msgstr "E-mailadressen gescheiden door komma’s. Leeg = %s."
+
+msgid "Texts and look"
+msgstr "Teksten en uiterlijk"
+
+msgid "The subject, text, contents and design of this e-mail are set in Delivery calendar → Settings → E-mails."
+msgstr "Onderwerp, tekst, inhoud en ontwerp van deze e-mail stel je in bij Bezorgkalender → Instellingen → E-mails."
+
+msgid "Right away, when you change the date or time of an order and choose to e-mail the customer."
+msgstr "Meteen, als je datum of tijd van een bestelling wijzigt en de klant wilt mailen."
+
+msgid "Phone app"
+msgstr "Telefoon-app"
+
+msgid "The price calculator on the phone (an icon on the home screen) with a personal link: prices, free times and booking a time for a customer."
+msgstr "De prijscalculator op de telefoon (icoon op het beginscherm) met een persoonlijke link: prijzen, vrije tijden en een tijd reserveren voor een klant."
+
+msgid "Tomorrow"
+msgstr "Morgen"
+
+msgid "Please choose a day."
+msgstr "Kies een dag."
+
+msgid "Please enter the delivery address."
+msgstr "Vul het bezorgadres in."
+
+msgid "This address was not found. Write the street, number and city."
+msgstr "Dit adres is niet gevonden. Vul straat, huisnummer en plaats in."
+
+msgid "Any time that day"
+msgstr "Op elk moment die dag"
+
+msgid "Please write the customer's name."
+msgstr "Vul de naam van de klant in."
+
+msgid "Booked in the phone app by %s"
+msgstr "Gereserveerd in de telefoon-app door %s"
+
+msgid "This link is switched off. Ask the shop for a new one."
+msgstr "Deze link is uitgeschakeld. Vraag de winkel om een nieuwe."
+
+msgid "Street and number, city"
+msgstr "Straat en huisnummer, plaats"
+
+msgid "Other day"
+msgstr "Andere dag"
+
+msgid "Map"
+msgstr "Kaart"
+
+msgid "Choose a time to book it or send the price to the customer."
+msgstr "Kies een tijd om die te reserveren of de prijs naar de klant te sturen."
+
+msgid "Copy for the customer"
+msgstr "Kopiëren voor de klant"
+
+msgid "Send"
+msgstr "Versturen"
+
+msgid "Book this time"
+msgstr "Deze tijd reserveren"
+
+msgid "Customer name"
+msgstr "Naam van de klant"
+
+msgid "Order description"
+msgstr "Omschrijving van de bestelling"
+
+msgid "e.g. 5 helium balloons, number 30, pink and gold"
+msgstr "bijv. 5 heliumballonnen, cijfer 30, roze en goud"
+
+msgid "Book"
+msgstr "Reserveren"
+
+msgid "Booked! The time is reserved in the delivery calendar."
+msgstr "Gereserveerd! De tijd staat in de bezorgkalender."
+
+msgid "New calculation"
+msgstr "Nieuwe berekening"
+
+msgid "No internet connection."
+msgstr "Geen internetverbinding."
+
+msgid "This link is switched off"
+msgstr "Deze link is uitgeschakeld"
+
+msgid "Ask the shop for a new one."
+msgstr "Vraag de winkel om een nieuwe."
+
+msgid "The delivery price calculator on the phone, as an app: address and day → the price of every kind of delivery and the free times, a text for the customer, and booking the time in the delivery calendar with the customer's name, phone and a description. No login: each person gets a personal link. Products can be added to a booking later, in the calendar."
+msgstr "De bezorgprijscalculator op de telefoon, als app: adres en dag → de prijs van elke soort bezorging en de vrije tijden, een tekst voor de klant en de tijd reserveren in de bezorgkalender met naam, telefoon en omschrijving. Zonder inloggen: iedereen krijgt een persoonlijke link. Producten voeg je later toe in de kalender."
+
+msgid "Without a delivery zone the app shows the prices of the price table only (no distance). Set the zone in Settings → Delivery zone."
+msgstr "Zonder bezorgzone toont de app alleen de prijzen uit de tabel (zonder afstand). Stel de zone in bij Instellingen → Bezorgzone."
+
+msgid "Add a person"
+msgstr "Persoon toevoegen"
+
+msgid "Name, e.g. Anna"
+msgstr "Naam, bijv. Anna"
+
+msgid "Create a link"
+msgstr "Link maken"
+
+msgid "People with the app"
+msgstr "Personen met de app"
+
+msgid "Last used: %s"
+msgstr "Laatst gebruikt: %s"
+
+msgid "Not used yet"
+msgstr "Nog niet gebruikt"
+
+msgid "QR code and link"
+msgstr "QR-code en link"
+
+msgid "Point the phone camera at the QR code and open the link (or send the link to the phone)."
+msgstr "Richt de camera van de telefoon op de QR-code en open de link (of stuur de link naar de telefoon)."
+
+msgid "iPhone: Share → Add to Home Screen. Android: menu ⋮ → Add to home screen / Install app."
+msgstr "iPhone: Deel → Zet op beginscherm. Android: menu ⋮ → Toevoegen aan startscherm / App installeren."
+
+msgid "From now on the app opens from its icon, without any login."
+msgstr "Vanaf nu opent de app via het icoon, zonder inloggen."
+
+msgid "Send via WhatsApp"
+msgstr "Versturen via WhatsApp"
+
+msgid "Send by e-mail"
+msgstr "Versturen per e-mail"
+
+msgid "The link is like a key: whoever has it can check prices and book times. Don't post it publicly."
+msgstr "De link is als een sleutel: wie hem heeft, kan prijzen bekijken en tijden reserveren. Niet openbaar delen."
+
+msgid "Switch off"
+msgstr "Uitschakelen"
+
+msgid "Switch on"
+msgstr "Inschakelen"
+
+msgid "New link"
+msgstr "Nieuwe link"
+
+msgid "The old link will stop working. Continue?"
+msgstr "De oude link werkt dan niet meer. Doorgaan?"
+
+msgid "Delete this person and their link?"
+msgstr "Deze persoon en de link verwijderen?"
+
+msgid "Starting point"
+msgstr "Vertrekpunt"
+
+msgid "Nearest"
+msgstr "Dichtstbijzijnde"
+
+msgid "Choose the starting point by hand in the app"
+msgstr "Vertrekpunt met de hand kiezen in de app"
+
+msgid "The starting points are your delivery zones (Settings → Delivery zone). Off: the price counts from the nearest zone, like at checkout. On: the app shows the zones as buttons (\"Nearest\" plus each zone) and the price counts from the chosen one — inside it the zone price, outside it the kilometres from its border."
+msgstr "De vertrekpunten zijn je bezorgzones (Instellingen → Bezorgzone). Uit: de prijs telt vanaf de dichtstbijzijnde zone, zoals bij het afrekenen. Aan: de app toont de zones als knoppen (‘Dichtstbijzijnde’ en elke zone) en de prijs telt vanaf de gekozen zone — binnen de zone de zoneprijs, erbuiten de kilometers vanaf de grens."
+
+msgid "Add at least two delivery zones (e.g. two shops or warehouses) for a choice to appear."
+msgstr "Voeg minstens twee bezorgzones toe (bijv. twee winkels of magazijnen) zodat er een keuze verschijnt."
+
+msgid "Points: %s"
+msgstr "Punten: %s"
+
+msgid "Quick block"
+msgstr "Snelle blokkade"
+
+msgid "Stop new orders for a while: a problem, a big order outside the site. Orders already placed stay."
+msgstr "Stop nieuwe bestellingen even: een probleem, een grote bestelling buiten de site. Geplaatste bestellingen blijven."
+
+msgid "From now:"
+msgstr "Vanaf nu:"
+
+msgid "1 hour"
+msgstr "1 uur"
+
+msgid "2 hours"
+msgstr "2 uur"
+
+msgid "4 hours"
+msgstr "4 uur"
+
+msgid "Until the end of today"
+msgstr "Tot het einde van de dag"
+
+msgid "Or your own hours on the day above:"
+msgstr "Of eigen uren op de dag hierboven:"
+
+msgid "What to stop"
+msgstr "Wat stoppen"
+
+msgid "One hour or one interval: click it"
+msgstr "Eén tijd of één tijdvak: klik erop"
+
+msgid "Several hours at once"
+msgstr "Meerdere uren tegelijk"
+
+msgid "Blocked for new orders:"
+msgstr "Geblokkeerd voor nieuwe bestellingen:"
+
+msgid "Everything"
+msgstr "Alles"
+
+msgid "All points"
+msgstr "Alle punten"
+
+msgid "Please check the day and the hours."
+msgstr "Controleer de dag en de uren."
+
+msgid "This point does not offer this. Please choose another point or way of getting the order."
+msgstr "Dit punt biedt dit niet aan. Kies een ander punt of een andere manier."
+
+msgid "Pickup at this point"
+msgstr "Afhalen op dit punt"
+
+msgid "Delivery from this point"
+msgstr "Bezorging vanaf dit punt"
+
+msgid "Hours"
+msgstr "Uren"
+
+msgid "The price counts from"
+msgstr "De prijs telt vanaf"
+
+msgid "the nearest zone"
+msgstr "de dichtstbijzijnde zone"
+
+msgid "Days off and map position"
+msgstr "Vrije dagen en kaartpositie"
+
+msgid "They put the nearest point first: in Google Maps right-click the place and click the numbers to copy them."
+msgstr "Daarmee komt het dichtstbijzijnde punt eerst: klik in Google Maps rechts op de plek en klik op de cijfers om ze te kopiëren."
+
+msgid "Remove this point"
+msgstr "Dit punt verwijderen"
+
+msgid "Your points"
+msgstr "Je punten"
+
+msgid "A point is your shop or warehouse. With no points there is one pickup place: the address above. Once you add a point, customers see the address of the point in the checkout and in e-mails."
+msgstr "Een punt is je winkel of magazijn. Zonder punten is er één afhaalplek: het adres hierboven. Zodra je een punt toevoegt, zien klanten het adres ervan bij het afrekenen en in e-mails."
+
+msgid "The pickup address above (%s) is not used now, because you have points."
+msgstr "Het afhaaladres hierboven (%s) wordt nu niet gebruikt, omdat je punten hebt."
+
+msgid "Add it as a point"
+msgstr "Toevoegen als punt"
+
+msgid "How points work"
+msgstr "Hoe punten werken"
+
+msgid "The customer chooses the point first"
+msgstr "De klant kiest eerst het punt"
+
+msgid "then delivery or pickup, as that point offers. Each point has its own hours and limits."
+msgstr "daarna bezorging of afhalen, zoals dat punt aanbiedt. Elk punt heeft eigen uren en limieten."
+
+msgid "One delivery for the whole shop"
+msgstr "Eén bezorging voor de hele winkel"
+
+msgid "the customer chooses a point only for pickup."
+msgstr "de klant kiest alleen een punt voor afhalen."
+
+msgid "Add a point"
+msgstr "Punt toevoegen"
+
+msgid "One point: the customer has nothing to choose and sees its address. Two or more: the customer chooses. Empty pickup hours = the common opening hours below; empty delivery hours = all delivery times. For pickup to work, \"Customers can choose delivery or pickup\" above must be on. Remember to save."
+msgstr "Eén punt: de klant hoeft niets te kiezen en ziet het adres. Twee of meer: de klant kiest. Lege afhaaluren = de gezamenlijke openingstijden hieronder; lege bezorguren = alle bezorgtijden. Voor afhalen moet de optie om bezorgen of afhalen te kiezen hierboven aan staan. Vergeet niet op te slaan."
+
+msgid "Point"
+msgstr "Punt"
+

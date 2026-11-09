@@ -29,7 +29,13 @@ function dayslot_unavailable_dates( $ctx = array() ) {
 	$closed  = dayslot_closed_weekdays( $ctx );
 	$blocked = array_flip( dayslot_blocked_dates() );
 	$slots   = dayslot_blocked_slots();
-	$out     = array();
+	$quick   = array();
+	foreach ( dayslot_quick_blocks() as $b ) {
+		$quick[ $b['date'] ] = true;
+		// A night listed under the day before can run out too.
+		$quick[ gmdate( 'Y-m-d', strtotime( $b['date'] . ' -1 day' ) ) ] = true;
+	}
+	$out = array();
 	// When rescheduling, the order's own place on its date is free for it.
 	$own = $ctx['exclude_order'] ? wc_get_order( $ctx['exclude_order'] ) : null;
 	$own = $own ? (string) $own->get_meta( DAYSLOT_META ) : '';
@@ -50,7 +56,7 @@ function dayslot_unavailable_dates( $ctx = array() ) {
 			continue;
 		}
 		// Only days with bookings, blocked times, or today (minimum notice) can run out of times.
-		if ( dayslot_feature_on( 'times' ) && dayslot_mode_has_times( $ctx['mode'] ) && ( $busy || 0 === $i || isset( $slots[ $key ] ) || isset( $slots[ strtolower( $day->format( 'D' ) ) ] ) || $key === $today->format( 'Y-m-d' ) || ! empty( $ctx['check_all'] ) ) ) {
+		if ( dayslot_feature_on( 'times' ) && dayslot_mode_has_times( $ctx['mode'] ) && ( $busy || 0 === $i || isset( $slots[ $key ] ) || isset( $quick[ $key ] ) || isset( $slots[ strtolower( $day->format( 'D' ) ) ] ) || $key === $today->format( 'Y-m-d' ) || ! empty( $ctx['check_all'] ) ) ) {
 			if ( ! dayslot_date_has_free_time( $key, $ctx ) ) {
 				$out[] = $key;
 			}
@@ -129,7 +135,7 @@ function dayslot_day_closed_reason( $date, $ctx = array() ) {
 			++$all;
 			if ( ! $start || $start < $cutoff ) {
 				++$late;
-			} elseif ( dayslot_slot_is_blocked( $date, $key, $blocked, $v['id'] ) ) {
+			} elseif ( dayslot_slot_is_blocked( $date, $key, $blocked, $v['id'] ) || dayslot_quick_blocked( $date, $key, $v['id'], $ctx ) ) {
 				++$closed;
 			}
 		}

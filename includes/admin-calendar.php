@@ -99,6 +99,7 @@ add_action(
 					'dayLimit'   => (int) $s['max_per_day'],
 					'hours'      => dayslot_calendar_hours(),
 					'pro'        => dayslot_is_pro(),
+					'points'     => (object) apply_filters( 'dayslot_calendar_points', array() ),
 					'i18n'       => array(
 						'month'        => __( 'Month', 'dayslot' ),
 						'week'         => __( 'Week', 'dayslot' ),
@@ -124,6 +125,22 @@ add_action(
 						/* translators: %d: number of blocked time windows */
 						'blockedTimes' => __( '%d times blocked', 'dayslot' ),
 						'unblockTimes' => __( 'Unblock the times', 'dayslot' ),
+						'quickBlock'   => __( 'Quick block', 'dayslot' ),
+						'quickHelp'    => __( 'Stop new orders for a while: a problem, a big order outside the site. Orders already placed stay.', 'dayslot' ),
+						'quickNow'     => __( 'From now:', 'dayslot' ),
+						'quick1'       => __( '1 hour', 'dayslot' ),
+						'quick2'       => __( '2 hours', 'dayslot' ),
+						'quick4'       => __( '4 hours', 'dayslot' ),
+						'quickEnd'     => __( 'Until the end of today', 'dayslot' ),
+						'quickOwn'     => __( 'Or your own hours on the day above:', 'dayslot' ),
+						'quickWhat'    => __( 'What to stop', 'dayslot' ),
+						'quickSlots'   => __( 'One hour or one interval: click it', 'dayslot' ),
+						'quickRange'   => __( 'Several hours at once', 'dayslot' ),
+						'quickActive'  => __( 'Blocked for new orders:', 'dayslot' ),
+						'quickAll'     => __( 'Everything', 'dayslot' ),
+						'quickPoints'  => __( 'All points', 'dayslot' ),
+						'quickFrom'    => __( 'From', 'dayslot' ),
+						'quickTo'      => __( 'To', 'dayslot' ),
 						'closed'       => __( 'Closed', 'dayslot' ),
 						'full'         => __( 'Full', 'dayslot' ),
 						'delivery'     => __( 'Delivery', 'dayslot' ),
@@ -284,10 +301,23 @@ add_action(
 		$days    = array();
 		$last    = dayslot_parse_date( $end );
 		for ( $d = dayslot_parse_date( $start ), $i = 0; $d <= $last && $i < 70; $d = $d->modify( '+1 day' ), $i++ ) {
-			$key          = $d->format( 'Y-m-d' );
+			$key = $d->format( 'Y-m-d' );
+			// All delivery counts of the day (with branches each point has its own).
+			$delivery = array(
+				'total' => 0,
+				'slots' => array(),
+			);
+			foreach ( isset( $occ[ $key ] ) ? $occ[ $key ] : array() as $pool => $row ) {
+				if ( 0 === strpos( $pool, 'delivery' ) ) {
+					$delivery['total'] += $row['total'];
+					foreach ( $row['slots'] as $slot => $n ) {
+						$delivery['slots'][ $slot ] = ( isset( $delivery['slots'][ $slot ] ) ? $delivery['slots'][ $slot ] : 0 ) + $n;
+					}
+				}
+			}
 			$days[ $key ] = array(
-				'count'        => isset( $occ[ $key ]['delivery'] ) ? $occ[ $key ]['delivery']['total'] : 0,
-				'slots'        => isset( $occ[ $key ]['delivery'] ) ? $occ[ $key ]['delivery']['slots'] : (object) array(),
+				'count'        => $delivery['total'],
+				'slots'        => $delivery['slots'] ? $delivery['slots'] : (object) array(),
 				'blocked'      => in_array( $key, $blocked, true ),
 				'closed'       => in_array( (int) $d->format( 'w' ), $closed, true ),
 				'blockedSlots' => isset( $bslots[ $key ] ) ? $bslots[ $key ] : array(),
@@ -340,6 +370,7 @@ add_action(
 				'events'  => array_values( $events ),
 				'days'    => $days,
 				'windows' => $windows,
+				'quick'   => dayslot_quick_blocks(),
 			)
 		);
 	}
@@ -412,6 +443,85 @@ function dayslot_toggle_block( $date, $slot = '', $only_slots = false ) {
 		dayslot_update_settings( $changes );
 	}
 }
+
+/**
+ * Every hour and interval of a date, kind by kind, for the quick block panel.
+ */
+add_action(
+	'wp_ajax_dayslot_cal_quick_times',
+	function () {
+		dayslot_calendar_check( 'manage_woocommerce' );
+		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- checked in dayslot_calendar_check().
+		$date     = isset( $_REQUEST['date'] ) ? sanitize_text_field( wp_unslash( $_REQUEST['date'] ) ) : '';
+		$location = isset( $_REQUEST['location'] ) ? sanitize_key( wp_unslash( $_REQUEST['location'] ) ) : '';
+		// phpcs:enable
+		if ( ! dayslot_parse_date( $date ) ) {
+			wp_send_json_error( array( 'message' => 'Bad date' ), 400 );
+		}
+		$kinds = array();
+		foreach ( dayslot_variants() as $v ) {
+			$slots = array();
+			foreach ( dayslot_variant_slots( $v ) as $key ) {
+				$next    = dayslot_night_next_day( $v, $key );
+				$slots[] = array(
+					'key'   => $key,
+					/* translators: %s: time after midnight, e.g. 01:30 */
+					'label' => $next ? sprintf( __( '%s (after midnight)', 'dayslot' ), $key ) : dayslot_format_slot( $key ),
+				);
+			}
+			if ( $slots ) {
+				$kinds[] = array(
+					'id'    => $v['id'],
+					'label' => $v['label'],
+					'mode'  => 'delivery',
+					'slots' => $slots,
+				);
+			}
+		}
+		wp_send_json_success( array( 'kinds' => apply_filters( 'dayslot_quick_block_kinds', $kinds, $date, $location ) ) );
+	}
+);
+
+/**
+ * Quick block: add (a preset from now, a day and hours, or one hour / interval) or remove.
+ */
+add_action(
+	'wp_ajax_dayslot_cal_quick_block',
+	function () {
+		dayslot_calendar_check( 'manage_woocommerce' );
+		// phpcs:disable WordPress.Security.NonceVerification.Missing -- checked in dayslot_calendar_check().
+		$remove = isset( $_POST['remove'] ) ? sanitize_key( wp_unslash( $_POST['remove'] ) ) : '';
+		if ( '' !== $remove ) {
+			dayslot_quick_block_remove( $remove );
+			wp_send_json_success();
+		}
+		$preset   = isset( $_POST['preset'] ) ? sanitize_key( wp_unslash( $_POST['preset'] ) ) : '';
+		$mode     = isset( $_POST['mode'] ) ? sanitize_key( wp_unslash( $_POST['mode'] ) ) : '';
+		$location = isset( $_POST['location'] ) ? sanitize_key( wp_unslash( $_POST['location'] ) ) : '';
+		$date     = isset( $_POST['date'] ) ? sanitize_text_field( wp_unslash( $_POST['date'] ) ) : '';
+		$from     = isset( $_POST['from'] ) ? sanitize_text_field( wp_unslash( $_POST['from'] ) ) : '';
+		$to       = isset( $_POST['to'] ) ? sanitize_text_field( wp_unslash( $_POST['to'] ) ) : '';
+		$variant  = isset( $_POST['variant'] ) ? sanitize_key( wp_unslash( $_POST['variant'] ) ) : '';
+		$slot     = isset( $_POST['slot'] ) ? sanitize_text_field( wp_unslash( $_POST['slot'] ) ) : '';
+		// phpcs:enable
+		if ( '' !== $slot ) {
+			if ( ! dayslot_quick_block_slot( $date, $slot, $variant, $mode, $location ) ) {
+				wp_send_json_error( array( 'message' => __( 'Please check the day and the hours.', 'dayslot' ) ), 400 );
+			}
+			wp_send_json_success();
+		}
+		if ( '' !== $preset ) {
+			$now  = current_datetime();
+			$date = $now->format( 'Y-m-d' );
+			$from = $now->format( 'H:i' );
+			$to   = 'end' === $preset ? '23:59' : $now->modify( '+' . absint( $preset ) . ' hours' )->format( 'H:i' );
+		}
+		if ( ! dayslot_quick_block_add( $date, $from, $to, $mode, $location, $variant ) ) {
+			wp_send_json_error( array( 'message' => __( 'Please check the day and the hours.', 'dayslot' ) ), 400 );
+		}
+		wp_send_json_success();
+	}
+);
 
 /**
  * Block / unblock a day or a time window.

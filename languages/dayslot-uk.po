@@ -3528,3 +3528,336 @@ msgstr "Доставка можлива вже сьогодні"
 msgid "Delivery possible from tomorrow"
 msgstr "Доставка можлива з завтрашнього дня"
 
+msgid "switched off"
+msgstr "вимкнено"
+
+msgid "Send this e-mail"
+msgstr "Надсилати цей лист"
+
+msgid "Untick to stop sending it. \"Send a test to me\" still works."
+msgstr "Зніміть позначку, щоб більше не надсилати. «Надіслати тест мені» працює й надалі."
+
+msgid "Festive"
+msgstr "Святковий"
+
+msgid "Right away, when a customer asks for a login link."
+msgstr "Одразу, коли покупець просить посилання для входу."
+
+msgid "Before the delivery, every day at the hour below."
+msgstr "Перед доставкою, щодня о годині, вказаній нижче."
+
+msgid "Days before"
+msgstr "Днів до"
+
+msgid "At (hour)"
+msgstr "О (годині)"
+
+msgid "Before the pickup, every day at the hour below (the same as the delivery reminder)."
+msgstr "Перед самовивозом, щодня о годині, вказаній нижче (тій самій, що й нагадування про доставку)."
+
+msgid "When it is sent:"
+msgstr "Коли надсилається:"
+
+msgid "Also in WooCommerce → Settings → Emails."
+msgstr "Також у WooCommerce → Налаштування → Листи."
+
+msgid "Right away, when a customer changes the date in My Account."
+msgstr "Одразу, коли покупець змінює дату в «Моєму акаунті»."
+
+msgid "When you send it from the order (Order actions → Send \"Your order is ready\" e-mail), the orders list or the calendar."
+msgstr "Коли ви надсилаєте його із замовлення (Дії із замовленням → Надіслати лист «Замовлення готове»), зі списку замовлень або з календаря."
+
+msgid "After the delivery (completed orders): the days and the hour below."
+msgstr "Після доставки (виконані замовлення): дні й година, вказані нижче."
+
+msgid "Days after the delivery"
+msgstr "Днів після доставки"
+
+msgid "From (hour)"
+msgstr "З (години)"
+
+msgid "days after the delivery (completed orders), from"
+msgstr "днів після доставки (виконані замовлення), з"
+
+msgid "Enable/Disable"
+msgstr "Увімкнути/Вимкнути"
+
+msgid "Recipient(s)"
+msgstr "Одержувач(і)"
+
+msgid "E-mail addresses separated by commas. Empty = %s."
+msgstr "Адреси e-mail через кому. Порожньо = %s."
+
+msgid "Texts and look"
+msgstr "Тексти й вигляд"
+
+msgid "The subject, text, contents and design of this e-mail are set in Delivery calendar → Settings → E-mails."
+msgstr "Тему, текст, вміст і дизайн цього листа налаштовують у Календар доставок → Налаштування → Листи."
+
+msgid "Right away, when you change the date or time of an order and choose to e-mail the customer."
+msgstr "Одразу, коли ви змінюєте дату чи час замовлення й обираєте повідомити покупця."
+
+msgid "Phone app"
+msgstr "Застосунок для телефона"
+
+msgid "The price calculator on the phone (an icon on the home screen) with a personal link: prices, free times and booking a time for a customer."
+msgstr "Калькулятор ціни на телефоні (значок на головному екрані) з особистим посиланням: ціни, вільний час і бронювання для покупця."
+
+msgid "Tomorrow"
+msgstr "Завтра"
+
+msgid "Please choose a day."
+msgstr "Оберіть день."
+
+msgid "Please enter the delivery address."
+msgstr "Введіть адресу доставки."
+
+msgid "This address was not found. Write the street, number and city."
+msgstr "Цю адресу не знайдено. Напишіть вулицю, номер і місто."
+
+msgid "Any time that day"
+msgstr "Будь-коли цього дня"
+
+msgid "Please write the customer's name."
+msgstr "Напишіть ім’я покупця."
+
+msgid "Booked in the phone app by %s"
+msgstr "Заброньовано в застосунку на телефоні: %s"
+
+msgid "This link is switched off. Ask the shop for a new one."
+msgstr "Це посилання вимкнено. Попросіть у магазину нове."
+
+msgid "Street and number, city"
+msgstr "Вулиця й номер, місто"
+
+msgid "Other day"
+msgstr "Інший день"
+
+msgid "Map"
+msgstr "Мапа"
+
+msgid "Choose a time to book it or send the price to the customer."
+msgstr "Оберіть час, щоб забронювати його або надіслати ціну покупцю."
+
+msgid "Copy for the customer"
+msgstr "Скопіювати для покупця"
+
+msgid "Send"
+msgstr "Надіслати"
+
+msgid "Book this time"
+msgstr "Забронювати цей час"
+
+msgid "Customer name"
+msgstr "Ім’я покупця"
+
+msgid "Order description"
+msgstr "Опис замовлення"
+
+msgid "e.g. 5 helium balloons, number 30, pink and gold"
+msgstr "напр. 5 кульок із гелієм, цифра 30, рожево-золоті"
+
+msgid "Book"
+msgstr "Забронювати"
+
+msgid "Booked! The time is reserved in the delivery calendar."
+msgstr "Заброньовано! Час зайнято в календарі доставок."
+
+msgid "New calculation"
+msgstr "Новий розрахунок"
+
+msgid "No internet connection."
+msgstr "Немає з’єднання з інтернетом."
+
+msgid "This link is switched off"
+msgstr "Це посилання вимкнено"
+
+msgid "Ask the shop for a new one."
+msgstr "Попросіть у магазину нове."
+
+msgid "The delivery price calculator on the phone, as an app: address and day → the price of every kind of delivery and the free times, a text for the customer, and booking the time in the delivery calendar with the customer's name, phone and a description. No login: each person gets a personal link. Products can be added to a booking later, in the calendar."
+msgstr "Калькулятор ціни доставки на телефоні як застосунок: адреса й день → ціна кожного виду доставки й вільний час, текст для покупця та бронювання часу в календарі з ім’ям, телефоном і описом. Без входу: кожна людина отримує особисте посилання. Товари до броні додаються пізніше в календарі."
+
+msgid "Without a delivery zone the app shows the prices of the price table only (no distance). Set the zone in Settings → Delivery zone."
+msgstr "Без зони доставки застосунок показує лише ціни з таблиці (без відстані). Налаштуйте зону в Налаштування → Зона доставки."
+
+msgid "Add a person"
+msgstr "Додати людину"
+
+msgid "Name, e.g. Anna"
+msgstr "Ім’я, напр. Анна"
+
+msgid "Create a link"
+msgstr "Створити посилання"
+
+msgid "People with the app"
+msgstr "Люди із застосунком"
+
+msgid "Last used: %s"
+msgstr "Востаннє: %s"
+
+msgid "Not used yet"
+msgstr "Ще не використовувався"
+
+msgid "QR code and link"
+msgstr "QR-код і посилання"
+
+msgid "Point the phone camera at the QR code and open the link (or send the link to the phone)."
+msgstr "Наведіть камеру телефона на QR-код і відкрийте посилання (або надішліть посилання на телефон)."
+
+msgid "iPhone: Share → Add to Home Screen. Android: menu ⋮ → Add to home screen / Install app."
+msgstr "iPhone: Поділитися → На початковий екран. Android: меню ⋮ → Додати на головний екран / Установити застосунок."
+
+msgid "From now on the app opens from its icon, without any login."
+msgstr "Відтепер застосунок відкривається зі значка, без входу."
+
+msgid "Send via WhatsApp"
+msgstr "Надіслати у WhatsApp"
+
+msgid "Send by e-mail"
+msgstr "Надіслати листом"
+
+msgid "The link is like a key: whoever has it can check prices and book times. Don't post it publicly."
+msgstr "Посилання — як ключ: хто його має, може дивитися ціни й бронювати. Не публікуйте його."
+
+msgid "Switch off"
+msgstr "Вимкнути"
+
+msgid "Switch on"
+msgstr "Увімкнути"
+
+msgid "New link"
+msgstr "Нове посилання"
+
+msgid "The old link will stop working. Continue?"
+msgstr "Старе посилання перестане працювати. Продовжити?"
+
+msgid "Delete this person and their link?"
+msgstr "Видалити цю людину та її посилання?"
+
+msgid "Starting point"
+msgstr "Точка відправлення"
+
+msgid "Nearest"
+msgstr "Найближча"
+
+msgid "Choose the starting point by hand in the app"
+msgstr "Обирати точку відправлення вручну в застосунку"
+
+msgid "The starting points are your delivery zones (Settings → Delivery zone). Off: the price counts from the nearest zone, like at checkout. On: the app shows the zones as buttons (\"Nearest\" plus each zone) and the price counts from the chosen one — inside it the zone price, outside it the kilometres from its border."
+msgstr "Точки відправлення — це ваші зони доставки (Налаштування → Зона доставки). Вимкнено: ціна рахується від найближчої зони, як на оформленні. Увімкнено: застосунок показує зони кнопками («Найближча» і кожна зона), і ціна рахується від обраної — всередині ціна зони, поза нею кілометри від її межі."
+
+msgid "Add at least two delivery zones (e.g. two shops or warehouses) for a choice to appear."
+msgstr "Додайте щонайменше дві зони доставки (напр. два магазини чи склади), щоб з’явився вибір."
+
+msgid "Points: %s"
+msgstr "Точки: %s"
+
+msgid "Quick block"
+msgstr "Швидке блокування"
+
+msgid "Stop new orders for a while: a problem, a big order outside the site. Orders already placed stay."
+msgstr "Зупиніть нові замовлення на якийсь час: проблема, велике замовлення поза сайтом. Вже зроблені замовлення залишаються."
+
+msgid "From now:"
+msgstr "Відтепер:"
+
+msgid "1 hour"
+msgstr "1 година"
+
+msgid "2 hours"
+msgstr "2 години"
+
+msgid "4 hours"
+msgstr "4 години"
+
+msgid "Until the end of today"
+msgstr "До кінця дня"
+
+msgid "Or your own hours on the day above:"
+msgstr "Або свої години в день вище:"
+
+msgid "What to stop"
+msgstr "Що зупинити"
+
+msgid "One hour or one interval: click it"
+msgstr "Одна година або один інтервал: натисніть на нього"
+
+msgid "Several hours at once"
+msgstr "Кілька годин одразу"
+
+msgid "Blocked for new orders:"
+msgstr "Заблоковано для нових замовлень:"
+
+msgid "Everything"
+msgstr "Усе"
+
+msgid "All points"
+msgstr "Усі точки"
+
+msgid "Please check the day and the hours."
+msgstr "Перевірте день і години."
+
+msgid "This point does not offer this. Please choose another point or way of getting the order."
+msgstr "Ця точка цього не пропонує. Оберіть іншу точку або спосіб."
+
+msgid "Pickup at this point"
+msgstr "Самовивіз із цієї точки"
+
+msgid "Delivery from this point"
+msgstr "Доставка з цієї точки"
+
+msgid "Hours"
+msgstr "Години"
+
+msgid "The price counts from"
+msgstr "Ціна рахується від"
+
+msgid "the nearest zone"
+msgstr "найближчої зони"
+
+msgid "Days off and map position"
+msgstr "Вихідні та положення на карті"
+
+msgid "They put the nearest point first: in Google Maps right-click the place and click the numbers to copy them."
+msgstr "Завдяки ним найближча точка буде першою: у Картах Google натисніть правою кнопкою на місце і натисніть на числа, щоб скопіювати."
+
+msgid "Remove this point"
+msgstr "Видалити цю точку"
+
+msgid "Your points"
+msgstr "Ваші точки"
+
+msgid "A point is your shop or warehouse. With no points there is one pickup place: the address above. Once you add a point, customers see the address of the point in the checkout and in e-mails."
+msgstr "Точка — це ваш магазин або склад. Без точок є одне місце самовивозу: адреса вище. Коли ви додасте точку, клієнти бачать її адресу на оформленні та в листах."
+
+msgid "The pickup address above (%s) is not used now, because you have points."
+msgstr "Адреса самовивозу вище (%s) зараз не використовується, бо у вас є точки."
+
+msgid "Add it as a point"
+msgstr "Додати як точку"
+
+msgid "How points work"
+msgstr "Як працюють точки"
+
+msgid "The customer chooses the point first"
+msgstr "Клієнт спочатку обирає точку"
+
+msgid "then delivery or pickup, as that point offers. Each point has its own hours and limits."
+msgstr "потім доставку або самовивіз, залежно від того, що пропонує точка. Кожна точка має свої години й ліміти."
+
+msgid "One delivery for the whole shop"
+msgstr "Одна доставка для всього магазину"
+
+msgid "the customer chooses a point only for pickup."
+msgstr "клієнт обирає точку лише для самовивозу."
+
+msgid "Add a point"
+msgstr "Додати точку"
+
+msgid "One point: the customer has nothing to choose and sees its address. Two or more: the customer chooses. Empty pickup hours = the common opening hours below; empty delivery hours = all delivery times. For pickup to work, \"Customers can choose delivery or pickup\" above must be on. Remember to save."
+msgstr "Одна точка: клієнт нічого не обирає і бачить її адресу. Дві або більше: клієнт обирає. Порожні години самовивозу = спільні години роботи нижче; порожні години доставки = усі часи доставки. Щоб самовивіз працював, вище має бути увімкнено вибір доставки або самовивозу. Не забудьте зберегти."
+
+msgid "Point"
+msgstr "Точка"
+

@@ -33,6 +33,7 @@ If this doesn\'t suit you, just reply to this email.',
 					'dayslot'
 				),
 				'blocks'  => array( 'details', 'calendar', 'contact' ),
+				'when'    => __( 'Right away, when you change the date or time of an order and choose to e-mail the customer.', 'dayslot' ),
 			),
 		)
 	);
@@ -223,7 +224,7 @@ function dayslot_email_compose( $id, $order = null, $plain = array(), $html_valu
 		$event = dayslot_customer_event( $order );
 		if ( $event ) {
 			$link = 'font-weight:bold;color:' . ( $woo ? '#242e42' : $t['accent'] );
-			if ( ! $woo && in_array( $t['id'], array( 'soft', 'elegant' ), true ) ) {
+			if ( ! $woo && in_array( $t['id'], array( 'soft', 'elegant', 'festive' ), true ) ) {
 				$link = 'font-weight:bold;color:' . ( isset( $t['brand'] ) ? $t['brand'] : $t['text'] );
 			}
 			$out .= '<p style="margin:0 0 14px;font-size:14px">' . esc_html__( 'Add to calendar:', 'dayslot' ) . ' <a href="' . esc_url( dayslot_google_calendar_url( $event ) ) . '" style="' . esc_attr( $link ) . '">Google</a> · <a href="' . esc_url( dayslot_order_ics_url( $order ) ) . '" style="' . esc_attr( $link ) . '">Apple / Outlook</a></p>';
@@ -241,9 +242,99 @@ function dayslot_email_compose( $id, $order = null, $plain = array(), $html_valu
 }
 
 /**
+ * Is this e-mail switched on? On by default; an e-mail with a module switch (e.g. reminders) also needs that on.
+ */
+function dayslot_email_enabled( $id ) {
+	$all = dayslot_emails();
+	$s   = dayslot_get_settings();
+	$own = (array) $s['emails'];
+	$on  = isset( $all[ $id ] ) && ! ( isset( $own[ $id ]['off'] ) && 'yes' === $own[ $id ]['off'] );
+	if ( $on && ! empty( $all[ $id ]['switch'] ) ) {
+		$on = isset( $s[ $all[ $id ]['switch'] ] ) && 'yes' === $s[ $all[ $id ]['switch'] ];
+	}
+	return (bool) apply_filters( 'dayslot_email_enabled', $on, $id );
+}
+
+/**
+ * Switch an e-mail on or off (from the Dayslot E-mails tab or WooCommerce → Settings → Emails).
+ * Settings changes to save: array( 'emails' => …, '<switch>' => yes|no ).
+ */
+function dayslot_email_switch_changes( $id, $on, $settings ) {
+	$all    = dayslot_emails();
+	$emails = isset( $settings['emails'] ) ? (array) $settings['emails'] : array();
+	if ( $on ) {
+		unset( $emails[ $id ]['off'] );
+	} else {
+		$emails[ $id ]['off'] = 'yes';
+	}
+	if ( empty( $emails[ $id ] ) ) {
+		unset( $emails[ $id ] );
+	}
+	$changes = array( 'emails' => $emails );
+	$switch  = isset( $all[ $id ]['switch'] ) ? $all[ $id ]['switch'] : '';
+	if ( $switch ) {
+		// The module switch (e.g. reminders) is on while any of its e-mails is on (delivery and pickup reminders).
+		$any = false;
+		foreach ( $all as $other => $mail ) {
+			if ( isset( $mail['switch'] ) && $mail['switch'] === $switch && empty( $emails[ $other ]['off'] ) ) {
+				$any = true;
+			}
+		}
+		$changes[ $switch ] = $any ? 'yes' : 'no';
+	}
+	return $changes;
+}
+
+function dayslot_email_set_enabled( $id, $on ) {
+	dayslot_update_settings( dayslot_email_switch_changes( $id, $on, dayslot_get_settings() ) );
+}
+
+/**
+ * When an e-mail is sent, as settings: key => array( label, min, max ). Empty for e-mails sent right away.
+ */
+function dayslot_email_timing( $id ) {
+	$all = dayslot_emails();
+	return isset( $all[ $id ]['timing'] ) ? (array) $all[ $id ]['timing'] : array();
+}
+
+// WooCommerce → Settings → Emails: every Dayslot e-mail that is switched on.
+add_filter(
+	'woocommerce_email_classes',
+	function ( $classes ) {
+		require_once DAYSLOT_DIR . 'includes/class-dayslot-wc-email.php';
+		foreach ( dayslot_emails() as $id => $mail ) {
+			if ( dayslot_email_enabled( $id ) ) {
+				$class                             = class_exists( 'Dayslot_Email_' . $id ) ? 'Dayslot_Email_' . $id : 'Dayslot_WC_Email';
+				$classes[ 'Dayslot_Email_' . $id ] = new $class( $id, $mail );
+			}
+		}
+		return $classes;
+	}
+);
+
+/**
+ * The WooCommerce e-mail of a Dayslot e-mail, or null (switched off, or WooCommerce mail not ready).
+ */
+function dayslot_wc_email( $id ) {
+	if ( ! function_exists( 'WC' ) || ! class_exists( 'WC_Email' ) ) {
+		return null;
+	}
+	$emails = WC()->mailer()->get_emails();
+	return isset( $emails[ 'Dayslot_Email_' . $id ] ) ? $emails[ 'Dayslot_Email_' . $id ] : null;
+}
+
+/**
  * Compose and send. Returns true when WooCommerce sent it.
  */
 function dayslot_email_send( $id, $to, $order = null, $plain = array(), $html = array() ) {
+	if ( ! dayslot_email_enabled( $id ) ) {
+		return false;
+	}
+	// Sent as a WooCommerce e-mail (its sender, headers, recipients and mail logs).
+	$wc = dayslot_wc_email( $id );
+	if ( $wc ) {
+		return $wc->dayslot_send( $to, $order, $plain, $html );
+	}
 	$mail = dayslot_email_compose( $id, $order, $plain, $html );
 	if ( ! $mail || ! $to || ! function_exists( 'WC' ) ) {
 		return false;

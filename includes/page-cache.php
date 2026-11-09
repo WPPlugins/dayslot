@@ -46,7 +46,7 @@ function dayslot_flush_page_caches() {
 add_action(
 	'update_option_dayslot_settings',
 	function ( $before, $after ) {
-		$keys = array( 'blocked_dates', 'blocked_slots', 'closed_weekdays', 'min_days', 'max_days', 'max_per_day', 'holidays', 'holiday_country', 'variants', 'slot_prep_minutes' );
+		$keys = array( 'blocked_dates', 'blocked_slots', 'quick_blocks', 'closed_weekdays', 'min_days', 'max_days', 'max_per_day', 'holidays', 'holiday_country', 'variants', 'slot_prep_minutes' );
 		foreach ( $keys as $key ) {
 			$a = is_array( $before ) && isset( $before[ $key ] ) ? $before[ $key ] : null;
 			$b = is_array( $after ) && isset( $after[ $key ] ) ? $after[ $key ] : null;

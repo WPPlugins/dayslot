@@ -307,6 +307,11 @@ add_action(
 			return;
 		}
 		$page = 'done' === get_option( 'dayslot_wizard' ) ? 'dayslot-settings' : 'dayslot-wizard';
+		// Not decided yet about Freemius (Allow / Skip): its screen comes first on our settings page,
+		// then Freemius opens the setup wizard by itself ("first-path").
+		if ( function_exists( 'dayslot_fs' ) && dayslot_fs()->is_activation_mode() ) {
+			$page = 'dayslot-settings';
+		}
 		wp_safe_redirect( admin_url( 'admin.php?page=' . $page ) );
 		exit;
 	}

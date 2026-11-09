@@ -124,6 +124,7 @@ function dayslot_defaults() {
 			'variants'              => dayslot_default_variants(),
 			'slot_prep_minutes'     => 60,
 			'blocked_slots'         => '',
+			'quick_blocks'          => array(),
 			'shipping_title'        => __( 'Delivery', 'dayslot' ),
 			'hide_other_shipping'   => 'yes',
 			'free_above'            => 0,

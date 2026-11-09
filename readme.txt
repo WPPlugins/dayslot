@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.1.14
+Stable tag: 1.1.19
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -180,6 +180,28 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 
 == Changelog ==
 
+= 1.1.19 =
+* Calendar: quick block — stop new orders from now (1, 2, 4 hours, until the end of the day), block one hour or one interval with a click (each kind separately), or a range of hours, for everything, one way, one kind or one point (Pro).
+* Pro: points are clearer — each point is a card with its own switches for pickup and delivery, hours and the zone its delivery price counts from; the customer chooses the point first and sees only what it offers. The checkout button, the order and the e-mail always show the same address. The Phone app follows the points.
+* Pro: fewer false "check the distance manually" alerts — one more try when the order is saved, the flat number is dropped if the map can't find the address, and an address in the city of a City zone counts as inside when the map doesn't answer.
+
+= 1.1.18 =
+* Pro: Phone app — "Switch off", "New link" and "Delete" work again for every link.
+* Pro: Phone app — the version is shown at the bottom of the app.
+
+= 1.1.17 =
+* Pro: Phone app — a minimum order no longer crosses out the times (the app has no cart).
+* Pro: Phone app — optional choice of the starting point (Delivery calendar → Phone app → Starting point): with two or more delivery zones the price counts from the zone you pick, or from the nearest one.
+
+= 1.1.16 =
+* Pro: Phone app — the delivery price calculator as an app on the phone (an icon on the home screen), opened with a personal link, no login: address and day → the price of every kind of delivery and the free times, a text for the customer (copy or send), and booking the time in the delivery calendar with the customer's name, phone and an order description. Links with QR codes are made and switched off in Delivery calendar → Phone app.
+
+= 1.1.15 =
+* Dayslot e-mails are now WooCommerce e-mails: each one that is switched on is listed in WooCommerce → Settings → Emails (on/off, recipients of the e-mails to you, sending time, preview) and is sent the WooCommerce way, so mail log and SMTP plugins see it too.
+* Pro: every Dayslot e-mail can be switched off on its own (E-mails tab → "Send this e-mail"); "Send a test to me" still works. Each e-mail says when it is sent; reminders and the review request have their days and hour right there (the review request hour is new, 10:00 by default).
+* After activation the Freemius choice ("Allow & Continue" or "Skip") is shown first, then the setup wizard — before, it was easy to miss. The Freemius screens show the Dayslot logo.
+* Pro: two new e-mail designs — "Festive" (warm, with confetti and the delivery date in a pill) and "Night" (dark with a gold date ticket).
+
 = 1.1.14 =
 * Multilingual shops (Polylang, WPML): checkout texts follow the page language. Saved texts that are the plugin's defaults (for example "Dostawa", "Data dostawy") show the default of the page language; the shop's own texts (names of the delivery kinds, checkout fields, texts from the Texts tab) can be translated in Languages → Strings translations (Polylang) or WPML → String Translation, group "Dayslot". A language chosen in Settings → Texts applies to the main language only.
 
@@ -261,6 +283,21 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 * First release as Dayslot (previously "Delivery & Event Date Calendar"): delivery or pickup, date and time at checkout, price table per day type, limits, holidays, delivery calendar, .ics link, setup wizard, 10 translations.
 
 == Upgrade Notice ==
+
+= 1.1.19 =
+Quick block of hours and intervals in the calendar; Pro: clearer points with pickup and delivery switches.
+
+= 1.1.18 =
+Pro: phone app link buttons fixed.
+
+= 1.1.17 =
+Pro: phone app fixes and a choice of the starting point.
+
+= 1.1.16 =
+Pro: the delivery price calculator as a phone app with booking.
+
+= 1.1.15 =
+Pro: switch single e-mails off; two new e-mail designs.
 
 = 1.1.14 =
 Polylang and WPML: the checkout texts follow the page language.

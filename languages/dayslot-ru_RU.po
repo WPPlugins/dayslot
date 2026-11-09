@@ -3528,3 +3528,336 @@ msgstr "Доставка возможна уже сегодня"
 msgid "Delivery possible from tomorrow"
 msgstr "Доставка возможна с завтрашнего дня"
 
+msgid "switched off"
+msgstr "выключено"
+
+msgid "Send this e-mail"
+msgstr "Отправлять это письмо"
+
+msgid "Untick to stop sending it. \"Send a test to me\" still works."
+msgstr "Снимите галочку, чтобы больше не отправлять. «Отправить тест мне» по-прежнему работает."
+
+msgid "Festive"
+msgstr "Праздничный"
+
+msgid "Right away, when a customer asks for a login link."
+msgstr "Сразу, когда покупатель запрашивает ссылку для входа."
+
+msgid "Before the delivery, every day at the hour below."
+msgstr "Перед доставкой, каждый день в час, указанный ниже."
+
+msgid "Days before"
+msgstr "Дней до"
+
+msgid "At (hour)"
+msgstr "В (час)"
+
+msgid "Before the pickup, every day at the hour below (the same as the delivery reminder)."
+msgstr "Перед самовывозом, каждый день в час, указанный ниже (тот же, что у напоминания о доставке)."
+
+msgid "When it is sent:"
+msgstr "Когда отправляется:"
+
+msgid "Also in WooCommerce → Settings → Emails."
+msgstr "Также в WooCommerce → Настройки → Письма."
+
+msgid "Right away, when a customer changes the date in My Account."
+msgstr "Сразу, когда покупатель меняет дату в «Моём аккаунте»."
+
+msgid "When you send it from the order (Order actions → Send \"Your order is ready\" e-mail), the orders list or the calendar."
+msgstr "Когда вы отправляете его из заказа (Действия с заказом → Отправить письмо «Заказ готов»), из списка заказов или из календаря."
+
+msgid "After the delivery (completed orders): the days and the hour below."
+msgstr "После доставки (выполненные заказы): дни и час, указанные ниже."
+
+msgid "Days after the delivery"
+msgstr "Дней после доставки"
+
+msgid "From (hour)"
+msgstr "С (часа)"
+
+msgid "days after the delivery (completed orders), from"
+msgstr "дней после доставки (выполненные заказы), с"
+
+msgid "Enable/Disable"
+msgstr "Включить/Выключить"
+
+msgid "Recipient(s)"
+msgstr "Получатель(и)"
+
+msgid "E-mail addresses separated by commas. Empty = %s."
+msgstr "Адреса e-mail через запятую. Пусто = %s."
+
+msgid "Texts and look"
+msgstr "Тексты и внешний вид"
+
+msgid "The subject, text, contents and design of this e-mail are set in Delivery calendar → Settings → E-mails."
+msgstr "Тема, текст, содержимое и дизайн этого письма настраиваются в Календарь доставок → Настройки → Письма."
+
+msgid "Right away, when you change the date or time of an order and choose to e-mail the customer."
+msgstr "Сразу, когда вы меняете дату или время заказа и выбираете уведомить покупателя."
+
+msgid "Phone app"
+msgstr "Приложение для телефона"
+
+msgid "The price calculator on the phone (an icon on the home screen) with a personal link: prices, free times and booking a time for a customer."
+msgstr "Калькулятор цены на телефоне (значок на главном экране) с личной ссылкой: цены, свободное время и бронь для покупателя."
+
+msgid "Tomorrow"
+msgstr "Завтра"
+
+msgid "Please choose a day."
+msgstr "Выберите день."
+
+msgid "Please enter the delivery address."
+msgstr "Введите адрес доставки."
+
+msgid "This address was not found. Write the street, number and city."
+msgstr "Этот адрес не найден. Напишите улицу, номер и город."
+
+msgid "Any time that day"
+msgstr "В любое время в этот день"
+
+msgid "Please write the customer's name."
+msgstr "Напишите имя покупателя."
+
+msgid "Booked in the phone app by %s"
+msgstr "Забронировано в приложении на телефоне: %s"
+
+msgid "This link is switched off. Ask the shop for a new one."
+msgstr "Эта ссылка отключена. Попросите в магазине новую."
+
+msgid "Street and number, city"
+msgstr "Улица и номер, город"
+
+msgid "Other day"
+msgstr "Другой день"
+
+msgid "Map"
+msgstr "Карта"
+
+msgid "Choose a time to book it or send the price to the customer."
+msgstr "Выберите время, чтобы забронировать его или отправить цену покупателю."
+
+msgid "Copy for the customer"
+msgstr "Скопировать для покупателя"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "Book this time"
+msgstr "Забронировать это время"
+
+msgid "Customer name"
+msgstr "Имя покупателя"
+
+msgid "Order description"
+msgstr "Описание заказа"
+
+msgid "e.g. 5 helium balloons, number 30, pink and gold"
+msgstr "напр. 5 шаров с гелием, цифра 30, розово-золотые"
+
+msgid "Book"
+msgstr "Забронировать"
+
+msgid "Booked! The time is reserved in the delivery calendar."
+msgstr "Забронировано! Время занято в календаре доставок."
+
+msgid "New calculation"
+msgstr "Новый расчёт"
+
+msgid "No internet connection."
+msgstr "Нет подключения к интернету."
+
+msgid "This link is switched off"
+msgstr "Эта ссылка отключена"
+
+msgid "Ask the shop for a new one."
+msgstr "Попросите в магазине новую."
+
+msgid "The delivery price calculator on the phone, as an app: address and day → the price of every kind of delivery and the free times, a text for the customer, and booking the time in the delivery calendar with the customer's name, phone and a description. No login: each person gets a personal link. Products can be added to a booking later, in the calendar."
+msgstr "Калькулятор цены доставки на телефоне как приложение: адрес и день → цена каждого вида доставки и свободное время, текст для покупателя и бронь времени в календаре доставок с именем, телефоном и описанием. Без входа: каждый человек получает личную ссылку. Товары к брони добавляются позже в календаре."
+
+msgid "Without a delivery zone the app shows the prices of the price table only (no distance). Set the zone in Settings → Delivery zone."
+msgstr "Без зоны доставки приложение показывает только цены из таблицы (без расстояния). Настройте зону в Настройки → Зона доставки."
+
+msgid "Add a person"
+msgstr "Добавить человека"
+
+msgid "Name, e.g. Anna"
+msgstr "Имя, напр. Анна"
+
+msgid "Create a link"
+msgstr "Создать ссылку"
+
+msgid "People with the app"
+msgstr "Люди с приложением"
+
+msgid "Last used: %s"
+msgstr "Последнее использование: %s"
+
+msgid "Not used yet"
+msgstr "Ещё не использовалось"
+
+msgid "QR code and link"
+msgstr "QR-код и ссылка"
+
+msgid "Point the phone camera at the QR code and open the link (or send the link to the phone)."
+msgstr "Наведите камеру телефона на QR-код и откройте ссылку (или отправьте ссылку на телефон)."
+
+msgid "iPhone: Share → Add to Home Screen. Android: menu ⋮ → Add to home screen / Install app."
+msgstr "iPhone: Поделиться → На экран «Домой». Android: меню ⋮ → Добавить на главный экран / Установить приложение."
+
+msgid "From now on the app opens from its icon, without any login."
+msgstr "Теперь приложение открывается со значка, без входа."
+
+msgid "Send via WhatsApp"
+msgstr "Отправить в WhatsApp"
+
+msgid "Send by e-mail"
+msgstr "Отправить по e-mail"
+
+msgid "The link is like a key: whoever has it can check prices and book times. Don't post it publicly."
+msgstr "Ссылка — как ключ: у кого она есть, может смотреть цены и бронировать. Не публикуйте её."
+
+msgid "Switch off"
+msgstr "Выключить"
+
+msgid "Switch on"
+msgstr "Включить"
+
+msgid "New link"
+msgstr "Новая ссылка"
+
+msgid "The old link will stop working. Continue?"
+msgstr "Старая ссылка перестанет работать. Продолжить?"
+
+msgid "Delete this person and their link?"
+msgstr "Удалить этого человека и его ссылку?"
+
+msgid "Starting point"
+msgstr "Точка отправления"
+
+msgid "Nearest"
+msgstr "Ближайшая"
+
+msgid "Choose the starting point by hand in the app"
+msgstr "Выбирать точку отправления вручную в приложении"
+
+msgid "The starting points are your delivery zones (Settings → Delivery zone). Off: the price counts from the nearest zone, like at checkout. On: the app shows the zones as buttons (\"Nearest\" plus each zone) and the price counts from the chosen one — inside it the zone price, outside it the kilometres from its border."
+msgstr "Точки отправления — это ваши зоны доставки (Настройки → Зона доставки). Выключено: цена считается от ближайшей зоны, как при оформлении. Включено: приложение показывает зоны кнопками («Ближайшая» и каждая зона), и цена считается от выбранной — внутри цена зоны, за её пределами километры от её границы."
+
+msgid "Add at least two delivery zones (e.g. two shops or warehouses) for a choice to appear."
+msgstr "Добавьте хотя бы две зоны доставки (напр. два магазина или склада), чтобы появился выбор."
+
+msgid "Points: %s"
+msgstr "Точки: %s"
+
+msgid "Quick block"
+msgstr "Быстрая блокировка"
+
+msgid "Stop new orders for a while: a problem, a big order outside the site. Orders already placed stay."
+msgstr "Остановите новые заказы на время: проблема, большой заказ вне сайта. Уже сделанные заказы остаются."
+
+msgid "From now:"
+msgstr "С этого момента:"
+
+msgid "1 hour"
+msgstr "1 час"
+
+msgid "2 hours"
+msgstr "2 часа"
+
+msgid "4 hours"
+msgstr "4 часа"
+
+msgid "Until the end of today"
+msgstr "До конца дня"
+
+msgid "Or your own hours on the day above:"
+msgstr "Или свои часы в день выше:"
+
+msgid "What to stop"
+msgstr "Что остановить"
+
+msgid "One hour or one interval: click it"
+msgstr "Один час или один интервал: нажмите на него"
+
+msgid "Several hours at once"
+msgstr "Несколько часов сразу"
+
+msgid "Blocked for new orders:"
+msgstr "Заблокировано для новых заказов:"
+
+msgid "Everything"
+msgstr "Всё"
+
+msgid "All points"
+msgstr "Все точки"
+
+msgid "Please check the day and the hours."
+msgstr "Проверьте день и часы."
+
+msgid "This point does not offer this. Please choose another point or way of getting the order."
+msgstr "Эта точка этого не предлагает. Выберите другую точку или способ."
+
+msgid "Pickup at this point"
+msgstr "Самовывоз из этой точки"
+
+msgid "Delivery from this point"
+msgstr "Доставка из этой точки"
+
+msgid "Hours"
+msgstr "Часы"
+
+msgid "The price counts from"
+msgstr "Цена считается от"
+
+msgid "the nearest zone"
+msgstr "ближайшей зоны"
+
+msgid "Days off and map position"
+msgstr "Выходные и положение на карте"
+
+msgid "They put the nearest point first: in Google Maps right-click the place and click the numbers to copy them."
+msgstr "Благодаря им ближайшая точка будет первой: в Картах Google нажмите правой кнопкой на место и нажмите на числа, чтобы скопировать."
+
+msgid "Remove this point"
+msgstr "Удалить эту точку"
+
+msgid "Your points"
+msgstr "Ваши точки"
+
+msgid "A point is your shop or warehouse. With no points there is one pickup place: the address above. Once you add a point, customers see the address of the point in the checkout and in e-mails."
+msgstr "Точка — это ваш магазин или склад. Без точек есть одно место самовывоза: адрес выше. Когда вы добавите точку, клиенты видят её адрес при оформлении и в письмах."
+
+msgid "The pickup address above (%s) is not used now, because you have points."
+msgstr "Адрес самовывоза выше (%s) сейчас не используется, потому что у вас есть точки."
+
+msgid "Add it as a point"
+msgstr "Добавить как точку"
+
+msgid "How points work"
+msgstr "Как работают точки"
+
+msgid "The customer chooses the point first"
+msgstr "Клиент сначала выбирает точку"
+
+msgid "then delivery or pickup, as that point offers. Each point has its own hours and limits."
+msgstr "затем доставку или самовывоз, смотря что предлагает точка. У каждой точки свои часы и лимиты."
+
+msgid "One delivery for the whole shop"
+msgstr "Одна доставка для всего магазина"
+
+msgid "the customer chooses a point only for pickup."
+msgstr "клиент выбирает точку только для самовывоза."
+
+msgid "Add a point"
+msgstr "Добавить точку"
+
+msgid "One point: the customer has nothing to choose and sees its address. Two or more: the customer chooses. Empty pickup hours = the common opening hours below; empty delivery hours = all delivery times. For pickup to work, \"Customers can choose delivery or pickup\" above must be on. Remember to save."
+msgstr "Одна точка: клиент ничего не выбирает и видит её адрес. Две или больше: клиент выбирает. Пустые часы самовывоза = общие часы работы ниже; пустые часы доставки = все времена доставки. Чтобы самовывоз работал, выше должен быть включён выбор доставки или самовывоза. Не забудьте сохранить."
+
+msgid "Point"
+msgstr "Точка"
+

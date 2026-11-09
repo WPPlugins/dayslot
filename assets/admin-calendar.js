@@ -224,6 +224,145 @@
 		return bar;
 	}
 
+	/* ---------- quick block ---------- */
+
+	function quickSend( data ) {
+		return ajax( 'dayslot_cal_quick_block', data, 'POST' ).then( load ).catch( function ( er ) {
+			window.alert( er.message );
+		} );
+	}
+
+	function quickLabel( b, points ) {
+		var what = [ b.date === C.today ? t.today : longDate( parse( b.date ) ) ];
+		what.push( b.slot ? fmt( b.slot ) : b.from + '–' + ( '23:59' === b.to ? '24:00' : b.to ) );
+		var kind = ( C.variants || [] ).filter( function ( v ) {
+			return v.id === b.variant;
+		} )[ 0 ];
+		if ( kind ) {
+			what.push( kind.label );
+		} else if ( b.mode ) {
+			what.push( t[ b.mode ] );
+		}
+		if ( b.location && points[ b.location ] ) {
+			what.push( points[ b.location ] );
+		}
+		return what.join( ' · ' );
+	}
+
+	// Every hour and interval of the chosen day, kind by kind: a click blocks only that one.
+	function quickTimes( box ) {
+		var date = app.quickDate || C.today;
+		var key = date + '|' + ( app.quickPoint || '' );
+		if ( ! app.quickKinds || app.quickKinds.key !== key ) {
+			app.quickKinds = { key: key, kinds: [] };
+			ajax( 'dayslot_cal_quick_times', { date: date, location: app.quickPoint || '' } ).then( function ( res ) {
+				app.quickKinds = { key: key, kinds: res.kinds };
+				render();
+			} ).catch( function ( er ) {
+				window.alert( er.message );
+			} );
+		}
+		app.quickKinds.kinds.forEach( function ( k ) {
+			var grid = h( 'div', { class: 'dys-qb-slots', 'data-kind': k.id } );
+			k.slots.forEach( function ( o ) {
+				var found = ( app.data.quick || [] ).filter( function ( b ) {
+					return b.slot === o.key && b.variant === k.id && b.date === date && ( b.location || '' ) === ( app.quickPoint || '' );
+				} )[ 0 ];
+				grid.appendChild( h( 'button', { type: 'button', class: 'button button-small dys-qb-slot' + ( found ? ' is-on' : '' ), 'aria-pressed': found ? 'true' : 'false', 'data-slot': o.key, onclick: function () {
+					quickSend( found ? { remove: found.id } : { date: date, slot: o.key, variant: k.id, mode: k.mode, location: app.quickPoint || '' } );
+				} }, [ ( found ? '🔒 ' : '' ) + o.label ] ) );
+			} );
+			box.appendChild( h( 'div', { class: 'dys-qb-kind' }, [ h( 'strong', { text: k.label } ), grid ] ) );
+		} );
+	}
+
+	function quickPanel() {
+		if ( ! C.canBlock ) {
+			return null;
+		}
+		var points = C.points || {};
+		var box = h( 'div', { class: 'dys-qb' + ( app.quickOpen ? ' is-open' : '' ) } );
+		var list = app.data.quick || [];
+		box.appendChild( h( 'div', { class: 'dys-qb-head' }, [
+			h( 'button', { type: 'button', class: 'button dys-qb-toggle', 'aria-expanded': app.quickOpen ? 'true' : 'false', onclick: function () {
+				app.quickOpen = ! app.quickOpen;
+				render();
+			} }, [ '🔒 ' + t.quickBlock ] )
+		] ) );
+		if ( list.length ) {
+			box.appendChild( h( 'div', { class: 'dys-qb-list' }, [ h( 'strong', { text: t.quickActive } ) ].concat( list.map( function ( b ) {
+				return h( 'span', { class: 'dys-qb-item' }, [
+					h( 'span', { text: quickLabel( b, points ) } ),
+					h( 'button', { type: 'button', class: 'button button-small', onclick: function () {
+						quickSend( { remove: b.id } );
+					} }, [ t.unblock ] )
+				] );
+			} ) ) ) );
+		}
+		if ( ! app.quickOpen ) {
+			return box;
+		}
+		var point = null;
+		if ( Object.keys( points ).length > 1 ) {
+			point = h( 'select', { 'aria-label': t.quickPoints, class: 'dys-qb-point', onchange: function () {
+				app.quickPoint = point.value;
+				render();
+			} }, [ h( 'option', { value: '', text: t.quickPoints } ) ].concat( Object.keys( points ).map( function ( id ) {
+				return h( 'option', { value: id, selected: id === app.quickPoint, text: points[ id ] } );
+			} ) ) );
+		}
+		// What a time range stops: everything, one way, or one kind.
+		var scopeOptions = [ h( 'option', { value: '', text: t.quickAll } ) ];
+		if ( C.modes && C.modes.pickup && C.modes.delivery ) {
+			scopeOptions.push( h( 'option', { value: 'mode:delivery', text: t.delivery } ) );
+			scopeOptions.push( h( 'option', { value: 'mode:pickup', text: t.pickup } ) );
+		}
+		( C.variants || [] ).forEach( function ( v ) {
+			scopeOptions.push( h( 'option', { value: 'kind:' + v.id, text: v.label } ) );
+		} );
+		var scope = h( 'select', { 'aria-label': t.quickWhat, class: 'dys-qb-scope' }, scopeOptions );
+		function who( data ) {
+			var v = scope.value;
+			data.mode = 0 === v.indexOf( 'mode:' ) ? v.slice( 5 ) : ( 0 === v.indexOf( 'kind:' ) ? 'delivery' : '' );
+			data.variant = 0 === v.indexOf( 'kind:' ) ? v.slice( 5 ) : '';
+			data.location = app.quickPoint || '';
+			return data;
+		}
+		var day = app.quickDate || C.today;
+		var date = h( 'input', { type: 'date', class: 'dys-qb-date', value: day, min: C.today, onchange: function () {
+			if ( date.value ) {
+				app.quickDate = date.value;
+				render();
+			}
+		} } );
+		var from = h( 'input', { type: 'time', class: 'dys-qb-from', value: '' } );
+		var to = h( 'input', { type: 'time', class: 'dys-qb-to', value: '' } );
+		var form = h( 'div', { class: 'dys-qb-form' }, [
+			h( 'p', { class: 'dys-qb-help', text: t.quickHelp } ),
+			point ? h( 'div', { class: 'dys-qb-row' }, [ point ] ) : null,
+			h( 'h4', { text: t.quickSlots } ),
+			h( 'div', { class: 'dys-qb-row' }, [ date ] )
+		] );
+		quickTimes( form );
+		form.appendChild( h( 'h4', { text: t.quickRange } ) );
+		form.appendChild( h( 'div', { class: 'dys-qb-row' }, [ scope ] ) );
+		form.appendChild( h( 'div', { class: 'dys-qb-row' }, [ h( 'span', { text: t.quickNow } ) ].concat( [ [ '1', t.quick1 ], [ '2', t.quick2 ], [ '4', t.quick4 ], [ 'end', t.quickEnd ] ].map( function ( p ) {
+			return h( 'button', { type: 'button', class: 'button button-primary', 'data-preset': p[ 0 ], onclick: function () {
+				quickSend( who( { preset: p[ 0 ] } ) );
+			} }, [ p[ 1 ] ] );
+		} ) ) ) );
+		form.appendChild( h( 'div', { class: 'dys-qb-row' }, [
+			h( 'span', { text: t.quickOwn } ),
+			h( 'label', {}, [ t.quickFrom + ' ', from ] ),
+			h( 'label', {}, [ t.quickTo + ' ', to ] ),
+			h( 'button', { type: 'button', class: 'button dys-qb-own', onclick: function () {
+				quickSend( who( { date: date.value, from: from.value, to: to.value } ) );
+			} }, [ t.block ] )
+		] ) );
+		box.appendChild( form );
+		return box;
+	}
+
 	function filters() {
 		function select( key, label, all, options ) {
 			var sel = h( 'select', { 'aria-label': label, class: app.filter[ key ] ? 'is-on' : '', onchange: function () {
@@ -787,6 +926,10 @@
 		app.el.innerHTML = '';
 		app.el.appendChild( toolbar() );
 		app.el.appendChild( legend() );
+		var quick = quickPanel();
+		if ( quick ) {
+			app.el.appendChild( quick );
+		}
 		var main = h( 'div', { class: 'dys-cal-main dys-view-' + app.view } );
 		if ( app.view === 'month' ) {
 			main.appendChild( monthView() );

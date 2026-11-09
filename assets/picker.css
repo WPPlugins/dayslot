@@ -170,3 +170,4 @@
 }
 :is(.dys-picker,#dys-x#dys-y) .dys-step[hidden] { display: none !important; }
 :is(.dys-picker,#dys-x#dys-y) .dys-full-note { margin: 10px 0 0; padding: 10px 12px; border-radius: var(--dys-radius-card, var(--dys-radius, 10px)); background: color-mix(in srgb, var(--dys-primary, #222) 8%, transparent); font-size: .9em; line-height: 1.4; }
+:is(.dys-picker,#dys-x#dys-y) .dys-mode-btn[hidden] { display: none !important; }
