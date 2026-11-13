@@ -123,9 +123,12 @@ function dayslot_variants( $all = false ) {
 				'price_weekday' => 0,
 				'price_sunday'  => 0,
 				'price_holiday' => '',
+				'off_days'      => array(),
 				'enabled'       => 'yes',
 			)
 		);
+
+		$v['off_days'] = array_values( array_intersect( (array) $v['off_days'], array( 'weekday', 'sunday', 'holiday' ) ) );
 		if ( $all || 'yes' === $v['enabled'] ) {
 			$out[ $v['id'] ] = $v;
 		}
@@ -136,6 +139,14 @@ function dayslot_variants( $all = false ) {
 function dayslot_variant( $id ) {
 	$all = dayslot_variants( true );
 	return isset( $all[ $id ] ) ? $all[ $id ] : null;
+}
+
+/**
+ * Is a variant offered on a date? Each kind can be switched off for Mon–Sat, Sundays or holidays.
+ */
+function dayslot_variant_on_day( $variant, $date ) {
+	$off = isset( $variant['off_days'] ) ? (array) $variant['off_days'] : array();
+	return ! in_array( dayslot_day_type( $date ), $off, true );
 }
 
 /**
@@ -525,6 +536,9 @@ function dayslot_time_options( $date, $ctx = array() ) {
 		}
 
 		foreach ( dayslot_variants() as $v ) {
+			if ( ! dayslot_variant_on_day( $v, $date ) ) {
+				continue;
+			}
 			$options = array();
 			foreach ( dayslot_variant_slots( $v ) as $key ) {
 				$start = dayslot_slot_start( $date, $key );
@@ -604,7 +618,12 @@ function dayslot_price_parts( $choice, $package = array() ) {
 	$times = dayslot_feature_on( 'times' );
 	if ( 'delivery' === $choice['mode'] && dayslot_parse_date( $choice['date'] ) && ( $choice['slot'] || ! $times ) ) {
 		// Without the time step the first option of the price table sets the price.
-		$all = dayslot_variants();
+		$all = array_filter(
+			dayslot_variants(),
+			function ( $v ) use ( $choice ) {
+				return dayslot_variant_on_day( $v, $choice['date'] );
+			}
+		);
 		// A kind that isn't in the price table (Pro "As soon as possible") prices itself.
 		$own     = $choice['variant'] && ! dayslot_variant( $choice['variant'] );
 		$variant = $times ? ( $own ? null : dayslot_variant_for_slot( $choice['slot'], $choice['variant'] ) ) : reset( $all );

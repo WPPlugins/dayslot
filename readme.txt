@@ -1,11 +1,11 @@
 === Dayslot – Delivery Date, Time Slots & Pickup for WooCommerce ===
-Contributors: creonix, freemius
+Contributors: creonix
 Tags: delivery date, time slots, delivery calendar, pickup, woocommerce delivery
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.1.19
+Stable tag: 1.1.20
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -180,6 +180,12 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 
 == Changelog ==
 
+= 1.1.20 =
+* Every delivery kind (time windows, exact time, night) can be switched off for Mon–Sat, Sundays or holidays — e.g. no time windows on Sundays. A day type with every kind off can't be picked for delivery.
+* Pro: backup map — when Google doesn't answer (or there is no key), the distance can be measured with the free OpenStreetMap services (optional).
+* Pro: a postcode typo no longer hides the address — the map tries the street and town alone.
+* Pro: your own message when the delivery price can't be calculated (e.g. "don't pay yet, we'll contact you"), shown at checkout, on the "Order received" page and in the customer's e-mail; can be switched off.
+
 = 1.1.19 =
 * Calendar: quick block — stop new orders from now (1, 2, 4 hours, until the end of the day), block one hour or one interval with a click (each kind separately), or a range of hours, for everything, one way, one kind or one point (Pro).
 * Pro: points are clearer — each point is a card with its own switches for pickup and delivery, hours and the zone its delivery price counts from; the customer chooses the point first and sees only what it offers. The checkout button, the order and the e-mail always show the same address. The Phone app follows the points.
@@ -283,6 +289,9 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 * First release as Dayslot (previously "Delivery & Event Date Calendar"): delivery or pickup, date and time at checkout, price table per day type, limits, holidays, delivery calendar, .ics link, setup wizard, 10 translations.
 
 == Upgrade Notice ==
+
+= 1.1.20 =
+Delivery kinds can be switched off on Sundays or holidays; Pro: backup map and your own message when the price can't be calculated.
 
 = 1.1.19 =
 Quick block of hours and intervals in the calendar; Pro: clearer points with pickup and delivery switches.

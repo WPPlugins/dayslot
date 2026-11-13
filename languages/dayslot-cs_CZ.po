@@ -3861,3 +3861,33 @@ msgstr "Jeden bod: zákazník nevybírá a vidí jeho adresu. Dva a více: záka
 msgid "Point"
 msgstr "Bod"
 
+msgid "Offered on"
+msgstr "Nabízeno v"
+
+msgid "Untick a day type to switch this kind off on it, e.g. no time windows on Sundays."
+msgstr "Zrušte zaškrtnutí typu dne a tento druh doručení se v něm vypne, např. žádná časová okna v neděli."
+
+msgid "Every delivery kind is switched off on this day type (%s) in \"Delivery options & prices\"."
+msgstr "Všechny druhy doručení jsou pro tento typ dne (%s) vypnuté v „Možnosti a ceny doručení“."
+
+msgid "We couldn't calculate the delivery price for this address. Please don't pay for the order yet — we'll contact you to confirm the details."
+msgstr "Pro tuto adresu se nepodařilo spočítat cenu doručení. Objednávku zatím neplaťte — ozveme se vám a upřesníme podrobnosti."
+
+msgid "When the price can't be calculated"
+msgstr "Když cenu nelze spočítat"
+
+msgid "Show the customer my message"
+msgstr "Zobrazit zákazníkovi mou zprávu"
+
+msgid "Shown at checkout, on the \"Order received\" page and in the customer's order e-mail when the map can't find the address or doesn't answer. The order can still be placed; you get a \"check the distance manually\" note."
+msgstr "Zobrazí se v pokladně, na stránce „Objednávka přijata“ a v e-mailu o objednávce zákazníkovi, když mapa adresu nenajde nebo neodpovídá. Objednávku lze stále odeslat; dostanete poznámku „zkontrolujte vzdálenost ručně“."
+
+msgid "Backup map"
+msgstr "Záložní mapa"
+
+msgid "When Google doesn't answer (or there is no key), use the free OpenStreetMap services"
+msgstr "Když Google neodpovídá (nebo chybí klíč), použít bezplatné služby OpenStreetMap"
+
+msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
+msgstr "Adresa se odešle na nominatim.openstreetmap.org (vyhledání adresy) a router.project-osrm.org (vzdálenost po silnici). Jsou to bezplatné veřejné služby pro malý provoz: nejvýše jeden dotaz za sekundu a každá adresa se spočítá jen jednou a uloží se. Uveďte je v zásadách ochrany osobních údajů."
+

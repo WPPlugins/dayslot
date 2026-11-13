@@ -3861,3 +3861,33 @@ msgstr "Одна точка: клиент ничего не выбирает и 
 msgid "Point"
 msgstr "Точка"
 
+msgid "Offered on"
+msgstr "Доступно в"
+
+msgid "Untick a day type to switch this kind off on it, e.g. no time windows on Sundays."
+msgstr "Снимите отметку с типа дня, чтобы выключить в него этот вид доставки, например без интервалов по воскресеньям."
+
+msgid "Every delivery kind is switched off on this day type (%s) in \"Delivery options & prices\"."
+msgstr "Все виды доставки выключены для этого типа дня (%s) в «Варианты и цены доставки»."
+
+msgid "We couldn't calculate the delivery price for this address. Please don't pay for the order yet — we'll contact you to confirm the details."
+msgstr "Не удалось рассчитать цену доставки на этот адрес. Пожалуйста, пока не оплачивайте заказ — мы свяжемся с вами, чтобы уточнить детали."
+
+msgid "When the price can't be calculated"
+msgstr "Когда цену не удаётся рассчитать"
+
+msgid "Show the customer my message"
+msgstr "Показать клиенту моё сообщение"
+
+msgid "Shown at checkout, on the \"Order received\" page and in the customer's order e-mail when the map can't find the address or doesn't answer. The order can still be placed; you get a \"check the distance manually\" note."
+msgstr "Показывается при оформлении, на странице «Заказ получен» и в письме клиенту о заказе, когда карта не находит адрес или не отвечает. Заказ всё равно можно оформить; вы получите заметку «проверьте расстояние вручную»."
+
+msgid "Backup map"
+msgstr "Запасная карта"
+
+msgid "When Google doesn't answer (or there is no key), use the free OpenStreetMap services"
+msgstr "Когда Google не отвечает (или нет ключа), использовать бесплатные сервисы OpenStreetMap"
+
+msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
+msgstr "Адрес отправляется на nominatim.openstreetmap.org (поиск адреса) и router.project-osrm.org (расстояние по дороге). Это бесплатные публичные сервисы для небольшого трафика: не больше одного запроса в секунду, а каждый адрес рассчитывается только один раз и запоминается. Упомяните их в политике конфиденциальности."
+

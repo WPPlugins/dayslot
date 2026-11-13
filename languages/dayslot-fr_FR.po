@@ -3861,3 +3861,33 @@ msgstr "Un point : le client n’a rien à choisir et voit son adresse. Deux ou 
 msgid "Point"
 msgstr "Point"
 
+msgid "Offered on"
+msgstr "Proposé le"
+
+msgid "Untick a day type to switch this kind off on it, e.g. no time windows on Sundays."
+msgstr "Décochez un type de jour pour désactiver ce type de livraison ce jour-là, p. ex. pas de créneaux le dimanche."
+
+msgid "Every delivery kind is switched off on this day type (%s) in \"Delivery options & prices\"."
+msgstr "Tous les types de livraison sont désactivés pour ce type de jour (%s) dans « Options et prix de livraison »."
+
+msgid "We couldn't calculate the delivery price for this address. Please don't pay for the order yet — we'll contact you to confirm the details."
+msgstr "Nous n'avons pas pu calculer le prix de livraison pour cette adresse. Merci de ne pas encore payer la commande — nous vous contacterons pour confirmer les détails."
+
+msgid "When the price can't be calculated"
+msgstr "Quand le prix ne peut pas être calculé"
+
+msgid "Show the customer my message"
+msgstr "Afficher mon message au client"
+
+msgid "Shown at checkout, on the \"Order received\" page and in the customer's order e-mail when the map can't find the address or doesn't answer. The order can still be placed; you get a \"check the distance manually\" note."
+msgstr "Affiché au paiement, sur la page « Commande reçue » et dans l'e-mail de commande du client quand la carte ne trouve pas l'adresse ou ne répond pas. La commande reste possible ; vous recevez la note « vérifier la distance manuellement »."
+
+msgid "Backup map"
+msgstr "Carte de secours"
+
+msgid "When Google doesn't answer (or there is no key), use the free OpenStreetMap services"
+msgstr "Quand Google ne répond pas (ou sans clé), utiliser les services gratuits d'OpenStreetMap"
+
+msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
+msgstr "L'adresse est envoyée à nominatim.openstreetmap.org (recherche de l'adresse) et router.project-osrm.org (distance routière). Ce sont des services publics gratuits pour un petit trafic : au plus une requête par seconde, et chaque adresse n'est calculée qu'une fois puis mémorisée. Mentionnez-les dans votre politique de confidentialité."
+

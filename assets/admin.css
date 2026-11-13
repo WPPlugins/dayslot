@@ -21,6 +21,9 @@
 .dys-vfield input, .dys-vfield select { width: 100%; max-width: 100%; }
 .dys-vfield.dys-wide { grid-column: span 2; }
 .dys-vfield.dys-full { grid-column: 1 / -1; }
+.dys-vdays > div { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.dys-vdays label { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; }
+.dys-vfield.dys-vdays input[type="checkbox"] { width: auto; margin: 0; }
 .dys-variant-card[data-type="night"] .dys-to::after { content: "↷"; }
 @media (max-width: 600px) { .dys-vfield.dys-wide { grid-column: 1 / -1; } }
 .dys-preview-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 24px; align-items: start; }

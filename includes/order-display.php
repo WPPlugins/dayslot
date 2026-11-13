@@ -99,10 +99,12 @@ add_filter(
 add_action(
 	'woocommerce_email_order_meta',
 	function ( $order, $sent_to_admin, $plain_text ) {
-		if ( ! $sent_to_admin || ! is_a( $order, 'WC_Order' ) ) {
+		if ( ! is_a( $order, 'WC_Order' ) ) {
 			return;
 		}
-		$notes = (array) apply_filters( 'dayslot_admin_email_notes', array(), $order );
+		$notes = $sent_to_admin
+			? (array) apply_filters( 'dayslot_admin_email_notes', array(), $order )
+			: (array) apply_filters( 'dayslot_customer_email_notes', array(), $order );
 		foreach ( $notes as $note ) {
 			if ( $plain_text ) {
 				echo "\n" . esc_html( wp_strip_all_tags( $note ) ) . "\n";

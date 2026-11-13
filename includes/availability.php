@@ -36,13 +36,26 @@ function dayslot_unavailable_dates( $ctx = array() ) {
 		$quick[ gmdate( 'Y-m-d', strtotime( $b['date'] . ' -1 day' ) ) ] = true;
 	}
 	$out = array();
+	// Day types on which every delivery kind is switched off (e.g. no delivery at all on Sundays).
+	$dead = array();
+	if ( 'delivery' === $ctx['mode'] && dayslot_variants() ) {
+		foreach ( array( 'weekday', 'sunday', 'holiday' ) as $type ) {
+			$dead[ $type ] = true;
+			foreach ( dayslot_variants() as $v ) {
+				if ( ! in_array( $type, (array) $v['off_days'], true ) ) {
+					unset( $dead[ $type ] );
+					break;
+				}
+			}
+		}
+	}
 	// When rescheduling, the order's own place on its date is free for it.
 	$own = $ctx['exclude_order'] ? wc_get_order( $ctx['exclude_order'] ) : null;
 	$own = $own ? (string) $own->get_meta( DAYSLOT_META ) : '';
 
 	for ( $day = $start, $i = 0; $day <= $end && $i < 800; $day = $day->modify( '+1 day' ), $i++ ) {
 		$key = $day->format( 'Y-m-d' );
-		if ( in_array( (int) $day->format( 'w' ), $closed, true ) || isset( $blocked[ $key ] ) ) {
+		if ( in_array( (int) $day->format( 'w' ), $closed, true ) || isset( $blocked[ $key ] ) || ( $dead && isset( $dead[ dayslot_day_type( $key ) ] ) ) ) {
 			$out[] = $key;
 			continue;
 		}
@@ -102,6 +115,15 @@ function dayslot_day_closed_reason( $date, $ctx = array() ) {
 	}
 	if ( in_array( $date, dayslot_blocked_dates(), true ) ) {
 		return __( 'The day is blocked (calendar or "Days off").', 'dayslot' );
+	}
+	if ( 'delivery' === $ctx['mode'] && dayslot_variants() && ! array_filter(
+		dayslot_variants(),
+		function ( $v ) use ( $date ) {
+			return dayslot_variant_on_day( $v, $date );
+		}
+	) ) {
+		/* translators: %s: day type, e.g. Sunday */
+		return sprintf( __( 'Every delivery kind is switched off on this day type (%s) in "Delivery options & prices".', 'dayslot' ), dayslot_day_type_label( dayslot_day_type( $date ) ) );
 	}
 	$limit = dayslot_day_limit( $date, $ctx );
 	if ( $limit > 0 && dayslot_occupancy( $date, $ctx )['total'] >= $limit ) {
@@ -309,10 +331,11 @@ function dayslot_day_types_cost_more() {
 	);
 	foreach ( dayslot_variants() as $v ) {
 		$holiday = '' === (string) $v['price_holiday'] ? $v['price_sunday'] : $v['price_holiday'];
-		if ( (float) $v['price_sunday'] > (float) $v['price_weekday'] ) {
+		$off     = (array) $v['off_days'];
+		if ( (float) $v['price_sunday'] > (float) $v['price_weekday'] && ! in_array( 'sunday', $off, true ) ) {
 			$out['sunday'] = true;
 		}
-		if ( (float) $holiday > (float) $v['price_weekday'] ) {
+		if ( (float) $holiday > (float) $v['price_weekday'] && ! in_array( 'holiday', $off, true ) ) {
 			$out['holiday'] = true;
 		}
 	}

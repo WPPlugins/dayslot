@@ -3861,3 +3861,33 @@ msgstr "Одна точка: клієнт нічого не обирає і ба
 msgid "Point"
 msgstr "Точка"
 
+msgid "Offered on"
+msgstr "Доступно в"
+
+msgid "Untick a day type to switch this kind off on it, e.g. no time windows on Sundays."
+msgstr "Зніміть позначку з типу дня, щоб вимкнути цей вид доставки в нього, наприклад без інтервалів у неділю."
+
+msgid "Every delivery kind is switched off on this day type (%s) in \"Delivery options & prices\"."
+msgstr "Усі види доставки вимкнені для цього типу дня (%s) у «Варіанти та ціни доставки»."
+
+msgid "We couldn't calculate the delivery price for this address. Please don't pay for the order yet — we'll contact you to confirm the details."
+msgstr "Не вдалося розрахувати ціну доставки на цю адресу. Будь ласка, поки не оплачуйте замовлення — ми зв’яжемося з вами, щоб уточнити деталі."
+
+msgid "When the price can't be calculated"
+msgstr "Коли ціну не вдається розрахувати"
+
+msgid "Show the customer my message"
+msgstr "Показати клієнту моє повідомлення"
+
+msgid "Shown at checkout, on the \"Order received\" page and in the customer's order e-mail when the map can't find the address or doesn't answer. The order can still be placed; you get a \"check the distance manually\" note."
+msgstr "Показується під час оформлення, на сторінці «Замовлення отримано» та в листі клієнту про замовлення, коли карта не знаходить адресу або не відповідає. Замовлення все одно можна оформити; ви отримаєте нотатку «перевірте відстань вручну»."
+
+msgid "Backup map"
+msgstr "Запасна карта"
+
+msgid "When Google doesn't answer (or there is no key), use the free OpenStreetMap services"
+msgstr "Коли Google не відповідає (або немає ключа), використовувати безкоштовні сервіси OpenStreetMap"
+
+msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
+msgstr "Адреса надсилається на nominatim.openstreetmap.org (пошук адреси) і router.project-osrm.org (відстань дорогою). Це безкоштовні публічні сервіси для невеликого трафіку: не більше одного запиту на секунду, а кожна адреса розраховується лише раз і запам’ятовується. Згадайте їх у політиці конфіденційності."
+

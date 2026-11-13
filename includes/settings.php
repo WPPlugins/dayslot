@@ -406,6 +406,10 @@ function dayslot_sanitize_variants( $rows ) {
 			'price_weekday' => (float) $cost( isset( $row['price_weekday'] ) ? $row['price_weekday'] : 0 ),
 			'price_sunday'  => (float) $cost( isset( $row['price_sunday'] ) ? $row['price_sunday'] : 0 ),
 			'price_holiday' => $cost( isset( $row['price_holiday'] ) ? $row['price_holiday'] : '' ),
+			// The form sends "days" with a marker; a save from code keeps what it had.
+			'off_days'      => isset( $row['days']['form'] )
+				? array_values( array_diff( array( 'weekday', 'sunday', 'holiday' ), array_keys( array_filter( (array) $row['days'] ) ) ) )
+				: ( isset( $row['off_days'] ) ? array_values( array_intersect( (array) $row['off_days'], array( 'weekday', 'sunday', 'holiday' ) ) ) : array() ),
 			'enabled'       => empty( $row['enabled'] ) ? 'no' : 'yes',
 		);
 	}
@@ -653,6 +657,7 @@ function dayslot_render_variant_row( $i, $row ) {
 			'price_weekday' => '',
 			'price_sunday'  => '',
 			'price_holiday' => '',
+			'off_days'      => array(),
 			'enabled'       => 'yes',
 		)
 	);
@@ -704,6 +709,12 @@ function dayslot_render_variant_row( $i, $row ) {
 			$field( sprintf( __( 'Price Sunday (%s)', 'dayslot' ), $cur ), '<input type="text" inputmode="decimal" name="' . esc_attr( $name ) . '[price_sunday]" value="' . esc_attr( $money( $row['price_sunday'] ) ) . '" placeholder="0">' );
 			/* translators: %s: currency symbol */
 			$field( sprintf( __( 'Price holiday (%s)', 'dayslot' ), $cur ), '<input type="text" inputmode="decimal" name="' . esc_attr( $name ) . '[price_holiday]" value="' . esc_attr( $money( $row['price_holiday'] ) ) . '" placeholder="' . esc_attr__( '= Sunday', 'dayslot' ) . '">' );
+			$off  = (array) $row['off_days'];
+			$days = '<input type="hidden" name="' . esc_attr( $name ) . '[days][form]" value="1">';
+			foreach ( array( 'weekday', 'sunday', 'holiday' ) as $type ) {
+				$days .= '<label><input type="checkbox" name="' . esc_attr( $name ) . '[days][' . $type . ']" value="1"' . checked( ! in_array( $type, $off, true ), true, false ) . '> ' . esc_html( dayslot_day_type_label( $type ) ) . '</label>';
+			}
+			echo '<div class="dys-vfield dys-full dys-vdays"><span>' . esc_html__( 'Offered on', 'dayslot' ) . '</span><div>' . wp_kses( $days, dayslot_form_tags() ) . '</div><small>' . esc_html__( 'Untick a day type to switch this kind off on it, e.g. no time windows on Sundays.', 'dayslot' ) . '</small></div>';
 			?>
 		</div>
 		<p class="description dys-type-help" data-interval="<?php esc_attr_e( 'The customer picks one window. Exact-time orders also take a place in the window they fall into.', 'dayslot' ); ?>" data-exact="<?php esc_attr_e( 'The customer picks an exact time between From and To.', 'dayslot' ); ?>" data-night="<?php esc_attr_e( 'The customer picks an exact time between From and To over midnight (e.g. 21:00–08:00, 02:15). Times after midnight belong to the night after the chosen date.', 'dayslot' ); ?>"></p>

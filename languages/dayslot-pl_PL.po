@@ -3900,3 +3900,33 @@ msgstr "Jeden punkt: klient nie ma wyboru i widzi jego adres. Dwa lub więcej: k
 msgid "Point"
 msgstr "Punkt"
 
+msgid "Offered on"
+msgstr "Dostępne w"
+
+msgid "Untick a day type to switch this kind off on it, e.g. no time windows on Sundays."
+msgstr "Odznacz rodzaj dnia, aby wyłączyć w nim ten rodzaj dostawy, np. bez przedziałów czasowych w niedziele."
+
+msgid "Every delivery kind is switched off on this day type (%s) in \"Delivery options & prices\"."
+msgstr "Wszystkie rodzaje dostawy są wyłączone w tym rodzaju dnia (%s) w „Opcje i ceny dostawy”."
+
+msgid "We couldn't calculate the delivery price for this address. Please don't pay for the order yet — we'll contact you to confirm the details."
+msgstr "Nie udało się obliczyć ceny dostawy pod ten adres. Prosimy jeszcze nie opłacać zamówienia — skontaktujemy się, aby potwierdzić szczegóły."
+
+msgid "When the price can't be calculated"
+msgstr "Gdy nie da się obliczyć ceny"
+
+msgid "Show the customer my message"
+msgstr "Pokaż klientowi moją wiadomość"
+
+msgid "Shown at checkout, on the \"Order received\" page and in the customer's order e-mail when the map can't find the address or doesn't answer. The order can still be placed; you get a \"check the distance manually\" note."
+msgstr "Widoczna przy zamówieniu, na stronie „Zamówienie otrzymane” i w e-mailu do klienta, gdy mapa nie znajdzie adresu albo nie odpowiada. Zamówienie nadal można złożyć; dostaniesz notatkę „sprawdź odległość ręcznie”."
+
+msgid "Backup map"
+msgstr "Mapa zapasowa"
+
+msgid "When Google doesn't answer (or there is no key), use the free OpenStreetMap services"
+msgstr "Gdy Google nie odpowiada (albo nie ma klucza), użyj darmowych usług OpenStreetMap"
+
+msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
+msgstr "Adres trafia do nominatim.openstreetmap.org (wyszukanie adresu) i router.project-osrm.org (odległość drogowa). To darmowe publiczne usługi dla małego ruchu: najwyżej jedno zapytanie na sekundę, a każdy adres jest liczony tylko raz i zapamiętywany. Wspomnij o nich w polityce prywatności."
+

@@ -186,6 +186,7 @@ function dayslot_wizard_save_delivery( $post ) {
 			'price_weekday' => isset( $in['price_weekday'] ) ? $in['price_weekday'] : $v['price_weekday'],
 			'price_sunday'  => isset( $in['price_sunday'] ) ? $in['price_sunday'] : $v['price_sunday'],
 			'price_holiday' => $v['price_holiday'],
+			'off_days'      => $v['off_days'],
 			'enabled'       => ! empty( $in['enabled'] ),
 		);
 	}
