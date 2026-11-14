@@ -3891,3 +3891,216 @@ msgstr "Когда Google не отвечает (или нет ключа), ис
 msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
 msgstr "Адрес отправляется на nominatim.openstreetmap.org (поиск адреса) и router.project-osrm.org (расстояние по дороге). Это бесплатные публичные сервисы для небольшого трафика: не больше одного запроса в секунду, а каждый адрес рассчитывается только один раз и запоминается. Упомяните их в политике конфиденциальности."
 
+msgid "%1$s d. after, at %2$s:00"
+msgstr "через %1$s дн., в %2$s:00"
+
+msgid "%1$s d. before, at %2$s:00"
+msgstr "за %1$s дн., в %2$s:00"
+
+msgid "+ New message"
+msgstr "+ Новое сообщение"
+
+msgid "Automatic sending works for e-mails. SMS and WhatsApp you send with one tap from the order: the phone opens the message ready to send, from your own number."
+msgstr "Автоматически отправляются письма. SMS и WhatsApp вы отправляете одним касанием из заказа: телефон открывает готовое сообщение с вашего номера."
+
+msgid "Automatically by e-mail, days after the delivery (completed orders)"
+msgstr "Автоматически письмом, через несколько дней после доставки (выполненные заказы)"
+
+msgid "Automatically by e-mail, days before the delivery"
+msgstr "Автоматически письмом, за несколько дней до доставки"
+
+msgid "Automatically by e-mail, right after the order"
+msgstr "Автоматически письмом, сразу после заказа"
+
+msgid "By hand (from the order)"
+msgstr "Вручную (из заказа)"
+
+msgid "Call"
+msgstr "Позвонить"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Customer note"
+msgstr "Примечание клиента"
+
+msgid "Day before the delivery"
+msgstr "День перед доставкой"
+
+msgid "Day before the pickup"
+msgstr "День перед самовывозом"
+
+msgid "Days"
+msgstr "Дней"
+
+msgid "Delete this message?"
+msgstr "Удалить это сообщение?"
+
+msgid "E-mail"
+msgstr "E-mail"
+
+msgid "E-mail sent."
+msgstr "Письмо отправлено."
+
+msgid "E-mail subject"
+msgstr "Тема письма"
+
+msgid "For"
+msgstr "Для"
+
+msgid "Hour"
+msgstr "Час"
+
+msgid "Mark as completed"
+msgstr "Отметить как выполненный"
+
+msgid "Marked as completed in the phone app (%s)."
+msgstr "Отмечено как выполненный в приложении на телефоне (%s)."
+
+msgid "Marked as completed."
+msgstr "Отмечено как выполненный."
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Message \"%1$s\" sent: %2$s (%3$s)."
+msgstr "Сообщение «%1$s» отправлено: %2$s (%3$s)."
+
+msgid "Navigate"
+msgstr "Маршрут"
+
+msgid "No orders on this day."
+msgstr "В этот день заказов нет."
+
+msgid "Open in WordPress"
+msgstr "Открыть в WordPress"
+
+msgid "Order ready"
+msgstr "Заказ готов"
+
+msgid "Orders"
+msgstr "Заказы"
+
+msgid "Own text"
+msgstr "Свой текст"
+
+msgid "Payment"
+msgstr "Оплата"
+
+msgid "Phone number"
+msgstr "Номер телефона"
+
+msgid "Please enter a phone number."
+msgstr "Введите номер телефона."
+
+msgid "Please enter a valid e-mail address."
+msgstr "Введите правильный адрес e-mail."
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid "Saved on the order as sent."
+msgstr "Сохранено в заказе как отправленное."
+
+msgid "Saved."
+msgstr "Сохранено."
+
+msgid "Send a message"
+msgstr "Отправить сообщение"
+
+msgid "Sending"
+msgstr "Отправка"
+
+msgid "Sent"
+msgstr "Отправленные"
+
+msgid "Tab \"Orders\": the orders of every day with all details; send a message by SMS or WhatsApp from your phone (the text is ready, you only tap Send) or by e-mail from the site, call or navigate. Tab \"Messages\": your own message texts; each can also go out automatically by e-mail."
+msgstr "Вкладка «Заказы»: заказы каждого дня со всеми подробностями; отправьте сообщение SMS или в WhatsApp с телефона (текст готов, нажмите только Отправить) или письмом с сайта, позвоните или постройте маршрут. Вкладка «Сообщения»: ваши собственные тексты; каждый может также уходить автоматически письмом."
+
+msgid "Thank you and review"
+msgstr "Благодарность и отзыв"
+
+msgid "Thank you for your order"
+msgstr "Спасибо за заказ"
+
+msgid "The e-mail could not be sent. Please try again."
+msgstr "Не удалось отправить письмо. Попробуйте ещё раз."
+
+msgid "The link is like a key: whoever has it can check prices, book times, see the orders with the customers' details and send them messages. Give it only to people you trust and don't post it publicly; if a phone is lost, click \"New link\"."
+msgstr "Ссылка — как ключ: у кого она есть, может проверять цены, бронировать время, видеть заказы с данными клиентов и отправлять им сообщения. Давайте её только тем, кому доверяете, и не публикуйте; если телефон потерялся, нажмите «Новая ссылка»."
+
+msgid "Tomorrow we deliver your order"
+msgstr "Завтра доставим ваш заказ"
+
+msgid "Tomorrow you pick up your order"
+msgstr "Завтра самовывоз вашего заказа"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Which message?"
+msgstr "Какое сообщение?"
+
+msgid "Words you can use (tap to add):"
+msgstr "Слова, которые можно использовать (коснитесь, чтобы добавить):"
+
+msgid "Your order {order} is ready"
+msgstr "Ваш заказ {order} готов"
+
+msgid "Your order {order} — payment"
+msgstr "Ваш заказ {order} — оплата"
+
+msgid "automatic"
+msgstr "автоматически"
+
+msgid "automatic e-mail"
+msgstr "автоматическое письмо"
+
+msgid "by hand"
+msgstr "вручную"
+
+msgid "copied"
+msgstr "скопировано"
+
+msgid "e-mail"
+msgstr "письмо"
+
+msgid "e-mail, automatic"
+msgstr "письмо, автоматически"
+
+msgid "no time"
+msgstr "без времени"
+
+msgid "not paid"
+msgstr "не оплачен"
+
+msgid "paid"
+msgstr "оплачен"
+
+msgid "right after the order"
+msgstr "сразу после заказа"
+
+msgid "Hello {name}!\nTo confirm your booking for {date}, please pay for the order {order} ({total}).\nAfter paying, please send us the confirmation. Thank you!"
+msgstr "Здравствуйте, {name}!\nЧтобы подтвердить бронь на {date}, оплатите, пожалуйста, заказ {order} ({total}).\nПосле оплаты пришлите нам подтверждение. Спасибо!"
+
+msgid "Good morning {name}!\nA reminder: tomorrow, {date} at {time}, we'll deliver your order to {address}.\nSee you!"
+msgstr "Доброе утро, {name}!\nНапоминаем: завтра, {date} в {time}, мы доставим ваш заказ по адресу {address}.\nДо встречи!"
+
+msgid "Good morning {name}!\nA reminder: tomorrow, {date} at {time}, your order is waiting for you at {pickup}.\nSee you!"
+msgstr "Доброе утро, {name}!\nНапоминаем: завтра, {date} в {time}, ваш заказ будет ждать вас: {pickup}.\nДо встречи!"
+
+msgid "Hello {name}!\nYour order {order} is ready.\nSee you soon!"
+msgstr "Здравствуйте, {name}!\nВаш заказ {order} готов.\nДо встречи!"
+
+msgid "Thank you for your order, {name}!\nWe'd be very happy if you left us a short review — it helps us a lot.\nSee you next time!"
+msgstr "Спасибо за заказ, {name}!\nБудем очень рады короткому отзыву — это нам очень помогает.\nДо следующей встречи!"
+
+msgid "Billing address"
+msgstr "Адрес плательщика"
+
+msgid "Ordered on"
+msgstr "Дата заказа"
+
+msgid "Open the route in"
+msgstr "Открыть маршрут в"
+

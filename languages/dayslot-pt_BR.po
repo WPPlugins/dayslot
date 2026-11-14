@@ -3891,3 +3891,216 @@ msgstr "Quando o Google não responde (ou não há chave), usar os serviços gra
 msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
 msgstr "O endereço é enviado para nominatim.openstreetmap.org (busca do endereço) e router.project-osrm.org (distância por estrada). São serviços públicos gratuitos para pouco tráfego: no máximo uma consulta por segundo, e cada endereço é calculado só uma vez e guardado. Mencione-os na sua política de privacidade."
 
+msgid "%1$s d. after, at %2$s:00"
+msgstr "%1$s d. depois, às %2$s:00"
+
+msgid "%1$s d. before, at %2$s:00"
+msgstr "%1$s d. antes, às %2$s:00"
+
+msgid "+ New message"
+msgstr "+ Nova mensagem"
+
+msgid "Automatic sending works for e-mails. SMS and WhatsApp you send with one tap from the order: the phone opens the message ready to send, from your own number."
+msgstr "O envio automático funciona para e-mails. SMS e WhatsApp você envia com um toque a partir do pedido: o telefone abre a mensagem pronta do seu próprio número."
+
+msgid "Automatically by e-mail, days after the delivery (completed orders)"
+msgstr "Automaticamente por e-mail, dias depois da entrega (pedidos concluídos)"
+
+msgid "Automatically by e-mail, days before the delivery"
+msgstr "Automaticamente por e-mail, dias antes da entrega"
+
+msgid "Automatically by e-mail, right after the order"
+msgstr "Automaticamente por e-mail, logo após o pedido"
+
+msgid "By hand (from the order)"
+msgstr "Manualmente (a partir do pedido)"
+
+msgid "Call"
+msgstr "Ligar"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Customer note"
+msgstr "Observação do cliente"
+
+msgid "Day before the delivery"
+msgstr "Dia antes da entrega"
+
+msgid "Day before the pickup"
+msgstr "Dia antes da retirada"
+
+msgid "Days"
+msgstr "Dias"
+
+msgid "Delete this message?"
+msgstr "Excluir esta mensagem?"
+
+msgid "E-mail"
+msgstr "E-mail"
+
+msgid "E-mail sent."
+msgstr "E-mail enviado."
+
+msgid "E-mail subject"
+msgstr "Assunto do e-mail"
+
+msgid "For"
+msgstr "Para"
+
+msgid "Hour"
+msgstr "Hora"
+
+msgid "Mark as completed"
+msgstr "Marcar como concluído"
+
+msgid "Marked as completed in the phone app (%s)."
+msgstr "Marcado como concluído no app do telefone (%s)."
+
+msgid "Marked as completed."
+msgstr "Marcado como concluído."
+
+msgid "Message"
+msgstr "Mensagem"
+
+msgid "Message \"%1$s\" sent: %2$s (%3$s)."
+msgstr "Mensagem “%1$s” enviada: %2$s (%3$s)."
+
+msgid "Navigate"
+msgstr "Navegar"
+
+msgid "No orders on this day."
+msgstr "Nenhum pedido neste dia."
+
+msgid "Open in WordPress"
+msgstr "Abrir no WordPress"
+
+msgid "Order ready"
+msgstr "Pedido pronto"
+
+msgid "Orders"
+msgstr "Pedidos"
+
+msgid "Own text"
+msgstr "Texto próprio"
+
+msgid "Payment"
+msgstr "Pagamento"
+
+msgid "Phone number"
+msgstr "Número de telefone"
+
+msgid "Please enter a phone number."
+msgstr "Digite um número de telefone."
+
+msgid "Please enter a valid e-mail address."
+msgstr "Digite um endereço de e-mail válido."
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid "Saved on the order as sent."
+msgstr "Salvo no pedido como enviado."
+
+msgid "Saved."
+msgstr "Salvo."
+
+msgid "Send a message"
+msgstr "Enviar uma mensagem"
+
+msgid "Sending"
+msgstr "Envio"
+
+msgid "Sent"
+msgstr "Enviadas"
+
+msgid "Tab \"Orders\": the orders of every day with all details; send a message by SMS or WhatsApp from your phone (the text is ready, you only tap Send) or by e-mail from the site, call or navigate. Tab \"Messages\": your own message texts; each can also go out automatically by e-mail."
+msgstr "Aba “Pedidos”: os pedidos de cada dia com todos os detalhes; envie uma mensagem por SMS ou WhatsApp do seu telefone (o texto está pronto, você só toca em Enviar) ou por e-mail do site, ligue ou navegue. Aba “Mensagens”: seus próprios textos; cada um também pode sair automaticamente por e-mail."
+
+msgid "Thank you and review"
+msgstr "Agradecimento e avaliação"
+
+msgid "Thank you for your order"
+msgstr "Obrigado pelo seu pedido"
+
+msgid "The e-mail could not be sent. Please try again."
+msgstr "Não foi possível enviar o e-mail. Tente novamente."
+
+msgid "The link is like a key: whoever has it can check prices, book times, see the orders with the customers' details and send them messages. Give it only to people you trust and don't post it publicly; if a phone is lost, click \"New link\"."
+msgstr "O link é como uma chave: quem o tem pode consultar preços, reservar horários, ver os pedidos com os dados dos clientes e enviar mensagens a eles. Dê-o só a pessoas de confiança e não o publique; se um telefone for perdido, clique em “Novo link”."
+
+msgid "Tomorrow we deliver your order"
+msgstr "Amanhã entregamos o seu pedido"
+
+msgid "Tomorrow you pick up your order"
+msgstr "Amanhã você retira o seu pedido"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Which message?"
+msgstr "Qual mensagem?"
+
+msgid "Words you can use (tap to add):"
+msgstr "Palavras que você pode usar (toque para adicionar):"
+
+msgid "Your order {order} is ready"
+msgstr "Seu pedido {order} está pronto"
+
+msgid "Your order {order} — payment"
+msgstr "Seu pedido {order} — pagamento"
+
+msgid "automatic"
+msgstr "automático"
+
+msgid "automatic e-mail"
+msgstr "e-mail automático"
+
+msgid "by hand"
+msgstr "manualmente"
+
+msgid "copied"
+msgstr "copiado"
+
+msgid "e-mail"
+msgstr "e-mail"
+
+msgid "e-mail, automatic"
+msgstr "e-mail, automático"
+
+msgid "no time"
+msgstr "sem horário"
+
+msgid "not paid"
+msgstr "não pago"
+
+msgid "paid"
+msgstr "pago"
+
+msgid "right after the order"
+msgstr "logo após o pedido"
+
+msgid "Hello {name}!\nTo confirm your booking for {date}, please pay for the order {order} ({total}).\nAfter paying, please send us the confirmation. Thank you!"
+msgstr "Olá {name}!\nPara confirmar a sua reserva para {date}, pague o pedido {order} ({total}).\nDepois do pagamento, envie-nos o comprovante. Obrigado!"
+
+msgid "Good morning {name}!\nA reminder: tomorrow, {date} at {time}, we'll deliver your order to {address}.\nSee you!"
+msgstr "Bom dia, {name}!\nLembrete: amanhã, {date} às {time}, entregaremos o seu pedido em {address}.\nAté logo!"
+
+msgid "Good morning {name}!\nA reminder: tomorrow, {date} at {time}, your order is waiting for you at {pickup}.\nSee you!"
+msgstr "Bom dia, {name}!\nLembrete: amanhã, {date} às {time}, o seu pedido espera por você em {pickup}.\nAté logo!"
+
+msgid "Hello {name}!\nYour order {order} is ready.\nSee you soon!"
+msgstr "Olá {name}!\nO seu pedido {order} está pronto.\nAté logo!"
+
+msgid "Thank you for your order, {name}!\nWe'd be very happy if you left us a short review — it helps us a lot.\nSee you next time!"
+msgstr "Obrigado pelo seu pedido, {name}!\nFicaríamos muito felizes com uma breve avaliação — isso nos ajuda muito.\nAté a próxima!"
+
+msgid "Billing address"
+msgstr "Endereço de cobrança"
+
+msgid "Ordered on"
+msgstr "Pedido em"
+
+msgid "Open the route in"
+msgstr "Abrir a rota no"
+

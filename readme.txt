@@ -1,21 +1,21 @@
-=== Dayslot – Delivery Date, Time Slots & Pickup for WooCommerce ===
+=== Dayslot – Delivery Date, Time Slots & Local Pickup for WooCommerce ===
 Contributors: creonix
-Tags: delivery date, time slots, delivery calendar, pickup, woocommerce delivery
+Tags: delivery date, delivery time, time slots, local pickup, pickup date
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.1.20
+Stable tag: 1.1.21
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Customers choose delivery or pickup, a day and a time slot at checkout. Prices per slot and day, daily limits and a calendar of your deliveries.
+WooCommerce delivery date and time slot picker with local pickup: limits per slot, Sunday and holiday prices, and a delivery calendar.
 
 == Description ==
 
-[//]: # (VIDEO: put the YouTube link here, alone on its own line, e.g. https://www.youtube.com/watch?v=XXXXXXXXXXX)
+**Dayslot is a free WooCommerce delivery date and time slot plugin.** Customers choose delivery or local pickup, the delivery date and a time slot right at checkout — and you never take more orders than you can deliver.
 
-Dayslot is for shops that deliver on a chosen day and at a chosen time: flowers, cakes, balloons and party decorations, gifts, catering and restaurants, groceries, furniture and anything else you bring to the door or let customers collect.
+It is made for shops that deliver on a chosen day and at a chosen time: florists, bakeries and cake shops, balloons and party decorations, gifts, catering and restaurants, groceries, furniture — anything you bring to the door or let customers collect. Same-day delivery, next-day delivery, delivery windows, an exact delivery time and night delivery all work out of the box.
 
 At checkout the customer goes through three short steps — **how** (delivery or pickup), **which day**, **what time** — on a calendar made for phones. Busy days and full time slots can't be picked, the price of each option is shown before choosing, and the delivery price lands in the WooCommerce total as a normal shipping cost. You see every order on a delivery calendar and move it with drag & drop.
 
@@ -25,6 +25,7 @@ Right after activation a short setup wizard (about 5 minutes) asks for your days
 
 * Time windows (8–10, 10–12 …), an exact time (every 15 minutes or any step you like) and a night window that runs past midnight
 * Each kind of delivery shows its hours and an optional note ("the courier calls 15 minutes before")
+* Switch each kind on or off for Monday–Saturday, Sundays and holidays — e.g. 2-hour windows on weekdays and 1-hour windows on Sundays
 * Working days, days off, blocked dates and holidays (your own list; Polish public holidays can be added automatically)
 * Minimum notice (e.g. "order at least 2 hours ahead") and how far ahead customers can book
 * Limits per day and per time window; an exact time takes a place in the window it falls into, so you are never double-booked
@@ -40,9 +41,9 @@ Right after activation a short setup wizard (about 5 minutes) asks for your days
 * A small extra charge for small orders
 * Price breakdown on the order, in e-mails and on the thank-you page
 
-= Pickup =
+= Local pickup =
 
-* A "Pickup" button with your address next to "Delivery"; the customer picks the day
+* A "Pickup" button with your address next to "Delivery"; the customer picks the pickup date (store pickup / click and collect)
 * Pickup or delivery is saved on the order and shown in the calendar in its own colour
 
 = Checkout =
@@ -96,6 +97,8 @@ Dayslot is fully usable for free. If you need more, Dayslot Pro adds (14-day fre
 * Google Calendar sync in real time, your own calendar entries (orders by phone or social media) and calendar import
 * Orders completed by themselves after delivery, a "your order is ready" e-mail and a review request
 * The whole checkout and My Account styled to match, custom CSS and an availability calendar widget
+* A phone app for you and your team (an icon on the home screen, no login): the orders of every day, week or month with products and pictures, call or navigate (Apple Maps, Google Maps, Waze), and your own messages sent by SMS or WhatsApp from your phone or by e-mail — also automatically
+* A backup map (OpenStreetMap) when Google doesn't answer, and your own message when a delivery price can't be calculated
 
 More about Pro: [creonix.pl](https://creonix.pl/)
 
@@ -161,6 +164,22 @@ Yes. The checkout is not cached by caching plugins, and the free times are loade
 
 Nothing is deleted. Your settings stay in the database and the chosen dates and times stay saved on your orders, so reinstalling Dayslot brings everything back. While the plugin is removed, the delivery dates are simply not shown.
 
+= Can I offer different time slots on Sundays or holidays? =
+
+Yes. Every kind of delivery (time windows, an exact time, night) can be switched off for Monday–Saturday, Sundays or holidays, and each has its own price for those days. For example: 2-hour windows on weekdays, 1-hour windows only on Sundays.
+
+= Can customers choose a pickup date? =
+
+Yes. Next to "Delivery" the customer sees a "Pickup" button with your address and picks the day. Pickup times (the hour), several pickup points and their own opening hours are part of Dayslot Pro.
+
+= Does it work for same-day and next-day delivery? =
+
+Yes. Set the minimum notice in hours or days ("order at least 2 hours ahead"); times that are too soon can't be picked. Extra prices for same-day or next-day delivery and an "as soon as possible" option are in Dayslot Pro.
+
+= Can I limit the number of orders per time slot? =
+
+Yes: a limit per time window and per day. Full slots are greyed out, hidden or replaced by your own message.
+
 = Can customers change the date later? =
 
 You can change it on any order in the admin or by dragging it in the calendar, with an e-mail to the customer. Letting customers change the date themselves in My Account is part of Dayslot Pro.
@@ -170,7 +189,7 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 1. The checkout on a phone: delivery or pickup, the day, then the time with its price.
 2. The WooCommerce Checkout block on a computer: booked times show your message, the delivery price appears in the order summary.
 3. The same steps in the classic checkout.
-4. Delivery options and prices: time windows, exact time and night, prices per day type.
+4. Delivery options and prices: time windows, exact time and night, prices per day type, each kind on or off for weekdays, Sundays and holidays.
 5. The delivery calendar: a month with all deliveries and pickups.
 6. A day in the calendar with the order card (customer, phone, address, products, price).
 7. The setup wizard: ready in about 5 minutes.
@@ -179,6 +198,11 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 10. The order e-mail to the customer with the delivery date and time.
 
 == Changelog ==
+
+= 1.1.21 =
+* Pro: Phone app — new tab "Orders": the orders and own entries of every day with all details (phone, address, products, payment, notes), call, navigate, mark as completed.
+* Pro: Phone app — send a message from an order: choose one of your texts, then SMS or WhatsApp from your phone (the text and number are ready, you only tap Send) or e-mail from the site. Every message sent is written on the order.
+* Pro: Phone app — new tab "Messages": your own texts with words like {name}, {date}, {time}, {address}; each can also go out automatically by e-mail (days before the delivery, right after the order, or days after the delivery).
 
 = 1.1.20 =
 * Every delivery kind (time windows, exact time, night) can be switched off for Mon–Sat, Sundays or holidays — e.g. no time windows on Sundays. A day type with every kind off can't be picked for delivery.
@@ -289,6 +313,9 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 * First release as Dayslot (previously "Delivery & Event Date Calendar"): delivery or pickup, date and time at checkout, price table per day type, limits, holidays, delivery calendar, .ics link, setup wizard, 10 translations.
 
 == Upgrade Notice ==
+
+= 1.1.21 =
+Pro: Phone app with the orders of every day and your own messages by SMS, WhatsApp or e-mail.
 
 = 1.1.20 =
 Delivery kinds can be switched off on Sundays or holidays; Pro: backup map and your own message when the price can't be calculated.

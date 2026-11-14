@@ -3891,3 +3891,216 @@ msgstr "Když Google neodpovídá (nebo chybí klíč), použít bezplatné slu�
 msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
 msgstr "Adresa se odešle na nominatim.openstreetmap.org (vyhledání adresy) a router.project-osrm.org (vzdálenost po silnici). Jsou to bezplatné veřejné služby pro malý provoz: nejvýše jeden dotaz za sekundu a každá adresa se spočítá jen jednou a uloží se. Uveďte je v zásadách ochrany osobních údajů."
 
+msgid "%1$s d. after, at %2$s:00"
+msgstr "%1$s d. po, v %2$s:00"
+
+msgid "%1$s d. before, at %2$s:00"
+msgstr "%1$s d. před, v %2$s:00"
+
+msgid "+ New message"
+msgstr "+ Nová zpráva"
+
+msgid "Automatic sending works for e-mails. SMS and WhatsApp you send with one tap from the order: the phone opens the message ready to send, from your own number."
+msgstr "Automaticky se odesílají e-maily. SMS a WhatsApp odešlete jedním klepnutím z objednávky: telefon otevře hotovou zprávu z vašeho čísla."
+
+msgid "Automatically by e-mail, days after the delivery (completed orders)"
+msgstr "Automaticky e-mailem, dny po doručení (dokončené objednávky)"
+
+msgid "Automatically by e-mail, days before the delivery"
+msgstr "Automaticky e-mailem, dny před doručením"
+
+msgid "Automatically by e-mail, right after the order"
+msgstr "Automaticky e-mailem, hned po objednávce"
+
+msgid "By hand (from the order)"
+msgstr "Ručně (z objednávky)"
+
+msgid "Call"
+msgstr "Zavolat"
+
+msgid "Copy"
+msgstr "Kopírovat"
+
+msgid "Customer note"
+msgstr "Poznámka zákazníka"
+
+msgid "Day before the delivery"
+msgstr "Den před doručením"
+
+msgid "Day before the pickup"
+msgstr "Den před vyzvednutím"
+
+msgid "Days"
+msgstr "Dny"
+
+msgid "Delete this message?"
+msgstr "Smazat tuto zprávu?"
+
+msgid "E-mail"
+msgstr "E-mail"
+
+msgid "E-mail sent."
+msgstr "E-mail odeslán."
+
+msgid "E-mail subject"
+msgstr "Předmět e-mailu"
+
+msgid "For"
+msgstr "Pro"
+
+msgid "Hour"
+msgstr "Hodina"
+
+msgid "Mark as completed"
+msgstr "Označit jako dokončené"
+
+msgid "Marked as completed in the phone app (%s)."
+msgstr "Označeno jako dokončené v aplikaci v telefonu (%s)."
+
+msgid "Marked as completed."
+msgstr "Označeno jako dokončené."
+
+msgid "Message"
+msgstr "Zpráva"
+
+msgid "Message \"%1$s\" sent: %2$s (%3$s)."
+msgstr "Zpráva „%1$s“ odeslána: %2$s (%3$s)."
+
+msgid "Navigate"
+msgstr "Navigovat"
+
+msgid "No orders on this day."
+msgstr "V tento den žádné objednávky."
+
+msgid "Open in WordPress"
+msgstr "Otevřít ve WordPressu"
+
+msgid "Order ready"
+msgstr "Objednávka připravena"
+
+msgid "Orders"
+msgstr "Objednávky"
+
+msgid "Own text"
+msgstr "Vlastní text"
+
+msgid "Payment"
+msgstr "Platba"
+
+msgid "Phone number"
+msgstr "Telefonní číslo"
+
+msgid "Please enter a phone number."
+msgstr "Zadejte telefonní číslo."
+
+msgid "Please enter a valid e-mail address."
+msgstr "Zadejte platnou e-mailovou adresu."
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid "Saved on the order as sent."
+msgstr "Uloženo v objednávce jako odeslané."
+
+msgid "Saved."
+msgstr "Uloženo."
+
+msgid "Send a message"
+msgstr "Poslat zprávu"
+
+msgid "Sending"
+msgstr "Odesílání"
+
+msgid "Sent"
+msgstr "Odeslané"
+
+msgid "Tab \"Orders\": the orders of every day with all details; send a message by SMS or WhatsApp from your phone (the text is ready, you only tap Send) or by e-mail from the site, call or navigate. Tab \"Messages\": your own message texts; each can also go out automatically by e-mail."
+msgstr "Karta „Objednávky“: objednávky každého dne se všemi podrobnostmi; pošlete zprávu SMS nebo přes WhatsApp z telefonu (text je připravený, jen klepnete na Odeslat) nebo e-mailem z webu, zavolejte nebo navigujte. Karta „Zprávy“: vaše vlastní texty; každý může jít i automaticky e-mailem."
+
+msgid "Thank you and review"
+msgstr "Poděkování a recenze"
+
+msgid "Thank you for your order"
+msgstr "Děkujeme za objednávku"
+
+msgid "The e-mail could not be sent. Please try again."
+msgstr "E-mail se nepodařilo odeslat. Zkuste to znovu."
+
+msgid "The link is like a key: whoever has it can check prices, book times, see the orders with the customers' details and send them messages. Give it only to people you trust and don't post it publicly; if a phone is lost, click \"New link\"."
+msgstr "Odkaz je jako klíč: kdo ho má, může zjišťovat ceny, rezervovat časy, vidět objednávky s údaji zákazníků a posílat jim zprávy. Dejte ho jen lidem, kterým věříte, a nezveřejňujte ho; při ztrátě telefonu klikněte na „Nový odkaz“."
+
+msgid "Tomorrow we deliver your order"
+msgstr "Zítra doručíme vaši objednávku"
+
+msgid "Tomorrow you pick up your order"
+msgstr "Zítra si vyzvednete objednávku"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Which message?"
+msgstr "Která zpráva?"
+
+msgid "Words you can use (tap to add):"
+msgstr "Slova, která můžete použít (klepnutím přidáte):"
+
+msgid "Your order {order} is ready"
+msgstr "Vaše objednávka {order} je připravena"
+
+msgid "Your order {order} — payment"
+msgstr "Vaše objednávka {order} — platba"
+
+msgid "automatic"
+msgstr "automaticky"
+
+msgid "automatic e-mail"
+msgstr "automatický e-mail"
+
+msgid "by hand"
+msgstr "ručně"
+
+msgid "copied"
+msgstr "zkopírováno"
+
+msgid "e-mail"
+msgstr "e-mail"
+
+msgid "e-mail, automatic"
+msgstr "e-mail, automaticky"
+
+msgid "no time"
+msgstr "bez času"
+
+msgid "not paid"
+msgstr "nezaplaceno"
+
+msgid "paid"
+msgstr "zaplaceno"
+
+msgid "right after the order"
+msgstr "hned po objednávce"
+
+msgid "Hello {name}!\nTo confirm your booking for {date}, please pay for the order {order} ({total}).\nAfter paying, please send us the confirmation. Thank you!"
+msgstr "Dobrý den, {name}!\nPro potvrzení rezervace na {date} prosím zaplaťte objednávku {order} ({total}).\nPo zaplacení nám pošlete potvrzení. Děkujeme!"
+
+msgid "Good morning {name}!\nA reminder: tomorrow, {date} at {time}, we'll deliver your order to {address}.\nSee you!"
+msgstr "Dobré ráno, {name}!\nPřipomínáme: zítra, {date} v {time}, doručíme vaši objednávku na adresu {address}.\nNa viděnou!"
+
+msgid "Good morning {name}!\nA reminder: tomorrow, {date} at {time}, your order is waiting for you at {pickup}.\nSee you!"
+msgstr "Dobré ráno, {name}!\nPřipomínáme: zítra, {date} v {time}, na vás čeká objednávka: {pickup}.\nNa viděnou!"
+
+msgid "Hello {name}!\nYour order {order} is ready.\nSee you soon!"
+msgstr "Dobrý den, {name}!\nVaše objednávka {order} je připravena.\nBrzy na viděnou!"
+
+msgid "Thank you for your order, {name}!\nWe'd be very happy if you left us a short review — it helps us a lot.\nSee you next time!"
+msgstr "Děkujeme za objednávku, {name}!\nMoc nás potěší krátká recenze — velmi nám pomáhá.\nNa viděnou příště!"
+
+msgid "Billing address"
+msgstr "Fakturační adresa"
+
+msgid "Ordered on"
+msgstr "Objednáno"
+
+msgid "Open the route in"
+msgstr "Otevřít trasu v"
+

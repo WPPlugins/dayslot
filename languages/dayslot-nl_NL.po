@@ -3891,3 +3891,216 @@ msgstr "Als Google niet antwoordt (of er geen sleutel is), de gratis OpenStreetM
 msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
 msgstr "Het adres wordt verstuurd naar nominatim.openstreetmap.org (adres zoeken) en router.project-osrm.org (afstand over de weg). Dat zijn gratis openbare diensten voor weinig verkeer: hooguit één verzoek per seconde, en elk adres wordt maar één keer berekend en onthouden. Noem ze in je privacybeleid."
 
+msgid "%1$s d. after, at %2$s:00"
+msgstr "%1$s d. na, om %2$s:00"
+
+msgid "%1$s d. before, at %2$s:00"
+msgstr "%1$s d. ervoor, om %2$s:00"
+
+msgid "+ New message"
+msgstr "+ Nieuw bericht"
+
+msgid "Automatic sending works for e-mails. SMS and WhatsApp you send with one tap from the order: the phone opens the message ready to send, from your own number."
+msgstr "Automatisch versturen werkt voor e-mails. Sms en WhatsApp verstuur je met één tik vanuit de bestelling: de telefoon opent het bericht klaar om te versturen vanaf je eigen nummer."
+
+msgid "Automatically by e-mail, days after the delivery (completed orders)"
+msgstr "Automatisch per e-mail, dagen na de bezorging (afgeronde bestellingen)"
+
+msgid "Automatically by e-mail, days before the delivery"
+msgstr "Automatisch per e-mail, dagen voor de bezorging"
+
+msgid "Automatically by e-mail, right after the order"
+msgstr "Automatisch per e-mail, direct na de bestelling"
+
+msgid "By hand (from the order)"
+msgstr "Handmatig (vanuit de bestelling)"
+
+msgid "Call"
+msgstr "Bellen"
+
+msgid "Copy"
+msgstr "Kopiëren"
+
+msgid "Customer note"
+msgstr "Opmerking klant"
+
+msgid "Day before the delivery"
+msgstr "Dag voor de bezorging"
+
+msgid "Day before the pickup"
+msgstr "Dag voor het afhalen"
+
+msgid "Days"
+msgstr "Dagen"
+
+msgid "Delete this message?"
+msgstr "Dit bericht verwijderen?"
+
+msgid "E-mail"
+msgstr "E-mail"
+
+msgid "E-mail sent."
+msgstr "E-mail verstuurd."
+
+msgid "E-mail subject"
+msgstr "Onderwerp van de e-mail"
+
+msgid "For"
+msgstr "Voor"
+
+msgid "Hour"
+msgstr "Uur"
+
+msgid "Mark as completed"
+msgstr "Markeren als afgerond"
+
+msgid "Marked as completed in the phone app (%s)."
+msgstr "Als afgerond gemarkeerd in de telefoonapp (%s)."
+
+msgid "Marked as completed."
+msgstr "Gemarkeerd als afgerond."
+
+msgid "Message"
+msgstr "Bericht"
+
+msgid "Message \"%1$s\" sent: %2$s (%3$s)."
+msgstr "Bericht „%1$s” verstuurd: %2$s (%3$s)."
+
+msgid "Navigate"
+msgstr "Navigeren"
+
+msgid "No orders on this day."
+msgstr "Geen bestellingen op deze dag."
+
+msgid "Open in WordPress"
+msgstr "Openen in WordPress"
+
+msgid "Order ready"
+msgstr "Bestelling klaar"
+
+msgid "Orders"
+msgstr "Bestellingen"
+
+msgid "Own text"
+msgstr "Eigen tekst"
+
+msgid "Payment"
+msgstr "Betaling"
+
+msgid "Phone number"
+msgstr "Telefoonnummer"
+
+msgid "Please enter a phone number."
+msgstr "Vul een telefoonnummer in."
+
+msgid "Please enter a valid e-mail address."
+msgstr "Vul een geldig e-mailadres in."
+
+msgid "SMS"
+msgstr "Sms"
+
+msgid "Saved on the order as sent."
+msgstr "Opgeslagen bij de bestelling als verstuurd."
+
+msgid "Saved."
+msgstr "Opgeslagen."
+
+msgid "Send a message"
+msgstr "Bericht sturen"
+
+msgid "Sending"
+msgstr "Versturen"
+
+msgid "Sent"
+msgstr "Verstuurd"
+
+msgid "Tab \"Orders\": the orders of every day with all details; send a message by SMS or WhatsApp from your phone (the text is ready, you only tap Send) or by e-mail from the site, call or navigate. Tab \"Messages\": your own message texts; each can also go out automatically by e-mail."
+msgstr "Tabblad „Bestellingen”: de bestellingen van elke dag met alle details; stuur een bericht per sms of WhatsApp vanaf je telefoon (de tekst staat klaar, je tikt alleen op Versturen) of per e-mail vanaf de site, bel of navigeer. Tabblad „Berichten”: je eigen teksten; elk kan ook automatisch per e-mail gaan."
+
+msgid "Thank you and review"
+msgstr "Bedankt en review"
+
+msgid "Thank you for your order"
+msgstr "Bedankt voor je bestelling"
+
+msgid "The e-mail could not be sent. Please try again."
+msgstr "De e-mail kon niet worden verstuurd. Probeer het opnieuw."
+
+msgid "The link is like a key: whoever has it can check prices, book times, see the orders with the customers' details and send them messages. Give it only to people you trust and don't post it publicly; if a phone is lost, click \"New link\"."
+msgstr "De link is als een sleutel: wie hem heeft, kan prijzen bekijken, tijden boeken, de bestellingen met klantgegevens zien en klanten berichten sturen. Geef hem alleen aan mensen die je vertrouwt en publiceer hem niet; raakt een telefoon kwijt, klik dan op „Nieuwe link”."
+
+msgid "Tomorrow we deliver your order"
+msgstr "Morgen bezorgen we je bestelling"
+
+msgid "Tomorrow you pick up your order"
+msgstr "Morgen haal je je bestelling op"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Which message?"
+msgstr "Welk bericht?"
+
+msgid "Words you can use (tap to add):"
+msgstr "Woorden die je kunt gebruiken (tik om toe te voegen):"
+
+msgid "Your order {order} is ready"
+msgstr "Je bestelling {order} is klaar"
+
+msgid "Your order {order} — payment"
+msgstr "Je bestelling {order} — betaling"
+
+msgid "automatic"
+msgstr "automatisch"
+
+msgid "automatic e-mail"
+msgstr "automatische e-mail"
+
+msgid "by hand"
+msgstr "handmatig"
+
+msgid "copied"
+msgstr "gekopieerd"
+
+msgid "e-mail"
+msgstr "e-mail"
+
+msgid "e-mail, automatic"
+msgstr "e-mail, automatisch"
+
+msgid "no time"
+msgstr "geen tijd"
+
+msgid "not paid"
+msgstr "niet betaald"
+
+msgid "paid"
+msgstr "betaald"
+
+msgid "right after the order"
+msgstr "direct na de bestelling"
+
+msgid "Hello {name}!\nTo confirm your booking for {date}, please pay for the order {order} ({total}).\nAfter paying, please send us the confirmation. Thank you!"
+msgstr "Hallo {name}!\nOm je reservering voor {date} te bevestigen, betaal de bestelling {order} ({total}).\nStuur ons na het betalen de bevestiging. Dank je!"
+
+msgid "Good morning {name}!\nA reminder: tomorrow, {date} at {time}, we'll deliver your order to {address}.\nSee you!"
+msgstr "Goedemorgen {name}!\nHerinnering: morgen, {date} om {time}, bezorgen we je bestelling op {address}.\nTot dan!"
+
+msgid "Good morning {name}!\nA reminder: tomorrow, {date} at {time}, your order is waiting for you at {pickup}.\nSee you!"
+msgstr "Goedemorgen {name}!\nHerinnering: morgen, {date} om {time}, ligt je bestelling voor je klaar: {pickup}.\nTot dan!"
+
+msgid "Hello {name}!\nYour order {order} is ready.\nSee you soon!"
+msgstr "Hallo {name}!\nJe bestelling {order} is klaar.\nTot snel!"
+
+msgid "Thank you for your order, {name}!\nWe'd be very happy if you left us a short review — it helps us a lot.\nSee you next time!"
+msgstr "Bedankt voor je bestelling, {name}!\nWe zouden het heel fijn vinden als je een korte review achterlaat — dat helpt ons enorm.\nTot de volgende keer!"
+
+msgid "Billing address"
+msgstr "Factuuradres"
+
+msgid "Ordered on"
+msgstr "Besteld op"
+
+msgid "Open the route in"
+msgstr "Route openen in"
+
