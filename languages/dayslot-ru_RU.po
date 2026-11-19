@@ -4104,3 +4104,27 @@ msgstr "Дата заказа"
 msgid "Open the route in"
 msgstr "Открыть маршрут в"
 
+msgid "Enjoying Dayslot?"
+msgstr "Нравится Dayslot?"
+
+msgid "Orders with a delivery date or pickup so far: %s."
+msgstr "Заказов с датой доставки или самовывоза на сегодня: %s."
+
+msgid "If it helps your shop, a short review on WordPress.org would mean a lot to us — it helps other shops find the plugin. Thank you!"
+msgstr "Если Dayslot помогает вашему магазину, короткий отзыв на WordPress.org очень нам поможет — так другие магазины легче найдут плагин. Спасибо!"
+
+msgid "Leave a review ★★★★★"
+msgstr "Оставить отзыв ★★★★★"
+
+msgid "Maybe later"
+msgstr "Может, позже"
+
+msgid "I already did"
+msgstr "Уже оставил"
+
+msgid "Enjoying Dayslot? Please rate it %s on WordPress.org. Thank you!"
+msgstr "Нравится Dayslot? Оцените его %s на WordPress.org. Спасибо!"
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "К сожалению, у вас нет прав на это действие."
+

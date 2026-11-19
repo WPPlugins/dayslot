@@ -4104,3 +4104,27 @@ msgstr "Objednáno"
 msgid "Open the route in"
 msgstr "Otevřít trasu v"
 
+msgid "Enjoying Dayslot?"
+msgstr "Líbí se vám Dayslot?"
+
+msgid "Orders with a delivery date or pickup so far: %s."
+msgstr "Objednávky s datem doručení nebo vyzvednutí zatím: %s."
+
+msgid "If it helps your shop, a short review on WordPress.org would mean a lot to us — it helps other shops find the plugin. Thank you!"
+msgstr "Pokud Dayslot pomáhá vašemu obchodu, krátké hodnocení na WordPress.org pro nás hodně znamená — pomáhá ostatním obchodům plugin najít. Děkujeme!"
+
+msgid "Leave a review ★★★★★"
+msgstr "Napsat hodnocení ★★★★★"
+
+msgid "Maybe later"
+msgstr "Možná později"
+
+msgid "I already did"
+msgstr "Už jsem to udělal"
+
+msgid "Enjoying Dayslot? Please rate it %s on WordPress.org. Thank you!"
+msgstr "Líbí se vám Dayslot? Ohodnoťte ho %s na WordPress.org. Děkujeme!"
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Bohužel k tomu nemáte oprávnění."
+

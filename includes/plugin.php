@@ -73,6 +73,7 @@ add_action(
 			require_once DAYSLOT_DIR . 'includes/wizard.php';
 			require_once DAYSLOT_DIR . 'includes/help.php';
 			require_once DAYSLOT_DIR . 'includes/upsell.php';
+			require_once DAYSLOT_DIR . 'includes/review.php';
 		}
 
 		/**

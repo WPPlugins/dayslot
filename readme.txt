@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.1.21
+Stable tag: 1.1.25
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -199,6 +199,16 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 
 == Changelog ==
 
+= 1.1.25 =
+* A polite, easy to hide request for a review after the plugin has handled a few orders (once; "Maybe later" asks again after 30 days).
+
+= 1.1.24 =
+* Pro: delivery zones — village addresses whose post office is another village ("Barwałd Średni 276 A, 34-124 Klecza Dolna") are found; "276 A" is read as "276A"; the backup map is also asked when Google doesn't know the address.
+* Pro: Phone app — an exact time shows as "14:30" (not as an hour-long window), and each order shows its kind and time ("Exact time · 14:30", "Pickup · 16:30").
+
+= 1.1.22 =
+* Pro: Phone app — "Navigate" opens Apple Maps, Google Maps or Waze as an app on the phone (the web page only when the app isn't installed).
+
 = 1.1.21 =
 * Pro: Phone app — new tab "Orders": the orders and own entries of every day with all details (phone, address, products, payment, notes), call, navigate, mark as completed.
 * Pro: Phone app — send a message from an order: choose one of your texts, then SMS or WhatsApp from your phone (the text and number are ready, you only tap Send) or e-mail from the site. Every message sent is written on the order.
@@ -313,6 +323,15 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 * First release as Dayslot (previously "Delivery & Event Date Calendar"): delivery or pickup, date and time at checkout, price table per day type, limits, holidays, delivery calendar, .ics link, setup wizard, 10 translations.
 
 == Upgrade Notice ==
+
+= 1.1.25 =
+Small admin improvements.
+
+= 1.1.24 =
+Pro: village addresses with another post office town are found.
+
+= 1.1.22 =
+Pro: the phone app opens the map apps directly.
 
 = 1.1.21 =
 Pro: Phone app with the orders of every day and your own messages by SMS, WhatsApp or e-mail.
