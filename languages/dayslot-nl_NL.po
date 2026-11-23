@@ -4128,3 +4128,312 @@ msgstr "Bevalt Dayslot? Beoordeel het %s op WordPress.org. Bedankt!"
 msgid "Sorry, you are not allowed to do that."
 msgstr "Sorry, je hebt geen toestemming om dat te doen."
 
+msgid "You don't have the right to do this. Ask the shop owner."
+msgstr "Je mag dit niet doen. Vraag het de winkeleigenaar."
+
+msgid "booked"
+msgstr "geboekt"
+
+msgid "Status and notes"
+msgstr "Status en notities"
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "Now"
+msgstr "Nu"
+
+msgid "New day"
+msgstr "Nieuwe dag"
+
+msgid "New time"
+msgstr "Nieuwe tijd"
+
+msgid "No free times on this day."
+msgstr "Geen vrije tijden op deze dag."
+
+msgid "Show all times anyway"
+msgstr "Toch alle tijden tonen"
+
+msgid "All times are shown, also full and closed ones."
+msgstr "Alle tijden worden getoond, ook volle en gesloten."
+
+msgid "The price of the order does not change."
+msgstr "De prijs van de bestelling verandert niet."
+
+msgid "Send the customer an e-mail about the new date"
+msgstr "Stuur de klant een e-mail over de nieuwe datum"
+
+msgid "Save the new date"
+msgstr "Nieuwe datum opslaan"
+
+msgid "Date changed."
+msgstr "Datum gewijzigd."
+
+msgid "Change the status"
+msgstr "Status wijzigen"
+
+msgid "The customer may get the usual WooCommerce e-mail about the new status."
+msgstr "De klant kan de gebruikelijke WooCommerce-e-mail over de nieuwe status krijgen."
+
+msgid "Cancel this order? The place becomes free again. Money is not returned from here."
+msgstr "Deze bestelling annuleren? De plaats komt weer vrij. Geld wordt van hieruit niet teruggegeven."
+
+msgid "Status changed."
+msgstr "Status gewijzigd."
+
+msgid "New note (only the shop sees it)"
+msgstr "Nieuwe notitie (alleen de winkel ziet die)"
+
+msgid "Add the note"
+msgstr "Notitie toevoegen"
+
+msgid "Note added."
+msgstr "Notitie toegevoegd."
+
+msgid "Notes of the order"
+msgstr "Notities bij de bestelling"
+
+msgid "Takes a place (counts toward the limits)"
+msgstr "Neemt een plaats in (telt mee voor de limieten)"
+
+msgid "Delete this entry? Its place becomes free again."
+msgstr "Dit item verwijderen? De plaats komt weer vrij."
+
+msgid "Entry deleted."
+msgstr "Item verwijderd."
+
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+msgid "Restored."
+msgstr "Hersteld."
+
+msgid "Name, phone or number"
+msgstr "Naam, telefoon of nummer"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "Nothing found."
+msgstr "Niets gevonden."
+
+msgid "no date"
+msgstr "geen datum"
+
+msgid "%1$s of %2$s places taken"
+msgstr "%1$s van %2$s plaatsen bezet"
+
+msgid "Deliveries: %1$s"
+msgstr "Bezorgingen: %1$s"
+
+msgid "Closed for new orders"
+msgstr "Gesloten voor nieuwe bestellingen"
+
+msgid "Delivery closed"
+msgstr "Bezorging gesloten"
+
+msgid "Pickup closed"
+msgstr "Afhalen gesloten"
+
+msgid "No more orders for today"
+msgstr "Geen bestellingen meer voor vandaag"
+
+msgid "Stop taking orders for today? Orders already placed stay."
+msgstr "Geen bestellingen meer aannemen voor vandaag? Geplaatste bestellingen blijven."
+
+msgid "Today is closed for new orders."
+msgstr "Vandaag is gesloten voor nieuwe bestellingen."
+
+msgid "Close / open this day"
+msgstr "Deze dag sluiten / openen"
+
+msgid "Close the whole day"
+msgstr "Hele dag sluiten"
+
+msgid "Open the day"
+msgstr "Dag openen"
+
+msgid "Close delivery"
+msgstr "Bezorging sluiten"
+
+msgid "Open delivery"
+msgstr "Bezorging openen"
+
+msgid "Close pickup"
+msgstr "Afhalen sluiten"
+
+msgid "Open pickup"
+msgstr "Afhalen openen"
+
+msgid "Close several hours"
+msgstr "Meerdere uren sluiten"
+
+msgid "Close one time (tap it)"
+msgstr "Eén tijd sluiten (tik erop)"
+
+msgid "Close these hours"
+msgstr "Deze uren sluiten"
+
+msgid "Closed for new orders:"
+msgstr "Gesloten voor nieuwe bestellingen:"
+
+msgid "Times blocked in the calendar: %1$s"
+msgstr "In de kalender geblokkeerde tijden: %1$s"
+
+msgid "Closed for new orders."
+msgstr "Gesloten voor nieuwe bestellingen."
+
+msgid "Open for new orders again."
+msgstr "Weer open voor nieuwe bestellingen."
+
+msgid "Orders already placed stay."
+msgstr "Geplaatste bestellingen blijven."
+
+msgid "Enter your PIN"
+msgstr "Voer je pincode in"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Are you sure?"
+msgstr "Weet je het zeker?"
+
+msgid "Owner: everything. Manager: prices, orders, messages, changing dates and statuses, but not closing days. Courier: the orders with address and phone, \"Mark as completed\", without prices. You can tick every right separately afterwards."
+msgstr "Eigenaar: alles. Manager: prijzen, bestellingen, berichten, datums en statussen wijzigen, maar geen dagen sluiten. Koerier: de bestellingen met adres en telefoon, \"Markeren als voltooid\", zonder prijzen. Daarna kun je elk recht apart aanvinken."
+
+msgid "own set of rights"
+msgstr "eigen set rechten"
+
+msgid "link from before the roles"
+msgstr "link van vóór de rollen"
+
+msgid "The link is like a key: whoever has it can do everything ticked under \"Rights and PIN\". Give it only to people you trust and don't post it publicly; if a phone is lost, click \"New link\"."
+msgstr "De link is als een sleutel: wie hem heeft, kan alles doen wat bij \"Rechten en pincode\" is aangevinkt. Geef hem alleen aan mensen die je vertrouwt en plaats hem niet openbaar; is een telefoon kwijt, klik dan op \"Nieuwe link\"."
+
+msgid "Rights and PIN"
+msgstr "Rechten en pincode"
+
+msgid "This link is from before the roles: it can do the same as before and nothing new. Tick what else this person may do and save."
+msgstr "Deze link is van vóór de rollen: hij kan hetzelfde als eerst en niets nieuws. Vink aan wat deze persoon nog meer mag en sla op."
+
+msgid "Remove the PIN"
+msgstr "Pincode verwijderen"
+
+msgid "The PIN must have 4 to 8 digits."
+msgstr "De pincode moet 4 tot 8 cijfers hebben."
+
+msgid "4 to 8 digits. The app asks for it before closing days or hours, cancelling an order and deleting an entry — in case the phone gets into other hands. Without a PIN the app only asks \"Are you sure?\"."
+msgstr "4 tot 8 cijfers. De app vraagt erom vóór het sluiten van dagen of uren, het annuleren van een bestelling en het verwijderen van een item, voor het geval de telefoon in andere handen komt. Zonder pincode vraagt de app alleen \"Weet je het zeker?\"."
+
+msgid "History of changes"
+msgstr "Geschiedenis van wijzigingen"
+
+msgid "Changes made in the app will be listed here: who, what and when."
+msgstr "Hier komen de wijzigingen uit de app te staan: wie, wat en wanneer."
+
+msgid "When"
+msgstr "Wanneer"
+
+msgid "Who"
+msgstr "Wie"
+
+msgid "What"
+msgstr "Wat"
+
+msgid "Check delivery prices"
+msgstr "Bezorgprijzen bekijken"
+
+msgid "Book a time for a customer"
+msgstr "Een tijd voor een klant boeken"
+
+msgid "See the orders"
+msgstr "De bestellingen zien"
+
+msgid "See prices, totals and payment"
+msgstr "Prijzen, totalen en betaling zien"
+
+msgid "Mark orders as completed"
+msgstr "Bestellingen als voltooid markeren"
+
+msgid "Send messages to customers"
+msgstr "Berichten naar klanten sturen"
+
+msgid "Edit the message texts"
+msgstr "De berichtteksten bewerken"
+
+msgid "Search all orders"
+msgstr "In alle bestellingen zoeken"
+
+msgid "Change the date and time of an order"
+msgstr "De datum en tijd van een bestelling wijzigen"
+
+msgid "Change the order status and add notes"
+msgstr "De bestelstatus wijzigen en notities toevoegen"
+
+msgid "Edit and delete own entries"
+msgstr "Eigen items bewerken en verwijderen"
+
+msgid "Close days and hours for new orders"
+msgstr "Dagen en uren sluiten voor nieuwe bestellingen"
+
+msgid "Owner"
+msgstr "Eigenaar"
+
+msgid "Manager"
+msgstr "Manager"
+
+msgid "Courier"
+msgstr "Koerier"
+
+msgid "Too many wrong PINs. Try again in 15 minutes."
+msgstr "Te veel verkeerde pincodes. Probeer het over 15 minuten opnieuw."
+
+msgid "Enter your PIN."
+msgstr "Voer je pincode in."
+
+msgid "Wrong PIN."
+msgstr "Verkeerde pincode."
+
+msgid "This day is in the past."
+msgstr "Deze dag is voorbij."
+
+msgid "This is the same date and time as now."
+msgstr "Dit is dezelfde datum en tijd als nu."
+
+msgid "Date changed in the phone app by %1$s%2$s."
+msgstr "Datum gewijzigd in de telefoon-app door %1$s%2$s."
+
+msgid "despite the limits"
+msgstr "ondanks de limieten"
+
+msgid "closed for new orders"
+msgstr "gesloten voor nieuwe bestellingen"
+
+msgid "open for new orders again"
+msgstr "weer open voor nieuwe bestellingen"
+
+msgid "blocked times opened again"
+msgstr "geblokkeerde tijden weer open"
+
+msgid "Entry \"%s\" restored"
+msgstr "Item \"%s\" hersteld"
+
+msgid "Entry \"%s\" deleted"
+msgstr "Item \"%s\" verwijderd"
+
+msgid "Entry \"%s\" changed"
+msgstr "Item \"%s\" gewijzigd"
+
+msgid "Please write the note."
+msgstr "Schrijf de notitie."
+
+msgid "%1$s — %2$s (phone app)"
+msgstr "%1$s — %2$s (telefoon-app)"
+
+msgid "note added"
+msgstr "notitie toegevoegd"
+
+msgid "Changed in the phone app by %s."
+msgstr "Gewijzigd in de telefoon-app door %s."
+

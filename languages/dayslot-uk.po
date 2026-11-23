@@ -4128,3 +4128,312 @@ msgstr "Подобається Dayslot? Оцініть його %s на WordPres
 msgid "Sorry, you are not allowed to do that."
 msgstr "На жаль, у вас немає дозволу на цю дію."
 
+msgid "You don't have the right to do this. Ask the shop owner."
+msgstr "У вас немає права на цю дію. Зверніться до власника магазину."
+
+msgid "booked"
+msgstr "заброньовано"
+
+msgid "Status and notes"
+msgstr "Статус і нотатки"
+
+msgid "Edit"
+msgstr "Змінити"
+
+msgid "Now"
+msgstr "Зараз"
+
+msgid "New day"
+msgstr "Новий день"
+
+msgid "New time"
+msgstr "Новий час"
+
+msgid "No free times on this day."
+msgstr "На цей день немає вільного часу."
+
+msgid "Show all times anyway"
+msgstr "Усе одно показати весь час"
+
+msgid "All times are shown, also full and closed ones."
+msgstr "Показано весь час, також зайнятий і закритий."
+
+msgid "The price of the order does not change."
+msgstr "Ціна замовлення не змінюється."
+
+msgid "Send the customer an e-mail about the new date"
+msgstr "Надіслати клієнту лист про нову дату"
+
+msgid "Save the new date"
+msgstr "Зберегти нову дату"
+
+msgid "Date changed."
+msgstr "Дату змінено."
+
+msgid "Change the status"
+msgstr "Змінити статус"
+
+msgid "The customer may get the usual WooCommerce e-mail about the new status."
+msgstr "Клієнт може отримати звичайний лист WooCommerce про новий статус."
+
+msgid "Cancel this order? The place becomes free again. Money is not returned from here."
+msgstr "Скасувати це замовлення? Місце знову стане вільним. Гроші звідси не повертаються."
+
+msgid "Status changed."
+msgstr "Статус змінено."
+
+msgid "New note (only the shop sees it)"
+msgstr "Нова нотатка (бачить лише магазин)"
+
+msgid "Add the note"
+msgstr "Додати нотатку"
+
+msgid "Note added."
+msgstr "Нотатку додано."
+
+msgid "Notes of the order"
+msgstr "Нотатки до замовлення"
+
+msgid "Takes a place (counts toward the limits)"
+msgstr "Займає місце (враховується в лімітах)"
+
+msgid "Delete this entry? Its place becomes free again."
+msgstr "Видалити цей запис? Його місце знову стане вільним."
+
+msgid "Entry deleted."
+msgstr "Запис видалено."
+
+msgid "Undo"
+msgstr "Скасувати"
+
+msgid "Restored."
+msgstr "Відновлено."
+
+msgid "Name, phone or number"
+msgstr "Ім'я, телефон або номер"
+
+msgid "Search"
+msgstr "Знайти"
+
+msgid "Nothing found."
+msgstr "Нічого не знайдено."
+
+msgid "no date"
+msgstr "без дати"
+
+msgid "%1$s of %2$s places taken"
+msgstr "Зайнято місць: %1$s з %2$s"
+
+msgid "Deliveries: %1$s"
+msgstr "Доставок: %1$s"
+
+msgid "Closed for new orders"
+msgstr "Закрито для нових замовлень"
+
+msgid "Delivery closed"
+msgstr "Доставку закрито"
+
+msgid "Pickup closed"
+msgstr "Самовивіз закрито"
+
+msgid "No more orders for today"
+msgstr "Сьогодні більше не приймаємо"
+
+msgid "Stop taking orders for today? Orders already placed stay."
+msgstr "Припинити приймати замовлення на сьогодні? Уже зроблені замовлення залишаться."
+
+msgid "Today is closed for new orders."
+msgstr "Сьогодні закрито для нових замовлень."
+
+msgid "Close / open this day"
+msgstr "Закрити / відкрити цей день"
+
+msgid "Close the whole day"
+msgstr "Закрити весь день"
+
+msgid "Open the day"
+msgstr "Відкрити день"
+
+msgid "Close delivery"
+msgstr "Закрити доставку"
+
+msgid "Open delivery"
+msgstr "Відкрити доставку"
+
+msgid "Close pickup"
+msgstr "Закрити самовивіз"
+
+msgid "Open pickup"
+msgstr "Відкрити самовивіз"
+
+msgid "Close several hours"
+msgstr "Закрити кілька годин"
+
+msgid "Close one time (tap it)"
+msgstr "Закрити один час (торкніться)"
+
+msgid "Close these hours"
+msgstr "Закрити ці години"
+
+msgid "Closed for new orders:"
+msgstr "Закрито для нових замовлень:"
+
+msgid "Times blocked in the calendar: %1$s"
+msgstr "Заблоковано часу в календарі: %1$s"
+
+msgid "Closed for new orders."
+msgstr "Закрито для нових замовлень."
+
+msgid "Open for new orders again."
+msgstr "Знову відкрито для нових замовлень."
+
+msgid "Orders already placed stay."
+msgstr "Уже зроблені замовлення залишаться."
+
+msgid "Enter your PIN"
+msgstr "Введіть свій PIN"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Are you sure?"
+msgstr "Точно?"
+
+msgid "Owner: everything. Manager: prices, orders, messages, changing dates and statuses, but not closing days. Courier: the orders with address and phone, \"Mark as completed\", without prices. You can tick every right separately afterwards."
+msgstr "Власник: усе. Менеджер: ціни, замовлення, повідомлення, зміна дат і статусів, але без закриття днів. Кур'єр: замовлення з адресою і телефоном, «Позначити виконаним», без цін. Потім можна позначити кожне право окремо."
+
+msgid "own set of rights"
+msgstr "власний набір прав"
+
+msgid "link from before the roles"
+msgstr "посилання, створене до ролей"
+
+msgid "The link is like a key: whoever has it can do everything ticked under \"Rights and PIN\". Give it only to people you trust and don't post it publicly; if a phone is lost, click \"New link\"."
+msgstr "Посилання — як ключ: хто його має, може робити все, що позначено в «Права та PIN». Давайте його лише тим, кому довіряєте, і не публікуйте; якщо телефон загублено, натисніть «Нове посилання»."
+
+msgid "Rights and PIN"
+msgstr "Права та PIN"
+
+msgid "This link is from before the roles: it can do the same as before and nothing new. Tick what else this person may do and save."
+msgstr "Це посилання створене до появи ролей: воно може те саме, що раніше, і нічого нового. Позначте, що ще може ця людина, і збережіть."
+
+msgid "Remove the PIN"
+msgstr "Прибрати PIN"
+
+msgid "The PIN must have 4 to 8 digits."
+msgstr "PIN має складатися з 4–8 цифр."
+
+msgid "4 to 8 digits. The app asks for it before closing days or hours, cancelling an order and deleting an entry — in case the phone gets into other hands. Without a PIN the app only asks \"Are you sure?\"."
+msgstr "Від 4 до 8 цифр. Застосунок питає його перед закриттям днів і годин, скасуванням замовлення та видаленням запису — на випадок, якщо телефон потрапить у чужі руки. Без PIN застосунок лише питає «Точно?»."
+
+msgid "History of changes"
+msgstr "Історія змін"
+
+msgid "Changes made in the app will be listed here: who, what and when."
+msgstr "Тут з'являться зміни, зроблені в застосунку: хто, що і коли."
+
+msgid "When"
+msgstr "Коли"
+
+msgid "Who"
+msgstr "Хто"
+
+msgid "What"
+msgstr "Що"
+
+msgid "Check delivery prices"
+msgstr "Переглядати ціни доставки"
+
+msgid "Book a time for a customer"
+msgstr "Бронювати час для клієнта"
+
+msgid "See the orders"
+msgstr "Бачити замовлення"
+
+msgid "See prices, totals and payment"
+msgstr "Бачити ціни, суми й оплату"
+
+msgid "Mark orders as completed"
+msgstr "Позначати замовлення виконаними"
+
+msgid "Send messages to customers"
+msgstr "Надсилати повідомлення клієнтам"
+
+msgid "Edit the message texts"
+msgstr "Змінювати тексти повідомлень"
+
+msgid "Search all orders"
+msgstr "Шукати серед усіх замовлень"
+
+msgid "Change the date and time of an order"
+msgstr "Змінювати дату й час замовлення"
+
+msgid "Change the order status and add notes"
+msgstr "Змінювати статус замовлення й додавати нотатки"
+
+msgid "Edit and delete own entries"
+msgstr "Змінювати й видаляти свої записи"
+
+msgid "Close days and hours for new orders"
+msgstr "Закривати дні й години для нових замовлень"
+
+msgid "Owner"
+msgstr "Власник"
+
+msgid "Manager"
+msgstr "Менеджер"
+
+msgid "Courier"
+msgstr "Кур'єр"
+
+msgid "Too many wrong PINs. Try again in 15 minutes."
+msgstr "Забагато неправильних PIN. Спробуйте через 15 хвилин."
+
+msgid "Enter your PIN."
+msgstr "Введіть свій PIN."
+
+msgid "Wrong PIN."
+msgstr "Неправильний PIN."
+
+msgid "This day is in the past."
+msgstr "Цей день уже минув."
+
+msgid "This is the same date and time as now."
+msgstr "Це та сама дата й час, що зараз."
+
+msgid "Date changed in the phone app by %1$s%2$s."
+msgstr "Дату змінено в застосунку для телефона: %1$s%2$s."
+
+msgid "despite the limits"
+msgstr "попри ліміти"
+
+msgid "closed for new orders"
+msgstr "закрито для нових замовлень"
+
+msgid "open for new orders again"
+msgstr "знову відкрито для нових замовлень"
+
+msgid "blocked times opened again"
+msgstr "заблокований час знову відкрито"
+
+msgid "Entry \"%s\" restored"
+msgstr "Запис «%s» відновлено"
+
+msgid "Entry \"%s\" deleted"
+msgstr "Запис «%s» видалено"
+
+msgid "Entry \"%s\" changed"
+msgstr "Запис «%s» змінено"
+
+msgid "Please write the note."
+msgstr "Напишіть нотатку."
+
+msgid "%1$s — %2$s (phone app)"
+msgstr "%1$s — %2$s (застосунок для телефона)"
+
+msgid "note added"
+msgstr "додано нотатку"
+
+msgid "Changed in the phone app by %s."
+msgstr "Змінено в застосунку для телефона: %s."
+

@@ -4128,3 +4128,312 @@ msgstr "Ti piace Dayslot? Valutalo %s su WordPress.org. Grazie!"
 msgid "Sorry, you are not allowed to do that."
 msgstr "Spiacenti, non hai i permessi per farlo."
 
+msgid "You don't have the right to do this. Ask the shop owner."
+msgstr "Non hai il permesso di farlo. Chiedi al proprietario del negozio."
+
+msgid "booked"
+msgstr "prenotato"
+
+msgid "Status and notes"
+msgstr "Stato e note"
+
+msgid "Edit"
+msgstr "Modifica"
+
+msgid "Now"
+msgstr "Adesso"
+
+msgid "New day"
+msgstr "Nuovo giorno"
+
+msgid "New time"
+msgstr "Nuovo orario"
+
+msgid "No free times on this day."
+msgstr "Nessun orario libero in questo giorno."
+
+msgid "Show all times anyway"
+msgstr "Mostra comunque tutti gli orari"
+
+msgid "All times are shown, also full and closed ones."
+msgstr "Sono mostrati tutti gli orari, anche pieni e chiusi."
+
+msgid "The price of the order does not change."
+msgstr "Il prezzo dell'ordine non cambia."
+
+msgid "Send the customer an e-mail about the new date"
+msgstr "Invia al cliente un'e-mail con la nuova data"
+
+msgid "Save the new date"
+msgstr "Salva la nuova data"
+
+msgid "Date changed."
+msgstr "Data modificata."
+
+msgid "Change the status"
+msgstr "Cambia lo stato"
+
+msgid "The customer may get the usual WooCommerce e-mail about the new status."
+msgstr "Il cliente potrebbe ricevere la solita e-mail di WooCommerce sul nuovo stato."
+
+msgid "Cancel this order? The place becomes free again. Money is not returned from here."
+msgstr "Annullare questo ordine? Il posto torna libero. Il denaro non viene rimborsato da qui."
+
+msgid "Status changed."
+msgstr "Stato modificato."
+
+msgid "New note (only the shop sees it)"
+msgstr "Nuova nota (la vede solo il negozio)"
+
+msgid "Add the note"
+msgstr "Aggiungi la nota"
+
+msgid "Note added."
+msgstr "Nota aggiunta."
+
+msgid "Notes of the order"
+msgstr "Note dell'ordine"
+
+msgid "Takes a place (counts toward the limits)"
+msgstr "Occupa un posto (conta nei limiti)"
+
+msgid "Delete this entry? Its place becomes free again."
+msgstr "Eliminare questa voce? Il suo posto torna libero."
+
+msgid "Entry deleted."
+msgstr "Voce eliminata."
+
+msgid "Undo"
+msgstr "Annulla"
+
+msgid "Restored."
+msgstr "Ripristinato."
+
+msgid "Name, phone or number"
+msgstr "Nome, telefono o numero"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Nothing found."
+msgstr "Nessun risultato."
+
+msgid "no date"
+msgstr "senza data"
+
+msgid "%1$s of %2$s places taken"
+msgstr "%1$s di %2$s posti occupati"
+
+msgid "Deliveries: %1$s"
+msgstr "Consegne: %1$s"
+
+msgid "Closed for new orders"
+msgstr "Chiuso ai nuovi ordini"
+
+msgid "Delivery closed"
+msgstr "Consegna chiusa"
+
+msgid "Pickup closed"
+msgstr "Ritiro chiuso"
+
+msgid "No more orders for today"
+msgstr "Niente più ordini per oggi"
+
+msgid "Stop taking orders for today? Orders already placed stay."
+msgstr "Smettere di accettare ordini per oggi? Gli ordini già fatti restano."
+
+msgid "Today is closed for new orders."
+msgstr "Oggi è chiuso ai nuovi ordini."
+
+msgid "Close / open this day"
+msgstr "Chiudi / apri questo giorno"
+
+msgid "Close the whole day"
+msgstr "Chiudi tutto il giorno"
+
+msgid "Open the day"
+msgstr "Apri il giorno"
+
+msgid "Close delivery"
+msgstr "Chiudi la consegna"
+
+msgid "Open delivery"
+msgstr "Apri la consegna"
+
+msgid "Close pickup"
+msgstr "Chiudi il ritiro"
+
+msgid "Open pickup"
+msgstr "Apri il ritiro"
+
+msgid "Close several hours"
+msgstr "Chiudi più ore"
+
+msgid "Close one time (tap it)"
+msgstr "Chiudi un orario (toccalo)"
+
+msgid "Close these hours"
+msgstr "Chiudi queste ore"
+
+msgid "Closed for new orders:"
+msgstr "Chiuso ai nuovi ordini:"
+
+msgid "Times blocked in the calendar: %1$s"
+msgstr "Orari bloccati nel calendario: %1$s"
+
+msgid "Closed for new orders."
+msgstr "Chiuso ai nuovi ordini."
+
+msgid "Open for new orders again."
+msgstr "Di nuovo aperto agli ordini."
+
+msgid "Orders already placed stay."
+msgstr "Gli ordini già fatti restano."
+
+msgid "Enter your PIN"
+msgstr "Inserisci il tuo PIN"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Are you sure?"
+msgstr "Sei sicuro?"
+
+msgid "Owner: everything. Manager: prices, orders, messages, changing dates and statuses, but not closing days. Courier: the orders with address and phone, \"Mark as completed\", without prices. You can tick every right separately afterwards."
+msgstr "Proprietario: tutto. Responsabile: prezzi, ordini, messaggi, cambio di date e stati, ma senza chiudere i giorni. Corriere: gli ordini con indirizzo e telefono, \"Segna come completato\", senza prezzi. Poi puoi spuntare ogni permesso separatamente."
+
+msgid "own set of rights"
+msgstr "permessi personalizzati"
+
+msgid "link from before the roles"
+msgstr "link precedente ai ruoli"
+
+msgid "The link is like a key: whoever has it can do everything ticked under \"Rights and PIN\". Give it only to people you trust and don't post it publicly; if a phone is lost, click \"New link\"."
+msgstr "Il link è come una chiave: chi lo ha può fare tutto ciò che è spuntato in \"Permessi e PIN\". Dallo solo a persone fidate e non pubblicarlo; se un telefono viene perso, clicca \"Nuovo link\"."
+
+msgid "Rights and PIN"
+msgstr "Permessi e PIN"
+
+msgid "This link is from before the roles: it can do the same as before and nothing new. Tick what else this person may do and save."
+msgstr "Questo link è precedente ai ruoli: può fare le stesse cose di prima e niente di nuovo. Spunta cos'altro può fare questa persona e salva."
+
+msgid "Remove the PIN"
+msgstr "Rimuovi il PIN"
+
+msgid "The PIN must have 4 to 8 digits."
+msgstr "Il PIN deve avere da 4 a 8 cifre."
+
+msgid "4 to 8 digits. The app asks for it before closing days or hours, cancelling an order and deleting an entry — in case the phone gets into other hands. Without a PIN the app only asks \"Are you sure?\"."
+msgstr "Da 4 a 8 cifre. L'app lo chiede prima di chiudere giorni o ore, annullare un ordine ed eliminare una voce, nel caso il telefono finisca in altre mani. Senza PIN l'app chiede solo \"Sei sicuro?\"."
+
+msgid "History of changes"
+msgstr "Cronologia delle modifiche"
+
+msgid "Changes made in the app will be listed here: who, what and when."
+msgstr "Qui appariranno le modifiche fatte nell'app: chi, cosa e quando."
+
+msgid "When"
+msgstr "Quando"
+
+msgid "Who"
+msgstr "Chi"
+
+msgid "What"
+msgstr "Cosa"
+
+msgid "Check delivery prices"
+msgstr "Controllare i prezzi di consegna"
+
+msgid "Book a time for a customer"
+msgstr "Prenotare un orario per un cliente"
+
+msgid "See the orders"
+msgstr "Vedere gli ordini"
+
+msgid "See prices, totals and payment"
+msgstr "Vedere prezzi, totali e pagamento"
+
+msgid "Mark orders as completed"
+msgstr "Segnare gli ordini come completati"
+
+msgid "Send messages to customers"
+msgstr "Inviare messaggi ai clienti"
+
+msgid "Edit the message texts"
+msgstr "Modificare i testi dei messaggi"
+
+msgid "Search all orders"
+msgstr "Cercare in tutti gli ordini"
+
+msgid "Change the date and time of an order"
+msgstr "Cambiare data e orario di un ordine"
+
+msgid "Change the order status and add notes"
+msgstr "Cambiare lo stato dell'ordine e aggiungere note"
+
+msgid "Edit and delete own entries"
+msgstr "Modificare ed eliminare le voci personali"
+
+msgid "Close days and hours for new orders"
+msgstr "Chiudere giorni e ore ai nuovi ordini"
+
+msgid "Owner"
+msgstr "Proprietario"
+
+msgid "Manager"
+msgstr "Responsabile"
+
+msgid "Courier"
+msgstr "Corriere"
+
+msgid "Too many wrong PINs. Try again in 15 minutes."
+msgstr "Troppi PIN errati. Riprova tra 15 minuti."
+
+msgid "Enter your PIN."
+msgstr "Inserisci il tuo PIN."
+
+msgid "Wrong PIN."
+msgstr "PIN errato."
+
+msgid "This day is in the past."
+msgstr "Questo giorno è passato."
+
+msgid "This is the same date and time as now."
+msgstr "È la stessa data e lo stesso orario di adesso."
+
+msgid "Date changed in the phone app by %1$s%2$s."
+msgstr "Data modificata nell'app per il telefono da %1$s%2$s."
+
+msgid "despite the limits"
+msgstr "nonostante i limiti"
+
+msgid "closed for new orders"
+msgstr "chiuso ai nuovi ordini"
+
+msgid "open for new orders again"
+msgstr "di nuovo aperto agli ordini"
+
+msgid "blocked times opened again"
+msgstr "orari bloccati riaperti"
+
+msgid "Entry \"%s\" restored"
+msgstr "Voce \"%s\" ripristinata"
+
+msgid "Entry \"%s\" deleted"
+msgstr "Voce \"%s\" eliminata"
+
+msgid "Entry \"%s\" changed"
+msgstr "Voce \"%s\" modificata"
+
+msgid "Please write the note."
+msgstr "Scrivi la nota."
+
+msgid "%1$s — %2$s (phone app)"
+msgstr "%1$s — %2$s (app per il telefono)"
+
+msgid "note added"
+msgstr "nota aggiunta"
+
+msgid "Changed in the phone app by %s."
+msgstr "Modificato nell'app per il telefono da %s."
+

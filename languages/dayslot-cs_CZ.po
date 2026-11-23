@@ -4128,3 +4128,312 @@ msgstr "Líbí se vám Dayslot? Ohodnoťte ho %s na WordPress.org. Děkujeme!"
 msgid "Sorry, you are not allowed to do that."
 msgstr "Bohužel k tomu nemáte oprávnění."
 
+msgid "You don't have the right to do this. Ask the shop owner."
+msgstr "K tomu nemáte oprávnění. Obraťte se na majitele obchodu."
+
+msgid "booked"
+msgstr "rezervováno"
+
+msgid "Status and notes"
+msgstr "Stav a poznámky"
+
+msgid "Edit"
+msgstr "Upravit"
+
+msgid "Now"
+msgstr "Nyní"
+
+msgid "New day"
+msgstr "Nový den"
+
+msgid "New time"
+msgstr "Nový čas"
+
+msgid "No free times on this day."
+msgstr "V tento den není volný čas."
+
+msgid "Show all times anyway"
+msgstr "Přesto zobrazit všechny časy"
+
+msgid "All times are shown, also full and closed ones."
+msgstr "Zobrazeny jsou všechny časy, i obsazené a zavřené."
+
+msgid "The price of the order does not change."
+msgstr "Cena objednávky se nemění."
+
+msgid "Send the customer an e-mail about the new date"
+msgstr "Poslat zákazníkovi e-mail o novém termínu"
+
+msgid "Save the new date"
+msgstr "Uložit nový termín"
+
+msgid "Date changed."
+msgstr "Termín změněn."
+
+msgid "Change the status"
+msgstr "Změnit stav"
+
+msgid "The customer may get the usual WooCommerce e-mail about the new status."
+msgstr "Zákazník může dostat obvyklý e-mail WooCommerce o novém stavu."
+
+msgid "Cancel this order? The place becomes free again. Money is not returned from here."
+msgstr "Zrušit tuto objednávku? Místo se znovu uvolní. Peníze se odtud nevracejí."
+
+msgid "Status changed."
+msgstr "Stav změněn."
+
+msgid "New note (only the shop sees it)"
+msgstr "Nová poznámka (vidí ji jen obchod)"
+
+msgid "Add the note"
+msgstr "Přidat poznámku"
+
+msgid "Note added."
+msgstr "Poznámka přidána."
+
+msgid "Notes of the order"
+msgstr "Poznámky k objednávce"
+
+msgid "Takes a place (counts toward the limits)"
+msgstr "Zabírá místo (počítá se do limitů)"
+
+msgid "Delete this entry? Its place becomes free again."
+msgstr "Smazat tento záznam? Jeho místo se znovu uvolní."
+
+msgid "Entry deleted."
+msgstr "Záznam smazán."
+
+msgid "Undo"
+msgstr "Vrátit zpět"
+
+msgid "Restored."
+msgstr "Obnoveno."
+
+msgid "Name, phone or number"
+msgstr "Jméno, telefon nebo číslo"
+
+msgid "Search"
+msgstr "Hledat"
+
+msgid "Nothing found."
+msgstr "Nic nenalezeno."
+
+msgid "no date"
+msgstr "bez data"
+
+msgid "%1$s of %2$s places taken"
+msgstr "Obsazeno míst: %1$s z %2$s"
+
+msgid "Deliveries: %1$s"
+msgstr "Doručení: %1$s"
+
+msgid "Closed for new orders"
+msgstr "Zavřeno pro nové objednávky"
+
+msgid "Delivery closed"
+msgstr "Doručení zavřeno"
+
+msgid "Pickup closed"
+msgstr "Vyzvednutí zavřeno"
+
+msgid "No more orders for today"
+msgstr "Na dnes už nepřijímáme"
+
+msgid "Stop taking orders for today? Orders already placed stay."
+msgstr "Přestat přijímat objednávky na dnešek? Už zadané objednávky zůstanou."
+
+msgid "Today is closed for new orders."
+msgstr "Dnešek je zavřený pro nové objednávky."
+
+msgid "Close / open this day"
+msgstr "Zavřít / otevřít tento den"
+
+msgid "Close the whole day"
+msgstr "Zavřít celý den"
+
+msgid "Open the day"
+msgstr "Otevřít den"
+
+msgid "Close delivery"
+msgstr "Zavřít doručení"
+
+msgid "Open delivery"
+msgstr "Otevřít doručení"
+
+msgid "Close pickup"
+msgstr "Zavřít vyzvednutí"
+
+msgid "Open pickup"
+msgstr "Otevřít vyzvednutí"
+
+msgid "Close several hours"
+msgstr "Zavřít několik hodin"
+
+msgid "Close one time (tap it)"
+msgstr "Zavřít jeden čas (klepněte)"
+
+msgid "Close these hours"
+msgstr "Zavřít tyto hodiny"
+
+msgid "Closed for new orders:"
+msgstr "Zavřeno pro nové objednávky:"
+
+msgid "Times blocked in the calendar: %1$s"
+msgstr "Časy zablokované v kalendáři: %1$s"
+
+msgid "Closed for new orders."
+msgstr "Zavřeno pro nové objednávky."
+
+msgid "Open for new orders again."
+msgstr "Znovu otevřeno pro nové objednávky."
+
+msgid "Orders already placed stay."
+msgstr "Už zadané objednávky zůstanou."
+
+msgid "Enter your PIN"
+msgstr "Zadejte svůj PIN"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Are you sure?"
+msgstr "Opravdu?"
+
+msgid "Owner: everything. Manager: prices, orders, messages, changing dates and statuses, but not closing days. Courier: the orders with address and phone, \"Mark as completed\", without prices. You can tick every right separately afterwards."
+msgstr "Majitel: vše. Manažer: ceny, objednávky, zprávy, změna termínů a stavů, ale bez zavírání dnů. Kurýr: objednávky s adresou a telefonem, „Označit jako dokončené“, bez cen. Každé oprávnění pak můžete zaškrtnout zvlášť."
+
+msgid "own set of rights"
+msgstr "vlastní sada oprávnění"
+
+msgid "link from before the roles"
+msgstr "odkaz z doby před rolemi"
+
+msgid "The link is like a key: whoever has it can do everything ticked under \"Rights and PIN\". Give it only to people you trust and don't post it publicly; if a phone is lost, click \"New link\"."
+msgstr "Odkaz je jako klíč: kdo ho má, může dělat vše zaškrtnuté v „Oprávnění a PIN“. Dejte ho jen lidem, kterým věříte, a nezveřejňujte ho; při ztrátě telefonu klikněte na „Nový odkaz“."
+
+msgid "Rights and PIN"
+msgstr "Oprávnění a PIN"
+
+msgid "This link is from before the roles: it can do the same as before and nothing new. Tick what else this person may do and save."
+msgstr "Tento odkaz je z doby před rolemi: umí totéž co dříve a nic nového. Zaškrtněte, co dalšího tato osoba smí, a uložte."
+
+msgid "Remove the PIN"
+msgstr "Odstranit PIN"
+
+msgid "The PIN must have 4 to 8 digits."
+msgstr "PIN musí mít 4 až 8 číslic."
+
+msgid "4 to 8 digits. The app asks for it before closing days or hours, cancelling an order and deleting an entry — in case the phone gets into other hands. Without a PIN the app only asks \"Are you sure?\"."
+msgstr "4 až 8 číslic. Aplikace se na něj ptá před zavřením dnů nebo hodin, zrušením objednávky a smazáním záznamu — pro případ, že se telefon dostane do jiných rukou. Bez PINu se aplikace jen zeptá „Opravdu?“."
+
+msgid "History of changes"
+msgstr "Historie změn"
+
+msgid "Changes made in the app will be listed here: who, what and when."
+msgstr "Zde se objeví změny provedené v aplikaci: kdo, co a kdy."
+
+msgid "When"
+msgstr "Kdy"
+
+msgid "Who"
+msgstr "Kdo"
+
+msgid "What"
+msgstr "Co"
+
+msgid "Check delivery prices"
+msgstr "Zjišťovat ceny doručení"
+
+msgid "Book a time for a customer"
+msgstr "Rezervovat čas pro zákazníka"
+
+msgid "See the orders"
+msgstr "Vidět objednávky"
+
+msgid "See prices, totals and payment"
+msgstr "Vidět ceny, součty a platbu"
+
+msgid "Mark orders as completed"
+msgstr "Označovat objednávky jako dokončené"
+
+msgid "Send messages to customers"
+msgstr "Posílat zprávy zákazníkům"
+
+msgid "Edit the message texts"
+msgstr "Upravovat texty zpráv"
+
+msgid "Search all orders"
+msgstr "Hledat ve všech objednávkách"
+
+msgid "Change the date and time of an order"
+msgstr "Měnit datum a čas objednávky"
+
+msgid "Change the order status and add notes"
+msgstr "Měnit stav objednávky a přidávat poznámky"
+
+msgid "Edit and delete own entries"
+msgstr "Upravovat a mazat vlastní záznamy"
+
+msgid "Close days and hours for new orders"
+msgstr "Zavírat dny a hodiny pro nové objednávky"
+
+msgid "Owner"
+msgstr "Majitel"
+
+msgid "Manager"
+msgstr "Manažer"
+
+msgid "Courier"
+msgstr "Kurýr"
+
+msgid "Too many wrong PINs. Try again in 15 minutes."
+msgstr "Příliš mnoho chybných PINů. Zkuste to za 15 minut."
+
+msgid "Enter your PIN."
+msgstr "Zadejte svůj PIN."
+
+msgid "Wrong PIN."
+msgstr "Chybný PIN."
+
+msgid "This day is in the past."
+msgstr "Tento den už minul."
+
+msgid "This is the same date and time as now."
+msgstr "Je to stejné datum a čas jako nyní."
+
+msgid "Date changed in the phone app by %1$s%2$s."
+msgstr "Termín změněn v aplikaci do telefonu: %1$s%2$s."
+
+msgid "despite the limits"
+msgstr "navzdory limitům"
+
+msgid "closed for new orders"
+msgstr "zavřeno pro nové objednávky"
+
+msgid "open for new orders again"
+msgstr "znovu otevřeno pro nové objednávky"
+
+msgid "blocked times opened again"
+msgstr "zablokované časy znovu otevřeny"
+
+msgid "Entry \"%s\" restored"
+msgstr "Záznam „%s“ obnoven"
+
+msgid "Entry \"%s\" deleted"
+msgstr "Záznam „%s“ smazán"
+
+msgid "Entry \"%s\" changed"
+msgstr "Záznam „%s“ změněn"
+
+msgid "Please write the note."
+msgstr "Napište poznámku."
+
+msgid "%1$s — %2$s (phone app)"
+msgstr "%1$s — %2$s (aplikace do telefonu)"
+
+msgid "note added"
+msgstr "poznámka přidána"
+
+msgid "Changed in the phone app by %s."
+msgstr "Změněno v aplikaci do telefonu: %s."
+

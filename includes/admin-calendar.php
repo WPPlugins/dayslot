@@ -264,6 +264,67 @@ function dayslot_order_event( $order ) {
 }
 
 /**
+ * What the calendar knows about each day between two dates: places taken and the limit, blocked, why it is closed.
+ */
+function dayslot_calendar_days_info( $start, $end ) {
+	$s       = dayslot_get_settings();
+	$blocked = dayslot_blocked_dates();
+	$bslots  = dayslot_blocked_slots();
+	$closed  = array_map( 'intval', (array) $s['closed_weekdays'] );
+	$occ     = dayslot_aggregate_rows( dayslot_booking_rows( $start, $end ) );
+	$special = (array) apply_filters( 'dayslot_special_days', array() );
+	$days    = array();
+	$last    = dayslot_parse_date( $end );
+	for ( $d = dayslot_parse_date( $start ), $i = 0; $d <= $last && $i < 70; $d = $d->modify( '+1 day' ), $i++ ) {
+		$key = $d->format( 'Y-m-d' );
+		// All delivery counts of the day (with branches each point has its own).
+		$delivery = array(
+			'total' => 0,
+			'slots' => array(),
+		);
+		foreach ( isset( $occ[ $key ] ) ? $occ[ $key ] : array() as $pool => $row ) {
+			if ( 0 === strpos( $pool, 'delivery' ) ) {
+				$delivery['total'] += $row['total'];
+				foreach ( $row['slots'] as $slot => $n ) {
+					$delivery['slots'][ $slot ] = ( isset( $delivery['slots'][ $slot ] ) ? $delivery['slots'][ $slot ] : 0 ) + $n;
+				}
+			}
+		}
+		$days[ $key ] = array(
+			'count'        => $delivery['total'],
+			'slots'        => $delivery['slots'] ? $delivery['slots'] : (object) array(),
+			'blocked'      => in_array( $key, $blocked, true ),
+			'closed'       => in_array( (int) $d->format( 'w' ), $closed, true ),
+			'blockedSlots' => isset( $bslots[ $key ] ) ? $bslots[ $key ] : array(),
+			'limit'        => dayslot_day_limit( $key ),
+			'special'      => isset( $special[ $key ] ) ? $special[ $key ] : '',
+			'dayType'      => dayslot_day_type( $key ),
+		);
+	}
+	// Days customers can't choose at checkout although the shop didn't close them: say why under the day.
+	$today = dayslot_today()->format( 'Y-m-d' );
+	foreach ( dayslot_modes() as $mode => $label ) {
+		$off = array_flip(
+			dayslot_unavailable_dates(
+				array(
+					'mode'      => $mode,
+					'check_all' => true,
+				)
+			)
+		);
+		foreach ( $days as $key => $info ) {
+			if ( $key >= $today && isset( $off[ $key ] ) && ! $info['blocked'] && ! $info['closed'] ) {
+				$why = dayslot_day_closed_reason( $key, array( 'mode' => $mode ) );
+				if ( '' !== $why ) {
+					$days[ $key ]['why'][] = ( 'pickup' === $mode ? '🏠 ' : '🚚 ' ) . $why;
+				}
+			}
+		}
+	}
+	return apply_filters( 'dayslot_calendar_days', $days, $start, $end );
+}
+
+/**
  * Events + day info between two dates.
  */
 add_action(
@@ -292,61 +353,7 @@ add_action(
 		}
 		$events = apply_filters( 'dayslot_calendar_events', $events, $start, $end );
 
-		$s       = dayslot_get_settings();
-		$blocked = dayslot_blocked_dates();
-		$bslots  = dayslot_blocked_slots();
-		$closed  = array_map( 'intval', (array) $s['closed_weekdays'] );
-		$occ     = dayslot_aggregate_rows( dayslot_booking_rows( $start, $end ) );
-		$special = (array) apply_filters( 'dayslot_special_days', array() );
-		$days    = array();
-		$last    = dayslot_parse_date( $end );
-		for ( $d = dayslot_parse_date( $start ), $i = 0; $d <= $last && $i < 70; $d = $d->modify( '+1 day' ), $i++ ) {
-			$key = $d->format( 'Y-m-d' );
-			// All delivery counts of the day (with branches each point has its own).
-			$delivery = array(
-				'total' => 0,
-				'slots' => array(),
-			);
-			foreach ( isset( $occ[ $key ] ) ? $occ[ $key ] : array() as $pool => $row ) {
-				if ( 0 === strpos( $pool, 'delivery' ) ) {
-					$delivery['total'] += $row['total'];
-					foreach ( $row['slots'] as $slot => $n ) {
-						$delivery['slots'][ $slot ] = ( isset( $delivery['slots'][ $slot ] ) ? $delivery['slots'][ $slot ] : 0 ) + $n;
-					}
-				}
-			}
-			$days[ $key ] = array(
-				'count'        => $delivery['total'],
-				'slots'        => $delivery['slots'] ? $delivery['slots'] : (object) array(),
-				'blocked'      => in_array( $key, $blocked, true ),
-				'closed'       => in_array( (int) $d->format( 'w' ), $closed, true ),
-				'blockedSlots' => isset( $bslots[ $key ] ) ? $bslots[ $key ] : array(),
-				'limit'        => dayslot_day_limit( $key ),
-				'special'      => isset( $special[ $key ] ) ? $special[ $key ] : '',
-				'dayType'      => dayslot_day_type( $key ),
-			);
-		}
-		// Days customers can't choose at checkout although the shop didn't close them: say why under the day.
-		$today = dayslot_today()->format( 'Y-m-d' );
-		foreach ( dayslot_modes() as $mode => $label ) {
-			$off = array_flip(
-				dayslot_unavailable_dates(
-					array(
-						'mode'      => $mode,
-						'check_all' => true,
-					)
-				)
-			);
-			foreach ( $days as $key => $info ) {
-				if ( $key >= $today && isset( $off[ $key ] ) && ! $info['blocked'] && ! $info['closed'] ) {
-					$why = dayslot_day_closed_reason( $key, array( 'mode' => $mode ) );
-					if ( '' !== $why ) {
-						$days[ $key ]['why'][] = ( 'pickup' === $mode ? '🏠 ' : '🚚 ' ) . $why;
-					}
-				}
-			}
-		}
-		$days    = apply_filters( 'dayslot_calendar_days', $days, $start, $end );
+		$days    = dayslot_calendar_days_info( $start, $end );
 		$windows = array();
 		foreach ( dayslot_variants() as $v ) {
 			if ( 'night' === $v['type'] ) {
@@ -445,6 +452,33 @@ function dayslot_toggle_block( $date, $slot = '', $only_slots = false ) {
 }
 
 /**
+ * Every hour and interval of a date, kind by kind (also the ones that are full or blocked).
+ */
+function dayslot_quick_kinds( $date, $location = '' ) {
+	$kinds = array();
+	foreach ( dayslot_variants() as $v ) {
+		$slots = array();
+		foreach ( dayslot_variant_slots( $v ) as $key ) {
+			$next    = dayslot_night_next_day( $v, $key );
+			$slots[] = array(
+				'key'   => $key,
+				/* translators: %s: time after midnight, e.g. 01:30 */
+				'label' => $next ? sprintf( __( '%s (after midnight)', 'dayslot' ), $key ) : dayslot_format_slot( $key ),
+			);
+		}
+		if ( $slots ) {
+			$kinds[] = array(
+				'id'    => $v['id'],
+				'label' => $v['label'],
+				'mode'  => 'delivery',
+				'slots' => $slots,
+			);
+		}
+	}
+	return apply_filters( 'dayslot_quick_block_kinds', $kinds, $date, $location );
+}
+
+/**
  * Every hour and interval of a date, kind by kind, for the quick block panel.
  */
 add_action(
@@ -458,27 +492,7 @@ add_action(
 		if ( ! dayslot_parse_date( $date ) ) {
 			wp_send_json_error( array( 'message' => 'Bad date' ), 400 );
 		}
-		$kinds = array();
-		foreach ( dayslot_variants() as $v ) {
-			$slots = array();
-			foreach ( dayslot_variant_slots( $v ) as $key ) {
-				$next    = dayslot_night_next_day( $v, $key );
-				$slots[] = array(
-					'key'   => $key,
-					/* translators: %s: time after midnight, e.g. 01:30 */
-					'label' => $next ? sprintf( __( '%s (after midnight)', 'dayslot' ), $key ) : dayslot_format_slot( $key ),
-				);
-			}
-			if ( $slots ) {
-				$kinds[] = array(
-					'id'    => $v['id'],
-					'label' => $v['label'],
-					'mode'  => 'delivery',
-					'slots' => $slots,
-				);
-			}
-		}
-		wp_send_json_success( array( 'kinds' => apply_filters( 'dayslot_quick_block_kinds', $kinds, $date, $location ) ) );
+		wp_send_json_success( array( 'kinds' => dayslot_quick_kinds( $date, $location ) ) );
 	}
 );
 

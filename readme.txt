@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.1.25
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,6 +98,8 @@ Dayslot is fully usable for free. If you need more, Dayslot Pro adds (14-day fre
 * Orders completed by themselves after delivery, a "your order is ready" e-mail and a review request
 * The whole checkout and My Account styled to match, custom CSS and an availability calendar widget
 * A phone app for you and your team (an icon on the home screen, no login): the orders of every day, week or month with products and pictures, call or navigate (Apple Maps, Google Maps, Waze), and your own messages sent by SMS or WhatsApp from your phone or by e-mail — also automatically
+* Manage the shop from the phone app: move an order to a free date and time, change its status, add notes, close a day or a few hours ("No more orders for today"), see how full each day is, search by name, phone or number
+* Roles for the phone app: owner, manager, courier (no prices), every right separately, an optional PIN and a history of changes
 * A backup map (OpenStreetMap) when Google doesn't answer, and your own message when a delivery price can't be calculated
 
 More about Pro: [creonix.pl](https://creonix.pl/)
@@ -180,6 +182,10 @@ Yes. Set the minimum notice in hours or days ("order at least 2 hours ahead"); t
 
 Yes: a limit per time window and per day. Full slots are greyed out, hidden or replaced by your own message.
 
+= Does it work with the WooCommerce mobile app? =
+
+Yes. The delivery date, time, method and address are saved as plain custom fields on the order, so the WooCommerce app shows them ("View custom fields"). Dayslot Pro also has its own phone app for managing deliveries.
+
 = Can customers change the date later? =
 
 You can change it on any order in the admin or by dragging it in the calendar, with an e-mail to the customer. Letting customers change the date themselves in My Account is part of Dayslot Pro.
@@ -198,6 +204,13 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 10. The order e-mail to the customer with the delivery date and time.
 
 == Changelog ==
+
+= 1.2.0 =
+* Pro: Phone app — roles for each person (owner, manager, courier) with a tick for every right; couriers don't see prices. Links made before keep what they could do, new rights are ticked by the owner.
+* Pro: Phone app — optional PIN before closing days, cancelling an order and deleting an entry; history of changes (who, what, when).
+* Pro: Phone app — move an order or own entry to another date and time (free times only, or all of them "anyway"), with or without an e-mail to the customer; change the order status, add notes; edit and delete own entries (with undo).
+* Pro: Phone app — close a day, only delivery, only pickup, hours or one time; "No more orders for today" with undo; how full each day is and why it is closed; search by name, phone or number.
+* Pro: the automatic message "right after the order" is no longer sent again when an order is moved in the calendar.
 
 = 1.1.25 =
 * A polite, easy to hide request for a review after the plugin has handled a few orders (once; "Maybe later" asks again after 30 days).
@@ -324,6 +337,9 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 
 == Upgrade Notice ==
 
+= 1.2.0 =
+Pro: the phone app manages orders and the calendar; roles and PIN for each person.
+
 = 1.1.25 =
 Small admin improvements.
 
@@ -429,6 +445,7 @@ The private calendar link is served by your own site. No data is sent anywhere: 
 These are not part of the free version and are never called by it:
 
 * **Google Maps Platform** (Geocoding API and Routes API) — only in Pro, only when you enter your own API key and switch on delivery zones. The delivery address (street, postcode, city, country) is sent from your server to Google to find it on the map and measure the road distance; results are cached. [Google Maps Platform Terms](https://cloud.google.com/maps-platform/terms) and [Google Privacy Policy](https://policies.google.com/privacy).
-* **OpenStreetMap Nominatim** — only in Pro, only in the admin when you look up a city border or an address while setting up a delivery zone; the city or address you type is sent. [Nominatim Usage Policy](https://operations.osmfoundation.org/policies/nominatim/) and [OSMF Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
+* **OpenStreetMap Nominatim** — only in Pro: in the admin when you look up a city border or an address while setting up a delivery zone (the city or address you type is sent), and, only when you switch on the backup map, when a delivery price is calculated (the delivery address is sent from your server). [Nominatim Usage Policy](https://operations.osmfoundation.org/policies/nominatim/) and [OSMF Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
+* **OSRM routing service (project-osrm.org)** — only in Pro and only when you switch on the backup map: the coordinates of the delivery address and of your zone are sent from your server to measure the road distance. [Terms and privacy](https://github.com/Project-OSRM/osrm-backend/wiki/Demo-server).
 * **Google Calendar API** — only in Pro, only when you switch on "Google Calendar (live)" and paste your own service account key. For each order with a delivery date your server sends Google the event: order number, customer name and phone, products, delivery address or pickup point, date and time. Cancelled orders are removed. [Google APIs Terms of Service](https://developers.google.com/terms) and [Google Privacy Policy](https://policies.google.com/privacy).
 * **OpenStreetMap map tiles** — only in Pro admin screens with a map (delivery zones, cost calculator); your browser loads map images from tile.openstreetmap.org. [Tile Usage Policy](https://operations.osmfoundation.org/policies/tiles/).
