@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.2.0
+Stable tag: 1.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -31,7 +31,7 @@ Right after activation a short setup wizard (about 5 minutes) asks for your days
 * Limits per day and per time window; an exact time takes a place in the window it falls into, so you are never double-booked
 * Booked times can be greyed out, hidden, or replaced by your message ("Already booked: 10:00–12:00. Please call us.")
 * Block a whole day or a single time window with one click in the calendar
-* Every order is checked on the server, so two customers can't take the last place at the same time
+* Every order is checked on the server, one at a time, so two customers can't take the last place — also while one of them is still paying
 
 = Prices =
 
@@ -98,8 +98,11 @@ Dayslot is fully usable for free. If you need more, Dayslot Pro adds (14-day fre
 * Orders completed by themselves after delivery, a "your order is ready" e-mail and a review request
 * The whole checkout and My Account styled to match, custom CSS and an availability calendar widget
 * A phone app for you and your team (an icon on the home screen, no login): the orders of every day, week or month with products and pictures, call or navigate (Apple Maps, Google Maps, Waze), and your own messages sent by SMS or WhatsApp from your phone or by e-mail — also automatically
+* New orders in the phone app: products, delivery price counted from the address, day and time, customer, notes, payment link
 * Manage the shop from the phone app: move an order to a free date and time, change its status, add notes, close a day or a few hours ("No more orders for today"), see how full each day is, search by name, phone or number
 * Roles for the phone app: owner, manager, courier (no prices), every right separately, an optional PIN and a history of changes
+* The courier's day in the phone app: the route of all deliveries in Google Maps with one tap, "On the way", "Delivered", "Not there" — also without internet
+* Notifications on the phone about new and cancelled orders and the plan of the day, and statistics for the owner
 * A backup map (OpenStreetMap) when Google doesn't answer, and your own message when a delivery price can't be calculated
 
 More about Pro: [creonix.pl](https://creonix.pl/)
@@ -204,6 +207,21 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 10. The order e-mail to the customer with the delivery date and time.
 
 == Changelog ==
+
+= 1.4.0 =
+* Pro: Phone app — the courier's day: "Route of the day" with all deliveries in the order of their time, the whole route in Google Maps with one tap, the order of stops changed with ▲ ▼; marks "On the way" (with a ready SMS to the customer), "Delivered" and "Not there", saved on the order.
+* Pro: Phone app — works without internet: the last list of orders opens, marks are kept on the phone and sent by themselves when the internet is back.
+* Pro: Phone app — notifications on the phone: new orders, cancelled orders, dates changed by customers and the plan of the day in the morning; each person chooses what they get. The notification carries no customer data (the phone fetches it from your site). On iPhone: add the app to the home screen first.
+* Pro: Phone app — statistics for the owner: orders, deliveries and pickups, revenue, average order, cancelled, busiest days of the week, most chosen times and top products, for a week, a month or three months.
+
+= 1.3.0 =
+* Two customers can no longer take the last place of a day or time when they order in the very same moment (classic checkout and Checkout block).
+* The pickup address is shown at checkout also when pickup is the only way, and in the switch look of the buttons.
+* An order waiting for payment keeps its place for 30 minutes (Settings → General, can be changed); paying an old unpaid order checks that the place is still free.
+* Pro: Phone app — make a new order on the phone: products or your own lines, delivery or pickup, the delivery price counted at once, day and time, customer, notes, payment and a payment link.
+* Pro: Phone app — couriers see only the days around today and complete only deliveries that are on; e-mails go only to the customer of the order; stricter PIN; the personal link is never passed to other sites.
+* Pro: photo fields no longer make the checkout page wider in some themes.
+* Pro: photo fields — hidden data (place, device) is removed from customers' photos, photos of abandoned carts are deleted.
 
 = 1.2.0 =
 * Pro: Phone app — roles for each person (owner, manager, courier) with a tick for every right; couriers don't see prices. Links made before keep what they could do, new rights are ticked by the owner.
@@ -337,6 +355,12 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 
 == Upgrade Notice ==
 
+= 1.4.0 =
+Pro: courier's route, notifications on the phone, offline list and statistics in the phone app.
+
+= 1.3.0 =
+The last place can't be sold twice; new orders in the phone app (Pro).
+
 = 1.2.0 =
 Pro: the phone app manages orders and the calendar; roles and PIN for each person.
 
@@ -448,4 +472,5 @@ These are not part of the free version and are never called by it:
 * **OpenStreetMap Nominatim** — only in Pro: in the admin when you look up a city border or an address while setting up a delivery zone (the city or address you type is sent), and, only when you switch on the backup map, when a delivery price is calculated (the delivery address is sent from your server). [Nominatim Usage Policy](https://operations.osmfoundation.org/policies/nominatim/) and [OSMF Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
 * **OSRM routing service (project-osrm.org)** — only in Pro and only when you switch on the backup map: the coordinates of the delivery address and of your zone are sent from your server to measure the road distance. [Terms and privacy](https://github.com/Project-OSRM/osrm-backend/wiki/Demo-server).
 * **Google Calendar API** — only in Pro, only when you switch on "Google Calendar (live)" and paste your own service account key. For each order with a delivery date your server sends Google the event: order number, customer name and phone, products, delivery address or pickup point, date and time. Cancelled orders are removed. [Google APIs Terms of Service](https://developers.google.com/terms) and [Google Privacy Policy](https://policies.google.com/privacy).
+* **Browser push services** (Google Firebase Cloud Messaging, Apple Push Notification service, Mozilla Push Service, Windows Push Notification Services) — only in Pro, only for a person of the phone app who turns on notifications on their phone. Your server then sends an empty wake-up message to the push service of that phone's browser (no order or customer data; the phone fetches the text from your own site). [Google Privacy Policy](https://policies.google.com/privacy), [Apple Privacy Policy](https://www.apple.com/legal/privacy/), [Mozilla Privacy Policy](https://www.mozilla.org/privacy/), [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
 * **OpenStreetMap map tiles** — only in Pro admin screens with a map (delivery zones, cost calculator); your browser loads map images from tile.openstreetmap.org. [Tile Usage Policy](https://operations.osmfoundation.org/policies/tiles/).

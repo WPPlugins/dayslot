@@ -94,7 +94,7 @@ add_action(
 		$data   = isset( $request['extensions']['dayslot'] ) && is_array( $request['extensions']['dayslot'] ) ? $request['extensions']['dayslot'] : array();
 		$choice = dayslot_read_choice( $data );
 
-		$error = dayslot_validate_choice( $choice, dayslot_ctx_for_choice( $choice, dayslot_order_products( $order ) ) );
+		$error = dayslot_lock_date( $choice['date'] ) ? dayslot_validate_choice( $choice, dayslot_ctx_for_choice( $choice, dayslot_order_products( $order ), $order->get_id() ) ) : dayslot_busy_message();
 		if ( $error ) {
 			throw new RouteException( 'dayslot_invalid_delivery_date', esc_html( $error ), 400 );
 		}

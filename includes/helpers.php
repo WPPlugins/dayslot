@@ -125,6 +125,7 @@ function dayslot_defaults() {
 			'slot_prep_minutes'     => 60,
 			'blocked_slots'         => '',
 			'quick_blocks'          => array(),
+			'hold_minutes'          => 30,
 			'shipping_title'        => __( 'Delivery', 'dayslot' ),
 			'hide_other_shipping'   => 'yes',
 			'free_above'            => 0,
@@ -203,6 +204,9 @@ function dayslot_ctx( $ctx = array() ) {
 			'items'         => null,
 		)
 	);
+	if ( ! $ctx['exclude_order'] ) {
+		$ctx['exclude_order'] = dayslot_own_order_id();
+	}
 	if ( 'pickup' !== $ctx['mode'] ) {
 		$ctx['mode'] = 'delivery';
 		if ( ! dayslot_branches() ) {

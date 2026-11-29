@@ -271,7 +271,7 @@ function dayslot_calendar_days_info( $start, $end ) {
 	$blocked = dayslot_blocked_dates();
 	$bslots  = dayslot_blocked_slots();
 	$closed  = array_map( 'intval', (array) $s['closed_weekdays'] );
-	$occ     = dayslot_aggregate_rows( dayslot_booking_rows( $start, $end ) );
+	$occ     = dayslot_aggregate_rows( dayslot_booking_rows( $start, $end, null, true ) );
 	$special = (array) apply_filters( 'dayslot_special_days', array() );
 	$days    = array();
 	$last    = dayslot_parse_date( $end );

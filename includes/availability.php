@@ -246,10 +246,13 @@ function dayslot_picker_data( $products = null, $exclude_order = 0 ) {
 
 	$modes = array();
 	foreach ( dayslot_modes() as $id => $label ) {
+		$note    = (string) apply_filters( 'dayslot_mode_note', '', $id );
 		$modes[] = array(
 			'id'    => $id,
 			'label' => $label,
-			'note'  => (string) apply_filters( 'dayslot_mode_note', '', $id ),
+			'note'  => $note,
+			// Where to collect the order: shown when the button with the note isn't (one way only, or the switch look).
+			'place' => 'pickup' === $id && trim( $s['pickup_note'] ) !== $note ? $note : '',
 		);
 	}
 

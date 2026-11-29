@@ -266,7 +266,7 @@ add_action(
 			return;
 		}
 		$choice = dayslot_posted_choice();
-		$error  = dayslot_validate_choice( $choice, dayslot_ctx_for_choice( $choice, dayslot_cart_products() ) );
+		$error  = dayslot_lock_date( $choice['date'] ) ? dayslot_validate_choice( $choice, dayslot_ctx_for_choice( $choice, dayslot_cart_products() ) ) : dayslot_busy_message();
 		if ( $error ) {
 			wc_add_notice( $error, 'error' );
 		}

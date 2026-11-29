@@ -445,6 +445,18 @@
 				dom.date.body.insertBefore( dom.points, dom.cal );
 			}
 		}
+		/* Where to collect: when no button says it (pickup only, or the switch look) and there are no points to choose from */
+		var place = modes.filter( function ( m ) {
+			return m.id === 'pickup' && m.place;
+		} )[ 0 ];
+		if ( place && points.length < 2 && ! opts.displayOnly && ( ! dom.mode || ( d.modeStyle || 'switch' ) === 'switch' ) ) {
+			dom.place = h( 'p', { class: 'dys-place' }, [ h( 'span', { class: 'dys-place-icon dys-icon-pickup', 'aria-hidden': 'true' } ), h( 'span', { text: place.place } ) ] );
+			if ( dom.mode ) {
+				dom.mode.after.appendChild( dom.place );
+			} else {
+				dom.date.body.insertBefore( dom.place, dom.date.body.firstChild );
+			}
+		}
 		function km( p ) {
 			if ( ! near || p.lat === null || p.lng === null ) {
 				return -1;
@@ -462,6 +474,9 @@
 			} ) : points;
 		}
 		function drawPoints() {
+			if ( dom.place ) {
+				dom.place.hidden = state.mode !== 'pickup';
+			}
 			if ( ! dom.points ) {
 				return;
 			}

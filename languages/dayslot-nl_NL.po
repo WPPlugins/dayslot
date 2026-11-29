@@ -55,7 +55,7 @@ msgid "Shortcode [dayslot_checkout_field], Gutenberg block and Elementor widget.
 msgstr "Shortcode [dayslot_checkout_field], Gutenberg-blok en Elementor-widget."
 
 msgid "Column in the orders list"
-msgstr "Kolom in de bestellijst"
+msgstr "Kolom in de bestellingenlijst"
 
 msgid "Delivery date and time next to each order."
 msgstr "Bezorgdatum en -tijd naast elke bestelling."
@@ -94,7 +94,7 @@ msgid "Checkout"
 msgstr "Afrekenen"
 
 msgid "Appearance"
-msgstr "Uiterlijk"
+msgstr "Weergave"
 
 msgid "Calendar sync"
 msgstr "Kalendersynchronisatie"
@@ -106,7 +106,7 @@ msgid "Maximum deliveries per day"
 msgstr "Maximaal aantal bezorgingen per dag"
 
 msgid "When a day reaches this number, customers can no longer pick it. 0 = no limit. Limits per time window are in \"Delivery options & prices\"."
-msgstr "Als een dag dit aantal bereikt, kunnen klanten hem niet meer kiezen. 0 = geen limiet. Limieten per tijdvak staan bij „Bezorgopties & prijzen”."
+msgstr "Als een dag dit aantal bereikt, kunnen klanten hem niet meer kiezen. 0 = geen beperking. Beperkingen per tijdvak staan bij „Bezorgopties & prijzen”."
 
 msgid "Preparation time"
 msgstr "Voorbereidingstijd"
@@ -145,19 +145,19 @@ msgid "Public holidays in Poland (automatic) + my list"
 msgstr "Feestdagen in Polen (automatisch) + mijn lijst"
 
 msgid "Deliveries are possible on holidays, at the holiday price (by default the same as Sunday). To close a holiday, add it to \"Days off\" too."
-msgstr "Op feestdagen kan bezorgd worden tegen de feestdagprijs (standaard gelijk aan zondag). Wil je op een feestdag dicht zijn, voeg hem dan ook toe aan „Vrije dagen”."
+msgstr "Op feestdagen kan bezorgd worden tegen de feestdagprijs (standaard gelijk aan zondag). Wil je op een feestdag gesloten zijn, voeg hem dan ook toe aan „Vrije dagen”."
 
 msgid "Order statuses that occupy a date"
-msgstr "Bestelstatussen die een datum bezetten"
+msgstr "Bestellingstatussen die een datum bezetten"
 
 msgid "Only these orders count toward limits. Cancelled and refunded orders free the date again."
-msgstr "Alleen deze bestellingen tellen mee voor de limieten. Geannuleerde en terugbetaalde bestellingen maken de datum weer vrij."
+msgstr "Alleen deze bestellingen tellen mee voor de beperkingen. Geannuleerde en terugbetaalde bestellingen maken de datum weer vrij."
 
 msgid "Changing the date of an order"
 msgstr "Datum van een bestelling wijzigen"
 
 msgid "\"Email the customer\" is ticked by default"
-msgstr "„Klant mailen” standaard aangevinkt"
+msgstr "„Klant e-mailen” standaard aangevinkt"
 
 msgid "What the customer can choose in the \"time\" step and what it costs. The price depends on the day: Monday–Saturday, Sunday or holiday. It becomes the shipping cost of the order (method \"Delivery by date\" in WooCommerce → Settings → Shipping)."
 msgstr "Wat de klant in de stap „tijd” kan kiezen en wat het kost. De prijs hangt af van de dag: maandag–zaterdag, zondag of feestdag. Hij wordt de verzendkosten van de bestelling (methode „Bezorging op datum” in WooCommerce → Instellingen → Verzending)."
@@ -259,7 +259,7 @@ msgid "Max orders per night"
 msgstr "Max. bestellingen per nacht"
 
 msgid "0 = no limit"
-msgstr "0 = geen limiet"
+msgstr "0 = geen beperking"
 
 msgid "Price Mon–Sat (%s)"
 msgstr "Prijs ma–za (%s)"
@@ -289,10 +289,10 @@ msgid "After the address (recommended)"
 msgstr "Na het adres (aanbevolen)"
 
 msgid "Before the order notes"
-msgstr "Vóór de bestelnotities"
+msgstr "Vóór de bestellingsnotities"
 
 msgid "After the order notes"
-msgstr "Na de bestelnotities"
+msgstr "Na de bestellingsnotities"
 
 msgid "Where on the checkout"
 msgstr "Waar op de afrekenpagina"
@@ -307,7 +307,7 @@ msgid "Behaviour"
 msgstr "Gedrag"
 
 msgid "Date and time are required"
-msgstr "Datum en tijd verplicht"
+msgstr "Datum en tijd vereist"
 
 msgid "Pre-select the first available date and time"
 msgstr "Eerste beschikbare datum en tijd vooraf kiezen"
@@ -328,19 +328,19 @@ msgid "Step 3 title (time)"
 msgstr "Titel stap 3 (tijd)"
 
 msgid "Message: date missing"
-msgstr "Melding: datum ontbreekt"
+msgstr "Bericht: datum ontbreekt"
 
 msgid "Message: date not available"
-msgstr "Melding: datum niet beschikbaar"
+msgstr "Bericht: datum niet beschikbaar"
 
 msgid "Message: time missing"
-msgstr "Melding: tijd ontbreekt"
+msgstr "Bericht: tijd ontbreekt"
 
 msgid "Message: time not available"
-msgstr "Melding: tijd niet beschikbaar"
+msgstr "Bericht: tijd niet beschikbaar"
 
 msgid "Main colour (selected day, active button)"
-msgstr "Hoofdkleur (gekozen dag, actieve knop)"
+msgstr "Hoofdkleur (geselecteerde dag, actieve knop)"
 
 msgid "Text on the main colour"
 msgstr "Tekst op de hoofdkleur"
@@ -364,7 +364,7 @@ msgid "Ready-made looks"
 msgstr "Kant-en-klare stijlen"
 
 msgid "Reset to default (theme colours)"
-msgstr "Standaard herstellen (themakleuren)"
+msgstr "Resetten naar standaard (themakleuren)"
 
 msgid "Colours"
 msgstr "Kleuren"
@@ -394,7 +394,7 @@ msgid "Fields and drop-downs"
 msgstr "Velden en keuzelijsten"
 
 msgid "Font size (px)"
-msgstr "Lettergrootte (px)"
+msgstr "Lettertypegrootte (px)"
 
 msgid "Spacing (px)"
 msgstr "Ruimte (px)"
@@ -412,7 +412,7 @@ msgid "Pill"
 msgstr "Pil"
 
 msgid "Layout"
-msgstr "Indeling"
+msgstr "Lay-out"
 
 msgid "Delivery / pickup buttons"
 msgstr "Knoppen bezorgen / afhalen"
@@ -502,7 +502,7 @@ msgid "not available"
 msgstr "niet beschikbaar"
 
 msgid "selected"
-msgstr "gekozen"
+msgstr "geselecteerd"
 
 msgid "Choose time"
 msgstr "Kies een tijd"
@@ -523,7 +523,7 @@ msgid "Delivery price"
 msgstr "Bezorgprijs"
 
 msgid "Email the customer if the date or time changes"
-msgstr "Klant mailen als de datum of tijd verandert"
+msgstr "Klant e-mailen als de datum of tijd verandert"
 
 msgid "Delivery date changed: %1$s → %2$s"
 msgstr "Bezorgdatum gewijzigd: %1$s → %2$s"
@@ -541,13 +541,13 @@ msgid "The delivery date for your order #%s has been changed:"
 msgstr "De bezorgdatum van je bestelling #%s is gewijzigd:"
 
 msgid "If this doesn't suit you, just reply to this email."
-msgstr "Past dit niet, beantwoord dan gewoon deze e-mail."
+msgstr "Past dit je niet, beantwoord dan gewoon deze e-mail."
 
 msgid "Customer notified about the new delivery date."
 msgstr "Klant op de hoogte gebracht van de nieuwe bezorgdatum."
 
 msgid "Could not email the customer about the new delivery date."
-msgstr "Kon de klant niet mailen over de nieuwe bezorgdatum."
+msgstr "Kon de klant niet e-mailen over de nieuwe bezorgdatum."
 
 msgid "Delivery"
 msgstr "Bezorging"
@@ -571,7 +571,7 @@ msgid "Rounded corners"
 msgstr "Afgeronde hoeken"
 
 msgid "Font size"
-msgstr "Lettergrootte"
+msgstr "Lettertypegrootte"
 
 msgid "Spacing"
 msgstr "Ruimte"
@@ -682,7 +682,7 @@ msgid "Prices and day types"
 msgstr "Prijzen en soorten dagen"
 
 msgid "Messages"
-msgstr "Meldingen"
+msgstr "Berichten"
 
 msgid "Emails"
 msgstr "E-mails"
@@ -706,13 +706,13 @@ msgid "Change any text your customers see. Leave a field empty to keep the stand
 msgstr "Wijzig elke tekst die je klanten zien. Laat een veld leeg om de standaardtekst te houden. Laat de plaatshouders die met een procentteken beginnen staan — ze worden vervangen door data, getallen en namen."
 
 msgid "Step titles, button names and error messages of the checkout are on the \"Checkout\" tab; names of delivery options on \"Delivery options & prices\"."
-msgstr "Staptitels, knopnamen en foutmeldingen van het afrekenen staan op het tabblad „Afrekenen”; namen van bezorgopties bij „Bezorgopties & prijzen”."
+msgstr "Staptitels, knopnamen en foutberichten van het afrekenen staan op het tabblad „Afrekenen”; namen van bezorgopties bij „Bezorgopties & prijzen”."
 
 msgid "Standard text"
 msgstr "Standaardtekst"
 
 msgid "Your text"
-msgstr "Jouw tekst"
+msgstr "Je tekst"
 
 msgid "The calendar needs JavaScript."
 msgstr "De kalender heeft JavaScript nodig."
@@ -754,7 +754,7 @@ msgid "Notify the customer by email?"
 msgstr "Klant per e-mail op de hoogte brengen?"
 
 msgid "Save and email the customer"
-msgstr "Opslaan en klant mailen"
+msgstr "Opslaan en klant e-mailen"
 
 msgid "Save without email"
 msgstr "Opslaan zonder e-mail"
@@ -814,7 +814,7 @@ msgid "No time"
 msgstr "Geen tijd"
 
 msgid "Own entry"
-msgstr "Eigen item"
+msgstr "Eigen vermelding"
 
 msgid "External calendar"
 msgstr "Externe kalender"
@@ -841,7 +841,7 @@ msgid "Settings sections"
 msgstr "Instellingssecties"
 
 msgid "Days and limits"
-msgstr "Dagen en limieten"
+msgstr "Dagen en beperkingen"
 
 msgid "Delivery times and prices"
 msgstr "Bezorgtijden en prijzen"
@@ -853,7 +853,7 @@ msgid "Ready"
 msgstr "Klaar"
 
 msgid "Setup wizard"
-msgstr "Installatiewizard"
+msgstr "Setup-wizard"
 
 msgid "A few short steps and your shop takes delivery dates. Everything can be changed later in the settings; a skipped step changes nothing."
 msgstr "Een paar korte stappen en je winkel neemt bezorgdata aan. Alles kan later in de instellingen worden gewijzigd; een overgeslagen stap verandert niets."
@@ -886,7 +886,7 @@ msgid "How many deliveries can you do in one day?"
 msgstr "Hoeveel bezorgingen kun je op één dag doen?"
 
 msgid "When a day is full, customers can't choose it. 0 = no limit."
-msgstr "Als een dag vol is, kunnen klanten hem niet kiezen. 0 = geen limiet."
+msgstr "Als een dag vol is, kunnen klanten hem niet kiezen. 0 = geen beperking."
 
 msgid "The customer picks a time window, e.g. 10:00–12:00."
 msgstr "De klant kiest een tijdvak, bijv. 10:00–12:00."
@@ -901,16 +901,16 @@ msgid "Which kinds of delivery do you offer, and what do they cost?"
 msgstr "Welke soorten bezorging bied je aan en wat kosten ze?"
 
 msgid "The price becomes the shipping cost of the order. Lengths of time windows, steps and limits are in the settings (Delivery options & prices)."
-msgstr "De prijs wordt de verzendkosten van de bestelling. Lengte van tijdvakken, stappen en limieten staan in de instellingen (Bezorgopties & prijzen)."
+msgstr "De prijs wordt de verzendkosten van de bestelling. Lengte van tijdvakken, stappen en beperkingen staan in de instellingen (Bezorgopties & prijzen)."
 
 msgid "Public holidays in Poland count as Sundays (price and limits)"
-msgstr "Feestdagen in Polen tellen als zondagen (prijs en limieten)"
+msgstr "Feestdagen in Polen tellen als zondagen (prijs en beperkingen)"
 
 msgid "Where should the delivery box appear on the checkout?"
-msgstr "Waar moet het bezorgblok op de afrekenpagina verschijnen?"
+msgstr "Waar moet het bezorgvak op de afrekenpagina verschijnen?"
 
 msgid "With Elementor, FunnelKit or another checkout builder the box finds its place by itself; it can also be placed exactly with a block, a widget or a shortcode."
-msgstr "Met Elementor, FunnelKit of een andere afrekenbouwer vindt het blok zelf zijn plek; het kan ook precies geplaatst worden met een blok, widget of shortcode."
+msgstr "Met Elementor, FunnelKit of een andere afrekenbouwer vindt het vak zelf zijn plek; het kan ook precies geplaatst worden met een blok, widget of shortcode."
 
 msgid "Look"
 msgstr "Uiterlijk"
@@ -919,7 +919,7 @@ msgid "Like my theme (colours of the site)"
 msgstr "Zoals mijn thema (kleuren van de site)"
 
 msgid "Colours, corners and sizes one by one, with a live preview: Settings → Appearance."
-msgstr "Kleuren, hoeken en maten één voor één, met live voorbeeld: Instellingen → Uiterlijk."
+msgstr "Kleuren, hoeken en maten één voor één, met live voorbeeld: Instellingen → Weergave."
 
 msgid "Ready! Here is what is set up"
 msgstr "Klaar! Dit is ingesteld"
@@ -928,7 +928,7 @@ msgid "Last step: place a test order"
 msgstr "Laatste stap: plaats een testbestelling"
 
 msgid "add any product to the cart and go to the checkout as a customer would. Then you'll see the order in the delivery calendar."
-msgstr "leg een willekeurig product in de winkelwagen en ga naar het afrekenen zoals een klant. Daarna zie je de bestelling in de bezorgkalender."
+msgstr "voeg een willekeurig product toe aan de winkelwagen en ga naar het afrekenen zoals een klant. Daarna zie je de bestelling in de bezorgkalender."
 
 msgid "Go to the settings"
 msgstr "Naar de instellingen"
@@ -970,7 +970,7 @@ msgid "not done yet"
 msgstr "nog niet klaar"
 
 msgid "Run the setup wizard"
-msgstr "Installatiewizard starten"
+msgstr "Setup-wizard uitvoeren"
 
 msgid "Help"
 msgstr "Hulp"
@@ -982,7 +982,7 @@ msgid "Delivery → General"
 msgstr "Bezorging → Algemeen"
 
 msgid "Time windows, exact times and night: hours, step, limits and three prices (Monday–Saturday, Sunday, holiday). The price becomes the shipping cost."
-msgstr "Tijdvakken, exacte tijden en nacht: uren, stap, limieten en drie prijzen (maandag–zaterdag, zondag, feestdag). De prijs wordt de verzendkosten."
+msgstr "Tijdvakken, exacte tijden en nacht: uren, stap, beperkingen en drie prijzen (maandag–zaterdag, zondag, feestdag). De prijs wordt de verzendkosten."
 
 msgid "Delivery → Delivery options & prices"
 msgstr "Bezorging → Bezorgopties & prijzen"
@@ -1000,7 +1000,7 @@ msgid "Colours, corners, sizes and ready-made looks, with a live preview on a ph
 msgstr "Kleuren, hoeken, maten en kant-en-klare stijlen, met live voorbeeld op telefoon en computer."
 
 msgid "Checkout → Appearance"
-msgstr "Afrekenen → Uiterlijk"
+msgstr "Afrekenen → Weergave"
 
 msgid "Texts and language"
 msgstr "Teksten en taal"
@@ -1033,10 +1033,10 @@ msgid "Delivery → Delivery zone"
 msgstr "Bezorging → Bezorggebied"
 
 msgid "Checkout and My Account in your design"
-msgstr "Afrekenen en Mijn account in jouw ontwerp"
+msgstr "Afrekenen en Mijn account in je eigen ontwerp"
 
 msgid "The whole checkout and My Account in the same look as the delivery box; customers change the date themselves."
-msgstr "Het hele afrekenen en Mijn account in dezelfde stijl als het bezorgblok; klanten wijzigen zelf de datum."
+msgstr "Het hele afrekenen en Mijn account in dezelfde stijl als het bezorgvak; klanten wijzigen zelf de datum."
 
 msgid "Checkout → Checkout design"
 msgstr "Afrekenen → Afrekenontwerp"
@@ -1045,7 +1045,7 @@ msgid "Customers → My Account"
 msgstr "Klanten → Mijn account"
 
 msgid "The delivery box does not show on the checkout."
-msgstr "Het bezorgblok verschijnt niet bij het afrekenen."
+msgstr "Het bezorgvak verschijnt niet bij het afrekenen."
 
 msgid "Check the Quick start list above: the \"Delivery by date\" method must be in a WooCommerce shipping zone that covers the customer's address. With a page builder, put the \"Delivery date & time\" widget or block on the checkout page. Products that don't need shipping (virtual) don't show it."
 msgstr "Bekijk de lijst Snelle start hierboven: de methode „Bezorging op datum” moet in een WooCommerce-verzendzone zitten die het adres van de klant dekt. Met een paginabouwer zet je de widget of het blok „Bezorgdatum & tijd” op de afrekenpagina. Producten zonder verzending (virtueel) tonen het niet."
@@ -1054,13 +1054,13 @@ msgid "A day can't be chosen."
 msgstr "Een dag kan niet gekozen worden."
 
 msgid "It is a day off, too early (preparation time) or full: the daily limit or all time windows are taken. The admin calendar shows how many places are used (e.g. 2/5)."
-msgstr "Het is een vrije dag, te vroeg (voorbereidingstijd) of vol: de daglimiet of alle tijdvakken zijn bezet. De beheerkalender toont hoeveel plekken bezet zijn (bijv. 2/5)."
+msgstr "Het is een vrije dag, te vroeg (voorbereidingstijd) of vol: de dagbeperking of alle tijdvakken zijn bezet. De beheerkalender toont hoeveel plekken bezet zijn (bijv. 2/5)."
 
 msgid "A time shows \"full\"."
 msgstr "Een tijd toont „vol”."
 
 msgid "The limit of that time window (or of the night) is reached. Change it in Delivery options & prices, field \"Max orders\"; 0 = no limit."
-msgstr "De limiet van dat tijdvak (of van de nacht) is bereikt. Wijzig hem in Bezorgopties & prijzen, veld „Max. bestellingen”; 0 = geen limiet."
+msgstr "De beperking van dat tijdvak (of van de nacht) is bereikt. Wijzig hem in Bezorgopties & prijzen, veld „Max. bestellingen”; 0 = geen beperking."
 
 msgid "The price does not change on Sunday or a holiday."
 msgstr "De prijs verandert niet op zondag of een feestdag."
@@ -1090,7 +1090,7 @@ msgid "Does it slow down my shop?"
 msgstr "Vertraagt het mijn winkel?"
 
 msgid "No: on the home page, the catalogue and product pages the plugin loads no files and makes no database queries. On the checkout it adds about 10 KB."
-msgstr "Nee: op de homepage, de catalogus en productpagina's laadt de plugin geen bestanden en doet hij geen databasequery's. Bij het afrekenen komt er ongeveer 10 KB bij."
+msgstr "Nee: op de homepage, de catalogus en productpagina's laadt de plugin geen bestanden en doet hij geen databasequery's. Bij het afrekenen voegt hij ongeveer 10 KB toe."
 
 msgid "Customers choose delivery or pickup, a date and a time at checkout; the price depends on the kind of delivery and the day. Here is what to set and where."
 msgstr "Klanten kiezen bij het afrekenen bezorgen of afhalen, een datum en een tijd; de prijs hangt af van de bezorgsoort en de dag. Dit stel je in en hier."
@@ -1225,22 +1225,22 @@ msgid "Dayslot PRO needs the free plugin \"Dayslot for WooCommerce\". Please ins
 msgstr "Dayslot PRO heeft de gratis plugin „Dayslot for WooCommerce” nodig. Installeer en activeer die."
 
 msgid "Calendar entries"
-msgstr "Kalenderitems"
+msgstr "Kalendervermeldingen"
 
 msgid "Please choose a valid date."
 msgstr "Kies een geldige datum."
 
 msgid "Entry"
-msgstr "Item"
+msgstr "Vermelding"
 
 msgid "+ Add entry"
-msgstr "+ Item toevoegen"
+msgstr "+ Vermelding toevoegen"
 
 msgid "New calendar entry"
-msgstr "Nieuw kalenderitem"
+msgstr "Nieuwe kalendervermelding"
 
 msgid "Edit entry"
-msgstr "Item bewerken"
+msgstr "Vermelding bewerken"
 
 msgid "Title (e.g. \"Order by phone – Anna\")"
 msgstr "Titel (bijv. „Telefonische bestelling – Anna”)"
@@ -1249,13 +1249,13 @@ msgid "To (optional)"
 msgstr "Tot (optioneel)"
 
 msgid "Takes a place (counts toward the day and time-window limits)"
-msgstr "Neemt een plek in (telt mee voor de dag- en tijdvaklimieten)"
+msgstr "Neemt een plek in (telt mee voor de beperkingen per dag en per tijdvak)"
 
 msgid "Delete"
 msgstr "Verwijderen"
 
 msgid "Delete this entry?"
-msgstr "Dit item verwijderen?"
+msgstr "Deze vermelding verwijderen?"
 
 msgid "yes"
 msgstr "ja"
@@ -1294,10 +1294,10 @@ msgid "min"
 msgstr "min"
 
 msgid "Closed for pickup on:"
-msgstr "Geen afhalen op:"
+msgstr "Gesloten voor afhalen op:"
 
 msgid "Limits"
-msgstr "Limieten"
+msgstr "Beperkingen"
 
 msgid "Max pickups per day"
 msgstr "Max. afhalingen per dag"
@@ -1306,7 +1306,7 @@ msgid "Max pickups at the same time"
 msgstr "Max. afhalingen op hetzelfde tijdstip"
 
 msgid "0 = no limit. Pickups don't use up delivery places."
-msgstr "0 = geen limiet. Afhalingen gebruiken geen bezorgplekken."
+msgstr "0 = geen beperking. Afhalingen gebruiken geen bezorgplekken."
 
 msgid "Button: pickup"
 msgstr "Knop: afhalen"
@@ -1324,7 +1324,7 @@ msgid "Time title for pickup"
 msgstr "Tijdtitel voor afhalen"
 
 msgid "We can't take delivery orders to this address online. Please contact us and we'll find a solution."
-msgstr "We kunnen bezorgingen naar dit adres niet online aannemen. Neem contact met ons op, dan vinden we een oplossing."
+msgstr "We kunnen bezorgbestellingen naar dit adres niet online aannemen. Neem contact met ons op, dan vinden we een oplossing."
 
 msgid "Zone"
 msgstr "Zone"
@@ -1342,7 +1342,7 @@ msgid "Your address is in our delivery zone (%s)."
 msgstr "Je adres ligt in ons bezorggebied (%s)."
 
 msgid "%1$s = %2$s is added to the delivery price."
-msgstr "%1$s = %2$s wordt bij de bezorgprijs opgeteld."
+msgstr "%1$s = %2$s wordt toegevoegd aan de bezorgprijs."
 
 msgid "We couldn't find this address on the map. Please check it — otherwise we'll confirm the delivery price with you."
 msgstr "We konden dit adres niet op de kaart vinden. Controleer het — anders bevestigen we de bezorgprijs met je."
@@ -1441,7 +1441,7 @@ msgid "Click the map to add points, drag points to move them, double-click a poi
 msgstr "Klik op de kaart om punten toe te voegen, sleep punten om ze te verplaatsen, dubbelklik op een punt om het te verwijderen."
 
 msgid "Searching…"
-msgstr "Zoeken…"
+msgstr "Aan het zoeken…"
 
 msgid "%d points"
 msgstr "%d punten"
@@ -1468,7 +1468,7 @@ msgid "Without a Google API key only the city name is checked and the distance c
 msgstr "Zonder Google API-sleutel wordt alleen de plaatsnaam gecontroleerd en kan de afstand niet gemeten worden."
 
 msgid "Where you deliver at the table price. Outside the zone the road distance from its border to the address is added: rounded up × the price per km. This works for any city or country."
-msgstr "Waar je bezorgt voor de tabelprijs. Buiten de zone wordt de afstand over de weg van de grens tot het adres opgeteld: naar boven afgerond × de prijs per km. Werkt voor elke stad of elk land."
+msgstr "Waar je bezorgt voor de tabelprijs. Buiten de zone wordt de afstand over de weg van de grens tot het adres toegevoegd: naar boven afgerond × de prijs per km. Werkt voor elke stad of elk land."
 
 msgid "Distance surcharge"
 msgstr "Afstandstoeslag"
@@ -1498,10 +1498,10 @@ msgid "Maximum distance"
 msgstr "Maximale afstand"
 
 msgid "Further than this, delivery can't be ordered online and the customer sees the message below. 0 = no maximum."
-msgstr "Verder weg kan bezorging niet online besteld worden en ziet de klant de melding hieronder. 0 = geen maximum."
+msgstr "Verder weg kan bezorging niet online besteld worden en ziet de klant het bericht hieronder. 0 = geen maximum."
 
 msgid "Message \"please contact us\""
-msgstr "Melding „neem contact op”"
+msgstr "Bericht „neem contact op”"
 
 msgid "Shop address"
 msgstr "Winkeladres"
@@ -1519,19 +1519,19 @@ msgid "Check that the key works"
 msgstr "Controleren of de sleutel werkt"
 
 msgid "Used only on your server — it never appears in the pages customers see. Without a key the distance surcharge is off: addresses whose city matches a \"City\" zone get the table price, all others see the \"contact us\" message."
-msgstr "Wordt alleen op je server gebruikt — verschijnt nooit op pagina's die klanten zien. Zonder sleutel staat de afstandstoeslag uit: adressen waarvan de plaats overeenkomt met een „Stad”-zone krijgen de tabelprijs, alle andere zien de melding „neem contact op”."
+msgstr "Wordt alleen op je server gebruikt — verschijnt nooit op pagina's die klanten zien. Zonder sleutel staat de afstandstoeslag uit: adressen waarvan de plaats overeenkomt met een „Stad”-zone krijgen de tabelprijs, alle andere zien het bericht „neem contact op”."
 
 msgid "How to get a key (about 10 minutes)"
 msgstr "Zo krijg je een sleutel (ongeveer 10 minuten)"
 
 msgid "Open console.cloud.google.com and sign in with a Google account."
-msgstr "Open console.cloud.google.com en log in met een Google-account."
+msgstr "Open console.cloud.google.com en meld je aan met een Google-account."
 
 msgid "Create a project (top bar → Select a project → New project), e.g. \"Delivery\"."
 msgstr "Maak een project (bovenste balk → Project selecteren → Nieuw project), bijv. „Bezorging”."
 
 msgid "Billing → link a billing account (a card is required; Google gives a free monthly allowance — a small shop normally pays nothing)."
-msgstr "Facturering → koppel een factureringsaccount (een kaart is nodig; Google geeft een gratis maandtegoed — een kleine winkel betaalt normaal niets)."
+msgstr "Facturering → link een factureringsaccount (een kaart is vereist; Google geeft een gratis maandtegoed — een kleine winkel betaalt normaal niets)."
 
 msgid "APIs & Services → Library: enable \"Geocoding API\" and \"Routes API\"."
 msgstr "API's en services → Bibliotheek: schakel „Geocoding API” en „Routes API” in."
@@ -1543,7 +1543,7 @@ msgid "Click the new key → Application restrictions: \"IP addresses\" → add 
 msgstr "Klik op de nieuwe sleutel → Applicatiebeperkingen: „IP-adressen” → voeg het IP van je server toe (vraag je hoster). API-beperkingen: „Sleutel beperken” → vink Geocoding API en Routes API aan. Opslaan."
 
 msgid "Billing → Budgets & alerts: set a small monthly budget (e.g. 10) with email alerts."
-msgstr "Facturering → Budgetten en meldingen: stel een klein maandbudget in (bijv. 10) met e-mailmeldingen."
+msgstr "Facturering → Budgetten en waarschuwingen: stel een klein maandbudget in (bijv. 10) met e-mailwaarschuwingen."
 
 msgid "Paste the key here, click \"Check that the key works\" and save."
 msgstr "Plak de sleutel hier, klik op „Controleren of de sleutel werkt” en sla op."
@@ -1591,7 +1591,7 @@ msgid "Categories without a date"
 msgstr "Categorieën zonder datum"
 
 msgid "If every product in the cart is in these categories (gift cards, shipped items…), the date field is hidden."
-msgstr "Als alle producten in de winkelwagen in deze categorieën zitten (cadeaubonnen, verzonden artikelen…), wordt het datumveld verborgen."
+msgstr "Als alle producten in de winkelwagen in deze categorieën zitten (cadeaubonnen, verzonden items…), wordt het datumveld verborgen."
 
 msgid "Customers can choose free pickup with an exact time."
 msgstr "Klanten kunnen gratis afhalen op een exacte tijd kiezen."
@@ -1609,7 +1609,7 @@ msgid "Admin page: address → price, route on a map, text for the customer."
 msgstr "Beheerpagina: adres → prijs, route op de kaart, tekst voor de klant."
 
 msgid "Own calendar entries"
-msgstr "Eigen kalenderitems"
+msgstr "Eigen kalendervermeldingen"
 
 msgid "Orders by phone / Instagram and personal things in the calendar; can take a place."
 msgstr "Bestellingen per telefoon / Instagram en privézaken in de kalender; kunnen een plek innemen."
@@ -1636,13 +1636,13 @@ msgid "Reminders and daily plan"
 msgstr "Herinneringen en dagplanning"
 
 msgid "Reminder emails to customers and the plan of the day for you."
-msgstr "Herinneringsmails aan klanten en de dagplanning voor jou."
+msgstr "Herinnerings-e-mails aan klanten en de dagplanning voor je."
 
 msgid "Orders filter"
-msgstr "Bestelfilter"
+msgstr "Bestellingenfilter"
 
 msgid "Filter the orders list by delivery date."
-msgstr "Bestellijst filteren op bezorgdatum."
+msgstr "Bestellingenlijst filteren op bezorgdatum."
 
 msgid "Availability widget"
 msgstr "Beschikbaarheidswidget"
@@ -1762,13 +1762,13 @@ msgid "Only for delivery options"
 msgstr "Alleen voor bezorgopties"
 
 msgid "Nothing selected = no condition. Hold Ctrl / Cmd to select several."
-msgstr "Niets gekozen = geen voorwaarde. Houd Ctrl / Cmd ingedrukt om er meerdere te kiezen."
+msgstr "Niets geselecteerd = geen voorwaarde. Houd Ctrl / Cmd ingedrukt om er meerdere te selecteren."
 
 msgid "Required"
-msgstr "Verplicht"
+msgstr "Vereist"
 
 msgid "Extra questions in the delivery box at checkout. The order here is the order on the checkout: drag a row by ⋮⋮ or use ↑ ↓. \"Show at step\" decides where a field appears (after the method, the date, the time, or in \"Details\" at the end). Click \"Save Changes\" afterwards."
-msgstr "Extra vragen in het bezorgblok bij het afrekenen. De volgorde hier is de volgorde bij het afrekenen: sleep een rij aan ⋮⋮ of gebruik ↑ ↓. „Tonen bij stap” bepaalt waar een veld verschijnt (na de methode, de datum, de tijd of in „Details” aan het eind). Klik daarna op „Wijzigingen opslaan”."
+msgstr "Extra vragen in het bezorgvak bij het afrekenen. De volgorde hier is de volgorde bij het afrekenen: sleep een rij aan ⋮⋮ of gebruik ↑ ↓. „Tonen bij stap” bepaalt waar een veld verschijnt (na de methode, de datum, de tijd of in „Details” aan het eind). Klik daarna op „Wijzigingen opslaan”."
 
 msgid "+ Add field"
 msgstr "+ Veld toevoegen"
@@ -1825,7 +1825,7 @@ msgid "Calculate"
 msgstr "Berekenen"
 
 msgid "Final price (you can change it)"
-msgstr "Eindprijs (aan te passen)"
+msgstr "Eindprijs (je kunt hem wijzigen)"
 
 msgid "Text for the customer"
 msgstr "Tekst voor de klant"
@@ -1846,7 +1846,7 @@ msgid "Nothing yet."
 msgstr "Nog niets."
 
 msgid "Text template for customers:"
-msgstr "Tekstsjabloon voor klanten:"
+msgstr "Tekst-template voor klanten:"
 
 msgid "Please fill in the address, date and time."
 msgstr "Vul adres, datum en tijd in."
@@ -1867,7 +1867,7 @@ msgid "Could not calculate — check the address"
 msgstr "Kon niet berekenen — controleer het adres"
 
 msgid "Not enough address details"
-msgstr "Te weinig adresgegevens"
+msgstr "Te weinig adresdetails"
 
 msgid "No delivery zone saved yet — the distance is not calculated. Open Settings → Delivery zone, find your city boundary, click \"Use this boundary\" and save."
 msgstr "Nog geen bezorggebied opgeslagen — de afstand wordt niet berekend. Open Instellingen → Bezorggebied, zoek je stadsgrens, klik op „Deze grens gebruiken” en sla op."
@@ -1897,7 +1897,7 @@ msgid "Delivery on…"
 msgstr "Bezorging op…"
 
 msgid "See you soon!"
-msgstr "Tot snel!"
+msgstr "Tot snel, we zien je graag!"
 
 msgid "Your delivery is coming"
 msgstr "Je bezorging komt eraan"
@@ -1915,7 +1915,7 @@ msgid "If anything has changed, just reply to this email."
 msgstr "Is er iets veranderd, beantwoord dan gewoon deze e-mail."
 
 msgid "Delivery reminder sent to the customer."
-msgstr "Bezorgherinnering naar de klant gestuurd."
+msgstr "Bezorgherinnering naar de klant verzonden."
 
 msgid "Plan for %1$s — %2$d orders"
 msgstr "Planning voor %1$s — %2$d bestellingen"
@@ -1936,16 +1936,16 @@ msgid "Paste iCal links of calendars where you note orders taken by phone, Insta
 msgstr "Plak iCal-links van agenda's waarin je telefonische, Instagram- enz. bestellingen noteert. Eén per regel."
 
 msgid "Google Calendar: calendar settings → Integrate calendar → Secret address in iCal format."
-msgstr "Google Agenda: agenda-instellingen → Agenda integreren → Geheim adres in iCal-indeling."
+msgstr "Google Agenda: agenda-instellingen → Agenda integreren → Geheim adres in iCal-format."
 
 msgid "Tip: you can also add entries directly in the plugin calendar (\"+ Add entry\")."
-msgstr "Tip: je kunt items ook direct in de pluginkalender toevoegen („+ Item toevoegen”)."
+msgstr "Tip: je kunt vermeldingen ook direct in de pluginkalender toevoegen („+ Vermelding toevoegen”)."
 
 msgid "Each event counts as one order toward the daily limit"
-msgstr "Elke afspraak telt als één bestelling voor de daglimiet"
+msgstr "Elk event telt als één bestelling voor de dagbeperking"
 
 msgid "Any event blocks the whole day"
-msgstr "Elke afspraak blokkeert de hele dag"
+msgstr "Elk event blokkeert de hele dag"
 
 msgid "Last sync: %1$s — %2$d of %3$d calendars OK."
 msgstr "Laatste synchronisatie: %1$s — %2$d van %3$d kalenders OK."
@@ -1954,13 +1954,13 @@ msgid "Sync now"
 msgstr "Nu synchroniseren"
 
 msgid "The website checks your calendar every 30 minutes. Repeating events: only the first occurrence is used."
-msgstr "De website controleert je kalender elke 30 minuten. Herhalende afspraken: alleen de eerste keer wordt gebruikt."
+msgstr "De website controleert je kalender elke 30 minuten. Herhalende events: alleen de eerste keer wordt gebruikt."
 
 msgid "This order can no longer be rescheduled online."
 msgstr "Deze bestelling kan niet meer online verzet worden."
 
 msgid "It's too close to the delivery date to change it online — please contact us."
-msgstr "Het is te kort voor de bezorgdatum om die online te wijzigen — neem contact met ons op."
+msgstr "Het is te dicht bij de bezorgdatum om die online te wijzigen — neem contact met ons op."
 
 msgid "The date of this order has already been changed — please contact us for further changes."
 msgstr "De datum van deze bestelling is al gewijzigd — neem contact met ons op voor verdere wijzigingen."
@@ -1993,7 +1993,7 @@ msgid "Customers can change the date of their order"
 msgstr "Klanten kunnen de datum van hun bestelling wijzigen"
 
 msgid "Email me when a customer changes a date"
-msgstr "Mail mij als een klant een datum wijzigt"
+msgstr "E-mail mij als een klant een datum wijzigt"
 
 msgid "Allowed until"
 msgstr "Toegestaan tot"
@@ -2023,16 +2023,16 @@ msgid "days before, at"
 msgstr "dagen van tevoren, om"
 
 msgid "Daily plan for you"
-msgstr "Dagplanning voor jou"
+msgstr "Dagplanning voor je"
 
 msgid "Email the list of today's deliveries and pickups at"
-msgstr "De lijst met bezorgingen en afhalingen van vandaag mailen om"
+msgstr "De lijst met bezorgingen en afhalingen van vandaag e-mailen om"
 
 msgid "Several addresses separated by commas (e.g. you and your driver). Empty = site admin email."
-msgstr "Meerdere adressen gescheiden door komma's (bijv. jij en je bezorger). Leeg = e-mail van de sitebeheerder."
+msgstr "Meerdere adressen gescheiden door komma's (bijv. je eigen adres en dat van je bezorger). Leeg = e-mail van de sitebeheerder."
 
 msgid "Emails are sent by WordPress cron, which runs when someone visits the site. On low-traffic sites they may arrive a little later."
-msgstr "E-mails worden verstuurd door de WordPress-cron, die draait als iemand de site bezoekt. Op rustige sites kunnen ze iets later aankomen."
+msgstr "E-mails worden verzonden door de WordPress-cron, die wordt uitgevoerd als iemand de site bezoekt. Op rustige sites kunnen ze iets later aankomen."
 
 msgid "Available dates"
 msgstr "Beschikbare data"
@@ -2062,7 +2062,7 @@ msgid "Checkout page and style"
 msgstr "Afrekenpagina en afrekenontwerp"
 
 msgid "The whole checkout in the look of the delivery box; a ready checkout page with one click."
-msgstr "Het hele afrekenen in de stijl van het bezorgblok; een kant-en-klare afrekenpagina met één klik."
+msgstr "Het hele afrekenen in de stijl van het bezorgvak; een kant-en-klare afrekenpagina met één klik."
 
 msgid "Checkout design"
 msgstr "Afrekenontwerp"
@@ -2080,7 +2080,7 @@ msgid "The previous checkout page is back."
 msgstr "De vorige afrekenpagina is terug."
 
 msgid "Make the whole checkout look as neat as the delivery box: fields, order summary, payment and the order button. Payment methods, coupons and taxes stay WooCommerce's own, so every payment plugin keeps working."
-msgstr "Het hele afrekenen net zo netjes als het bezorgblok: velden, besteloverzicht, betaling en bestelknop. Betaalmethoden, kortingsbonnen en belasting blijven van WooCommerce, dus elke betaalplugin blijft werken."
+msgstr "Het hele afrekenen net zo netjes als het bezorgvak: velden, bestellingsoverzicht, betaling en bestelknop. Betaalmethoden, waardebonnen en belasting blijven van WooCommerce, dus elke betaalplugin blijft werken."
 
 msgid "Style the whole checkout"
 msgstr "Het hele afrekenen opmaken"
@@ -2089,7 +2089,7 @@ msgid "Works with the WooCommerce checkout (classic and block) and with checkout
 msgstr "Werkt met het WooCommerce-afrekenen (klassiek en blok) en met afrekenbouwers zoals FunnelKit, CartFlows, Fluid Checkout en Elementor. Uit = het afrekenen ziet eruit zoals je thema of bouwer het tekent."
 
 msgid "Empty = the same as the delivery box (Appearance tab)."
-msgstr "Leeg = zoals in het bezorgblok (tabblad Uiterlijk)."
+msgstr "Leeg = zoals in het bezorgvak (tabblad Weergave)."
 
 msgid "Order button"
 msgstr "Bestelknop"
@@ -2107,13 +2107,13 @@ msgid "Field background"
 msgstr "Achtergrond van velden"
 
 msgid "Background of the order summary and payment"
-msgstr "Achtergrond van besteloverzicht en betaling"
+msgstr "Achtergrond van bestellingsoverzicht en betaling"
 
 msgid "Rounded corners of fields (px)"
 msgstr "Afgeronde hoeken van velden (px)"
 
 msgid "as in the delivery box"
-msgstr "zoals in het bezorgblok"
+msgstr "zoals in het bezorgvak"
 
 msgid "Rounded corners of boxes (px)"
 msgstr "Afgeronde hoeken van vakken (px)"
@@ -2158,19 +2158,19 @@ msgid "Create the checkout page"
 msgstr "Afrekenpagina maken"
 
 msgid "A page with the WooCommerce checkout and the delivery box in the right place. If FunnelKit or CartFlows replaces your checkout, they keep showing their own page — the design above still applies to it."
-msgstr "Een pagina met het WooCommerce-afrekenen en het bezorgblok op de juiste plek. Als FunnelKit of CartFlows je afrekenen vervangt, tonen zij hun eigen pagina — het ontwerp hierboven geldt er toch voor."
+msgstr "Een pagina met het WooCommerce-afrekenen en het bezorgvak op de juiste plek. Als FunnelKit of CartFlows je afrekenen vervangt, tonen zij hun eigen pagina — het ontwerp hierboven geldt er toch voor."
 
 msgid "Layout of this page"
-msgstr "Indeling van deze pagina"
+msgstr "Lay-out van deze pagina"
 
 msgid "Two columns on computers: the form on the left, the order summary and payment on the right"
-msgstr "Twee kolommen op computers: het formulier links, overzicht en betaling rechts"
+msgstr "Twee kolommen op computers: het formulier links, bestellingsoverzicht en betaling rechts"
 
 msgid "One column everywhere"
 msgstr "Overal één kolom"
 
 msgid "The order summary stays in view while scrolling (two columns)"
-msgstr "Het besteloverzicht blijft in beeld tijdens het scrollen (twee kolommen)"
+msgstr "Het bestellingsoverzicht blijft in beeld tijdens het scrollen (twee kolommen)"
 
 msgid "On phones it is always one column."
 msgstr "Op telefoons altijd één kolom."
@@ -2179,7 +2179,7 @@ msgid "My Account"
 msgstr "Mijn account"
 
 msgid "The next delivery on the dashboard, delivery dates in the orders, and optionally the whole My Account in your design."
-msgstr "De volgende bezorging op het dashboard, bezorgdata bij de bestellingen en optioneel heel Mijn account in jouw ontwerp."
+msgstr "De volgende bezorging op het dashboard, bezorgdata bij de bestellingen en optioneel heel Mijn account in je eigen ontwerp."
 
 msgid "Log in"
 msgstr "Inloggen"
@@ -2215,10 +2215,10 @@ msgid "E-mail address"
 msgstr "E-mailadres"
 
 msgid "Send me a login link"
-msgstr "Stuur me een inloglink"
+msgstr "Stuur me een login-link"
 
 msgid "Your login link — %s"
-msgstr "Je inloglink — %s"
+msgstr "Je login-link — %s"
 
 msgid "Click the button to log in. The link works once, for 15 minutes."
 msgstr "Klik op de knop om in te loggen. De link werkt één keer, 15 minuten lang."
@@ -2227,13 +2227,13 @@ msgid "If you didn't ask for it, just ignore this e-mail."
 msgstr "Heb je dit niet gevraagd? Negeer deze e-mail dan gewoon."
 
 msgid "If an account with this e-mail exists, we have sent a login link to it."
-msgstr "Als er een account met dit e-mailadres bestaat, hebben we er een inloglink naartoe gestuurd."
+msgstr "Als er een account met dit e-mailadres bestaat, hebben we er een login-link naartoe verzonden."
 
 msgid "This login link has expired or was already used. Ask for a new one."
-msgstr "Deze inloglink is verlopen of al gebruikt. Vraag een nieuwe aan."
+msgstr "Deze login-link is verlopen of al gebruikt. Vraag een nieuwe aan."
 
 msgid "My Account in the same design as the delivery box and the checkout (colours and corners from the Appearance and Checkout design tabs). The next delivery, the delivery column and the \"Change the date\" buttons are always shown."
-msgstr "Mijn account in hetzelfde ontwerp als het bezorgblok en het afrekenen (kleuren en hoeken uit de tabbladen Uiterlijk en Afrekenontwerp). De volgende bezorging, de bezorgkolom en de knoppen „Datum wijzigen” worden altijd getoond."
+msgstr "Mijn account in hetzelfde ontwerp als het bezorgvak en het afrekenen (kleuren en hoeken uit de tabs Weergave en Afrekenontwerp). De volgende bezorging, de bezorgkolom en de knoppen „Datum wijzigen” worden altijd getoond."
 
 msgid "Design"
 msgstr "Ontwerp"
@@ -2242,22 +2242,22 @@ msgid "Style My Account"
 msgstr "Mijn account opmaken"
 
 msgid "Login and registration as tabs on a card, a menu with icons, orders as cards, product photos on the order page, neat forms."
-msgstr "Inloggen en registreren als tabbladen op een kaart, menu met iconen, bestellingen als kaarten, productfoto's op de bestelpagina, nette formulieren."
+msgstr "Login en registratie als tabs op een kaart, menu met iconen, bestellingen als kaarten, productfoto's op de bestellingspagina, nette formulieren."
 
 msgid "Menu on phones"
 msgstr "Menu op telefoons"
 
 msgid "Tabs at the top (scroll sideways)"
-msgstr "Tabbladen bovenaan (zijwaarts scrollen)"
+msgstr "Tabs bovenaan (zijwaarts scrollen)"
 
 msgid "Bar at the bottom of the screen"
 msgstr "Balk onderaan het scherm"
 
 msgid "Login by e-mail link"
-msgstr "Inloggen via e-maillink"
+msgstr "Login via e-maillink"
 
 msgid "Customers can log in with a link sent to their e-mail, without a password"
-msgstr "Klanten kunnen inloggen met een link die naar hun e-mail wordt gestuurd, zonder wachtwoord"
+msgstr "Klanten kunnen inloggen met een link die naar hun e-mail wordt verzonden, zonder wachtwoord"
 
 msgid "The link works once, for 15 minutes. Not for shop staff (they log in with a password). At most 5 requests per hour from one visitor."
 msgstr "De link werkt één keer, 15 minuten lang. Niet voor winkelmedewerkers (die loggen in met een wachtwoord). Hooguit 5 aanvragen per uur per bezoeker."
@@ -2275,7 +2275,7 @@ msgid "Standard name"
 msgstr "Standaardnaam"
 
 msgid "Your name"
-msgstr "Jouw naam"
+msgstr "Je naam"
 
 msgid "hours before the delivery starts"
 msgstr "uur voor het begin van de bezorging"
@@ -2284,7 +2284,7 @@ msgid "24 = until the same time the day before: a delivery tomorrow at 10:00 can
 msgstr "24 = tot hetzelfde tijdstip de dag ervoor: een bezorging morgen om 10:00 kan tot vandaag 10:00 worden gewijzigd."
 
 msgid "The customer can pick only free dates and times — the same limits as at checkout."
-msgstr "De klant kan alleen vrije data en tijden kiezen — dezelfde limieten als bij het afrekenen."
+msgstr "De klant kan alleen vrije data en tijden kiezen — dezelfde beperkingen als bij het afrekenen."
 
 msgid "Product photos"
 msgstr "Productfoto's"
@@ -2305,10 +2305,10 @@ msgid "Customers see it on the pickup button and in their e-mail."
 msgstr "Klanten zien het op de afhaalknop en in hun e-mail."
 
 msgid "Days off, step, limits and texts of pickup: Settings → Pickup."
-msgstr "Vrije dagen, stap, limieten en teksten van afhalen: Instellingen → Afhalen."
+msgstr "Vrije dagen, stap, beperkingen en teksten van afhalen: Instellingen → Afhalen."
 
 msgid "Inside your zone (e.g. your city) the delivery costs the table price. Outside, the road distance is added: km × price per km. Too far away, customers see \"please contact us\"."
-msgstr "Binnen je zone (bijv. je stad) kost bezorgen de tabelprijs. Daarbuiten komt de afstand over de weg erbij: km × prijs per km. Te ver weg zien klanten „neem contact op”."
+msgstr "Binnen je zone (bijv. je stad) kost bezorgen de tabelprijs. Daarbuiten wordt de afstand over de weg toegevoegd: km × prijs per km. Te ver weg zien klanten „neem contact op”."
 
 msgid "Saved zones: %s"
 msgstr "Opgeslagen zones: %s"
@@ -2332,7 +2332,7 @@ msgid "Style the whole checkout in the same design (fields, summary, payment, or
 msgstr "Het hele afrekenen in hetzelfde ontwerp opmaken (velden, overzicht, betaling, bestelknop)"
 
 msgid "Style My Account in the same design (login, orders as cards, menu with icons)"
-msgstr "Mijn account in hetzelfde ontwerp opmaken (inloggen, bestellingen als kaarten, menu met iconen)"
+msgstr "Mijn account in hetzelfde ontwerp opmaken (login, bestellingen als kaarten, menu met iconen)"
 
 msgid "Pickup address is filled in"
 msgstr "Afhaaladres is ingevuld"
@@ -2425,7 +2425,7 @@ msgid "Special dates"
 msgstr "Speciale datums"
 
 msgid "Busy days like Valentine's Day or Mother's Day: an extra delivery price and your own limit of deliveries for that day. Customers see the day marked in the calendar and the price with the extra."
-msgstr "Drukke dagen zoals Valentijnsdag of Moederdag: een toeslag op de bezorging en uw eigen limiet aan bezorgingen voor die dag. Klanten zien de dag gemarkeerd in de kalender en de prijs met toeslag."
+msgstr "Drukke dagen zoals Valentijnsdag of Moederdag: een toeslag op de bezorging en je eigen beperking van het aantal bezorgingen voor die dag. Klanten zien de dag gemarkeerd in de kalender en de prijs met toeslag."
 
 msgid "Every year"
 msgstr "Elk jaar"
@@ -2452,13 +2452,13 @@ msgid "as usual"
 msgstr "zoals gewoonlijk"
 
 msgid "To remove a date, clear its date field and save. Three empty rows are added after each save. Empty \"deliveries that day\" = the usual daily limit. To close a day completely, block it in the calendar."
-msgstr "Om een datum te verwijderen, maakt u het datumveld leeg en slaat u op. Na elke keer opslaan komen er drie lege rijen bij. Leeg \"Bezorgingen die dag\" = de gewone daglimiet. Om een dag helemaal te sluiten, blokkeert u hem in de kalender."
+msgstr "Om een datum te verwijderen, maak je het datumveld leeg en sla je op. Na elke keer opslaan worden er drie lege rijen toegevoegd. Leeg \"Bezorgingen die dag\" = de gewone dagbeperking. Om een dag helemaal te sluiten, blokkeer je hem in de kalender."
 
 msgid "Pickup time, own opening hours, limits, days off and texts."
-msgstr "Afhaaltijd, eigen openingstijden, limieten, vrije dagen en teksten."
+msgstr "Afhaaltijd, eigen openingstijden, beperkingen, vrije dagen en teksten."
 
 msgid "An extra delivery price and an own daily limit on days like Valentine's Day."
-msgstr "Een toeslag op de bezorging en een eigen daglimiet op dagen zoals Valentijnsdag."
+msgstr "Een toeslag op de bezorging en een eigen dagbeperking op dagen zoals Valentijnsdag."
 
 msgid "Express delivery"
 msgstr "Expresbezorging"
@@ -2470,13 +2470,13 @@ msgid "Google Calendar (live)"
 msgstr "Google Agenda (live)"
 
 msgid "Orders appear in your Google Calendar within a minute and follow their changes."
-msgstr "Bestellingen verschijnen binnen een minuut in uw Google Agenda en volgen hun wijzigingen."
+msgstr "Bestellingen verschijnen binnen een minuut in je Google Agenda en volgen hun wijzigingen."
 
 msgid "After the order"
 msgstr "Na de bestelling"
 
 msgid "Orders marked as completed after delivery, \"your order is ready\" e-mail and a review request."
-msgstr "Bestellingen na bezorging als voltooid gemarkeerd, e-mail \"uw bestelling is klaar\" en een verzoek om een review."
+msgstr "Bestellingen na bezorging als afgerond gemarkeerd, e-mail \"je bestelling is klaar\" en een aanvraag om een beoordeling."
 
 msgid "As soon as possible"
 msgstr "Zo snel mogelijk"
@@ -2518,7 +2518,7 @@ msgid "Text under the name"
 msgstr "Tekst onder de naam"
 
 msgid "The order is saved as the window it covers (e.g. 14:15–17:15) and counts against the daily limit and that time window. {hours} = the number of hours."
-msgstr "De bestelling wordt opgeslagen als het tijdvak dat ze beslaat (bijv. 14:15–17:15) en telt mee voor de daglimiet en dat tijdvak. {hours} = het aantal uren."
+msgstr "De bestelling wordt opgeslagen als het tijdvak dat ze beslaat (bijv. 14:15–17:15) en telt mee voor de dagbeperking en dat tijdvak. {hours} = het aantal uren."
 
 msgid "Extra for urgent delivery"
 msgstr "Toeslag voor spoedbezorging"
@@ -2530,7 +2530,7 @@ msgid "Next day (%s)"
 msgstr "Volgende dag (%s)"
 
 msgid "Added to the delivery price for orders for today or tomorrow; the kinds of delivery show the price with it. 0 = none."
-msgstr "Opgeteld bij de bezorgprijs voor bestellingen voor vandaag of morgen; de soorten bezorging tonen de prijs ermee. 0 = geen."
+msgstr "Toegevoegd aan de bezorgprijs voor bestellingen voor vandaag of morgen; de soorten bezorging tonen de prijs ermee. 0 = geen."
 
 msgid "closed: %s"
 msgstr "gesloten: %s"
@@ -2575,19 +2575,19 @@ msgid "Coordinates"
 msgstr "Coördinaten"
 
 msgid "Points are branches (e.g. in different cities): the customer chooses the point first, then delivery or pickup. Each branch delivers within its own delivery hours and has its own limits."
-msgstr "De punten zijn vestigingen (bijv. in verschillende steden): de klant kiest eerst het punt, daarna bezorgen of afhalen. Elke vestiging bezorgt binnen haar eigen bezorgtijden en heeft eigen limieten."
+msgstr "De punten zijn vestigingen (bijv. in verschillende steden): de klant kiest eerst het punt, daarna bezorgen of afhalen. Elke vestiging bezorgt binnen haar eigen bezorgtijden en heeft eigen beperkingen."
 
 msgid "Leave empty for one pickup place (the address above). With two or more points the customer chooses one; each point has its own limits. Coordinates put the nearest point first: in Google Maps right-click the place and click the numbers to copy them. To remove a point, clear its name. Empty opening hours = the common pickup hours below; days off likewise unless the point has its own. One empty row is added after each save."
-msgstr "Leeg laten voor één afhaalplaats (het adres hierboven). Bij twee of meer punten kiest de klant er één; elk punt heeft eigen limieten. Met coördinaten staat het dichtstbijzijnde punt bovenaan: klik in Google Maps met de rechtermuisknop op de plek en klik op de cijfers om ze te kopiëren. Om een punt te verwijderen, maakt u de naam leeg. Lege openingstijden = de gemeenschappelijke afhaaltijden hieronder; vrije dagen ook, tenzij het punt eigen heeft. Na elke keer opslaan komt er een lege rij bij."
+msgstr "Leeg laten voor één afhaalplaats (het adres hierboven). Bij twee of meer punten kiest de klant er één; elk punt heeft eigen beperkingen. Met coördinaten staat het dichtstbijzijnde punt bovenaan: klik in Google Maps met de rechtermuisknop op de plek en klik op de cijfers om ze te kopiëren. Om een punt te verwijderen, maak je de naam leeg. Lege openingstijden = de gemeenschappelijke afhaaltijden hieronder; vrije dagen ook, tenzij het punt eigen heeft. Na elke keer opslaan wordt er een lege rij toegevoegd."
 
 msgid "Please note: changing the date does not change the price, and we do not refund the difference — e.g. when you move a night delivery to regular hours or a Sunday delivery to Monday."
-msgstr "Let op: het wijzigen van de datum verandert de prijs niet en we betalen het verschil niet terug — bijv. als u een nachtbezorging naar gewone uren of een zondagbezorging naar maandag verplaatst."
+msgstr "Let op: het wijzigen van de datum verandert de prijs niet en we betalen het verschil niet terug — bijv. als je een nachtbezorging naar gewone uren of een zondagbezorging naar maandag verplaatst."
 
 msgid "I have read this and agree"
 msgstr "Ik heb dit gelezen en ga akkoord"
 
 msgid "Please confirm that you have read the note about changing the date."
-msgstr "Bevestig dat u de opmerking over het wijzigen van de datum hebt gelezen."
+msgstr "Bevestig dat je de opmerking over het wijzigen van de datum hebt gelezen."
 
 msgid "Note when changing the date"
 msgstr "Opmerking bij het wijzigen van de datum"
@@ -2599,7 +2599,7 @@ msgid "The customer must tick \"I have read this and agree\" before saving the n
 msgstr "De klant moet \"Ik heb dit gelezen en ga akkoord\" aanvinken voordat de nieuwe datum wordt opgeslagen"
 
 msgid "E.g. about refunds, prices or deposits. Write it in your own words."
-msgstr "Bijv. over terugbetalingen, prijzen of aanbetalingen. Schrijf het in uw eigen woorden."
+msgstr "Bijv. over terugbetalingen, prijzen of aanbetalingen. Schrijf het in je eigen woorden."
 
 msgid "The service account key is missing."
 msgstr "De sleutel van het serviceaccount ontbreekt."
@@ -2617,16 +2617,16 @@ msgid "This is not a service account JSON key. Download the key again (Keys → 
 msgstr "Dit is geen JSON-sleutel van een serviceaccount. Download de sleutel opnieuw (Sleutels → Sleutel toevoegen → JSON)."
 
 msgid "Upcoming orders are being sent to Google Calendar in the background (about a minute)."
-msgstr "Komende bestellingen worden op de achtergrond naar Google Agenda gestuurd (ongeveer een minuut)."
+msgstr "Komende bestellingen worden op de achtergrond naar Google Agenda verzonden (ongeveer een minuut)."
 
 msgid "Is the calendar shared with the service account (\"Make changes to events\") and the Calendar ID right?"
-msgstr "Is de agenda gedeeld met het serviceaccount (\"Wijzigingen aanbrengen in afspraken\") en klopt de agenda-ID?"
+msgstr "Is de agenda gedeeld met het serviceaccount (\"Wijzigingen aanbrengen in events\") en klopt de agenda-ID?"
 
 msgid "Connected: Dayslot can write to this calendar."
-msgstr "Verbonden: Dayslot kan in deze agenda schrijven."
+msgstr "Gekoppeld: Dayslot kan in deze agenda schrijven."
 
 msgid "Every order with a delivery date appears in your Google Calendar within about a minute and follows its changes: a new date or time moves the event, a cancelled order removes it. (The link above works with Google too, but Google refreshes it only every few hours.)"
-msgstr "Elke bestelling met een bezorgdatum verschijnt binnen ongeveer een minuut in uw Google Agenda en volgt de wijzigingen: een nieuwe datum of tijd verplaatst de afspraak, een geannuleerde bestelling verwijdert hem. (De link hierboven werkt ook met Google, maar Google ververst hem maar om de paar uur.)"
+msgstr "Elke bestelling met een bezorgdatum verschijnt binnen ongeveer een minuut in je Google Agenda en volgt de wijzigingen: een nieuwe datum of tijd verplaatst het event, een geannuleerde bestelling verwijdert het. (De link hierboven werkt ook met Google, maar Google ververst hem maar om de paar uur.)"
 
 msgid "Last problem (%1$s): %2$s. Dayslot tries again every hour."
 msgstr "Laatste probleem (%1$s): %2$s. Dayslot probeert het elk uur opnieuw."
@@ -2644,7 +2644,7 @@ msgid "Remove the key"
 msgstr "Sleutel verwijderen"
 
 msgid "Paste the whole content of the JSON file. It is stored in your database only and never shown again."
-msgstr "Plak de volledige inhoud van het JSON-bestand. Die wordt alleen in uw database opgeslagen en nooit meer getoond."
+msgstr "Plak de volledige content van het JSON-bestand. Die wordt alleen in je database opgeslagen en nooit meer getoond."
 
 msgid "Calendar ID"
 msgstr "Agenda-ID"
@@ -2656,7 +2656,7 @@ msgid "Test the connection"
 msgstr "Verbinding testen"
 
 msgid "How to connect (about 10 minutes, once)"
-msgstr "Zo verbindt u (ongeveer 10 minuten, eenmalig)"
+msgstr "Zo koppel je (ongeveer 10 minuten, eenmalig)"
 
 msgid "Open console.cloud.google.com, create a project (any name) and in \"APIs & Services → Library\" switch on \"Google Calendar API\"."
 msgstr "Open console.cloud.google.com, maak een project aan (willekeurige naam) en zet bij \"API's en services → Bibliotheek\" de \"Google Calendar API\" aan."
@@ -2665,34 +2665,34 @@ msgid "In \"IAM & Admin → Service accounts\" create a service account (no role
 msgstr "Maak bij \"IAM en beheer → Serviceaccounts\" een serviceaccount aan (geen rollen nodig). Open het, \"Sleutels → Sleutel toevoegen → Nieuwe sleutel maken → JSON\": er wordt een bestand gedownload."
 
 msgid "Paste the content of that file above."
-msgstr "Plak de inhoud van dat bestand hierboven."
+msgstr "Plak de content van dat bestand hierboven."
 
 msgid "In Google Calendar open the calendar's \"Settings and sharing\", in \"Share with specific people\" add the service account e-mail (…@….iam.gserviceaccount.com) with \"Make changes to events\"."
-msgstr "Open in Google Agenda de \"Instellingen en delen\" van de agenda en voeg bij \"Delen met specifieke personen\" het e-mailadres van het serviceaccount (…@….iam.gserviceaccount.com) toe met \"Wijzigingen aanbrengen in afspraken\"."
+msgstr "Open in Google Agenda de \"Instellingen en delen\" van de agenda en voeg bij \"Delen met specifieke personen\" het e-mailadres van het serviceaccount (…@….iam.gserviceaccount.com) toe met \"Wijzigingen aanbrengen in events\"."
 
 msgid "Copy the \"Calendar ID\" from the same page (for your main calendar it is your Gmail address) into the field above, tick the boxes and save. Then click \"Test the connection\"."
-msgstr "Kopieer de \"Agenda-ID\" van dezelfde pagina (voor uw hoofdagenda is dat uw Gmail-adres) naar het veld hierboven, vink de vakjes aan en sla op. Klik daarna op \"Verbinding testen\"."
+msgstr "Kopieer de \"Agenda-ID\" van dezelfde pagina (voor je hoofdagenda is dat je Gmail-adres) naar het veld hierboven, vink de vakken aan en sla op. Klik daarna op \"Verbinding testen\"."
 
 msgid "Your order #{order} is ready"
-msgstr "Uw bestelling #{order} is klaar"
+msgstr "Je bestelling #{order} is klaar"
 
 msgid "Hi {name},\n\nyour order is ready. {when}\n\nSee you soon!"
-msgstr "Hallo {name},\n\nuw bestelling is klaar. {when}\n\nTot snel!"
+msgstr "Hallo {name},\n\nje bestelling is klaar. {when}\n\nTot snel, we zien je graag!"
 
 msgid "Hi {name},\n\nyour order is ready to pick up at {place}. {when}\n\nSee you soon!"
-msgstr "Hallo {name},\n\nuw bestelling ligt klaar om af te halen bij {place}. {when}\n\nTot snel!"
+msgstr "Hallo {name},\n\nje bestelling ligt klaar om af te halen bij {place}. {when}\n\nTot snel, we zien je graag!"
 
 msgid "How did we do?"
 msgstr "Hoe hebben we het gedaan?"
 
 msgid "Hi {name},\n\nthank you for your order #{order}. We hope everything was just right!\nWould you leave us a short review? It helps us a lot."
-msgstr "Hallo {name},\n\nbedankt voor uw bestelling #{order}. We hopen dat alles precies goed was!\nWilt u een korte review achterlaten? Dat helpt ons enorm."
+msgstr "Hallo {name},\n\nbedankt voor je bestelling #{order}. We hopen dat alles precies goed was!\nWil je ons een korte beoordeling geven? Dat helpt ons enorm."
 
 msgid "Leave a review"
-msgstr "Review schrijven"
+msgstr "Beoordeling schrijven"
 
 msgid "Delivery time is over: marked as completed by Dayslot."
-msgstr "Bezorgtijd voorbij: door Dayslot als voltooid gemarkeerd."
+msgstr "Bezorgtijd voorbij: door Dayslot als afgerond gemarkeerd."
 
 msgid "Pickup: %s."
 msgstr "Afhalen: %s."
@@ -2701,19 +2701,19 @@ msgid "Delivery: %s."
 msgstr "Bezorging: %s."
 
 msgid "\"Your order is ready\" e-mail sent to the customer."
-msgstr "E-mail \"Uw bestelling is klaar\" naar de klant gestuurd."
+msgstr "E-mail \"Je bestelling is klaar\" naar de klant verzonden."
 
 msgid "Review request sent to the customer."
-msgstr "Reviewverzoek naar de klant gestuurd."
+msgstr "Aanvraag om een beoordeling naar de klant verzonden."
 
 msgid "Send \"Your order is ready\" e-mail"
-msgstr "E-mail \"Uw bestelling is klaar\" sturen"
+msgstr "E-mail \"Je bestelling is klaar\" verzenden"
 
 msgid "\"Your order is ready\" e-mails sent: %d"
-msgstr "E-mails \"Uw bestelling is klaar\" verstuurd: %d"
+msgstr "E-mails \"Je bestelling is klaar\" verzonden: %d"
 
 msgid "The e-mail could not be sent."
-msgstr "De e-mail kon niet worden verstuurd."
+msgstr "De e-mail kon niet worden verzonden."
 
 msgid "Send \"order is ready\""
 msgstr "\"Bestelling klaar\" sturen"
@@ -2722,19 +2722,19 @@ msgid "Order status"
 msgstr "Bestelstatus"
 
 msgid "Mark orders \"Processing\" as \"Completed\" by themselves"
-msgstr "Bestellingen \"In behandeling\" vanzelf als \"Voltooid\" markeren"
+msgstr "Bestellingen \"In behandeling\" vanzelf als \"Afgerond\" markeren"
 
 msgid "after the end of the delivery or pickup time +"
 msgstr "na het einde van de bezorg- of afhaaltijd +"
 
 msgid "WooCommerce then sends the customer its usual \"order completed\" e-mail. Checked every hour."
-msgstr "WooCommerce stuurt de klant dan zijn gewone e-mail \"bestelling voltooid\". Elk uur gecontroleerd."
+msgstr "WooCommerce verzendt de klant dan zijn gewone e-mail \"bestelling afgerond\". Elk uur gecontroleerd."
 
 msgid "\"Your order is ready\" e-mail"
-msgstr "E-mail \"Uw bestelling is klaar\""
+msgstr "E-mail \"Je bestelling is klaar\""
 
 msgid "Sent when you click it: on the order (Order actions), for many orders at once on the orders list (Bulk actions), or on the order card in the delivery calendar."
-msgstr "Verstuurd wanneer u klikt: in de bestelling (Bestelacties), voor veel bestellingen tegelijk in de bestellijst (Bulkacties) of op de bestelkaart in de bezorgkalender."
+msgstr "Verzonden wanneer je erop klikt: in de bestelling (Bestellingsacties), voor veel bestellingen tegelijk in de bestellingenlijst (Bulkacties) of op de bestellingskaart in de bezorgkalender."
 
 msgid "Subject"
 msgstr "Onderwerp"
@@ -2746,31 +2746,31 @@ msgid "Text for pickup"
 msgstr "Tekst voor afhalen"
 
 msgid "Review request"
-msgstr "Reviewverzoek"
+msgstr "Aanvraag om een beoordeling"
 
 msgid "Ask for a review"
-msgstr "Om een review vragen"
+msgstr "Om een beoordeling vragen"
 
 msgid "days after the delivery (completed orders, after 10:00)"
-msgstr "dagen na de bezorging (voltooide bestellingen, na 10:00)"
+msgstr "dagen na de bezorging (afgeronde bestellingen, na 10:00)"
 
 msgid "Review link"
-msgstr "Reviewlink"
+msgstr "Link voor een beoordeling"
 
 msgid "E.g. your Google reviews link. Empty = the reviews of the first product in the order."
-msgstr "Bijv. uw Google-reviewlink. Leeg = de reviews van het eerste product in de bestelling."
+msgstr "Bijv. de link naar je Google-beoordelingen. Leeg = de beoordelingen van het eerste product in de bestelling."
 
 msgid "Button"
 msgstr "Knop"
 
 msgid "In the texts: {name} = first name, {order} = order number, {when} = date and time, {place} = pickup point, {shop} = shop name."
-msgstr "In de teksten: {name} = voornaam, {order} = bestelnummer, {when} = datum en tijd, {place} = afhaalpunt, {shop} = winkelnaam."
+msgstr "In de teksten: {name} = voornaam, {order} = bestellingsnummer, {when} = datum en tijd, {place} = afhaalpunt, {shop} = winkelnaam."
 
 msgid "pickup points: %d"
 msgstr "afhaalpunten: %d"
 
 msgid "Pickup is free. The customer chooses the day; you are open on the same days as for delivery."
-msgstr "Afhalen is gratis. De klant kiest de dag; u bent open op dezelfde dagen als voor bezorging."
+msgstr "Afhalen is gratis. De klant kiest de dag; je bent open op dezelfde dagen als voor bezorging."
 
 msgid "The customer chooses the pickup time, e.g. every 15 minutes."
 msgstr "De klant kiest de afhaaltijd, bijv. elk kwartier."
@@ -2779,7 +2779,7 @@ msgid "Own opening hours and days off for pickup."
 msgstr "Eigen openingstijden en vrije dagen voor afhalen."
 
 msgid "Limits: pickups per day and at the same time."
-msgstr "Limieten: afhalingen per dag en op hetzelfde moment."
+msgstr "Beperkingen: afhalingen per dag en op hetzelfde moment."
 
 msgid "Own texts on the pickup button and in the steps."
 msgstr "Eigen teksten op de afhaalknop en in de stappen."
@@ -2797,7 +2797,7 @@ msgid "Below (%s)"
 msgstr "Onder (%s)"
 
 msgid "add to delivery (%s)"
-msgstr "bij bezorging optellen (%s)"
+msgstr "aan bezorging toevoegen (%s)"
 
 msgid "An extra delivery charge for orders with products worth less than this. 0 = off."
 msgstr "Een bezorgtoeslag voor bestellingen met producten onder dit bedrag. 0 = uit."
@@ -2812,13 +2812,13 @@ msgid "Hide them"
 msgstr "Verbergen"
 
 msgid "Hide them and show a message with the booked times"
-msgstr "Verbergen en een melding met de bezette tijden tonen"
+msgstr "Verbergen en een bericht met de bezette tijden tonen"
 
 msgid "Message about booked times"
-msgstr "Melding over bezette tijden"
+msgstr "Bericht over bezette tijden"
 
 msgid "An exact time inside a full time window counts as booked too (e.g. two orders for 10–12 with a limit of 2 close 10:00–11:45). {times} = the booked times. Add your phone number, e.g. \"Call us: 600 100 200\"."
-msgstr "Een exacte tijd binnen een vol tijdvak telt ook als bezet (bijv. twee bestellingen voor 10–12 met limiet 2 sluiten 10:00–11:45). {times} = de bezette tijden. Voeg uw telefoonnummer toe, bijv. \"Bel ons: 600 100 200\"."
+msgstr "Een exacte tijd binnen een vol tijdvak telt ook als bezet (bijv. twee bestellingen voor 10–12 met beperking 2 sluiten 10:00–11:45). {times} = de bezette tijden. Voeg je telefoonnummer toe, bijv. \"Bel ons: 600 100 200\"."
 
 msgid "Date outside the checkout"
 msgstr "Datum buiten de kassa"
@@ -2839,7 +2839,7 @@ msgid "Text when a date is chosen"
 msgstr "Tekst wanneer een datum is gekozen"
 
 msgid "{date} = the date. Preparation days of the products are taken into account. You can also put the first free date anywhere with the shortcode"
-msgstr "{date} = de datum. Voorbereidingsdagen van de producten worden meegeteld. U kunt de eerste vrije datum ook overal plaatsen met de shortcode"
+msgstr "{date} = de datum. Voorbereidingsdagen van de producten worden meegeteld. Je kunt de eerste vrije datum ook overal plaatsen met de shortcode"
 
 msgid "The product page line costs one small database query; leave it off if speed matters most."
 msgstr "De regel op de productpagina kost één kleine databasequery; laat hem uit als snelheid het belangrijkst is."
@@ -2848,10 +2848,10 @@ msgid "Match my checkout"
 msgstr "Aanpassen aan mijn kassa"
 
 msgid "Take the colours, corners and font from my checkout's own fields and order button"
-msgstr "Kleuren, hoeken en lettertype overnemen van de velden en de bestelknop van mijn kassa"
+msgstr "Kleuren, hoeken en lettertype overnemen van de velden en de bestellingsknop van mijn kassa"
 
 msgid "For FunnelKit, CartFlows, Elementor and other checkout designs: the picker looks like the rest of the form. Colours and corners you set below stay as you set them. The preview here can't show it — check your checkout page."
-msgstr "Voor FunnelKit, CartFlows, Elementor en andere kassa-ontwerpen: de kiezer ziet eruit als de rest van het formulier. Kleuren en hoeken die u hieronder instelt, blijven zoals ingesteld. Het voorbeeld hier kan dit niet tonen — bekijk uw kassapagina."
+msgstr "Voor FunnelKit, CartFlows, Elementor en andere kassa-ontwerpen: de kiezer ziet eruit als de rest van het formulier. Kleuren en hoeken die je hieronder instelt, blijven zoals je ze instelt. Het voorbeeld hier kan dit niet tonen — bekijk je kassapagina."
 
 msgid "Dates"
 msgstr "Datums"
@@ -2881,7 +2881,7 @@ msgid "Delivery possible from {date}"
 msgstr "Bezorging mogelijk vanaf {date}"
 
 msgid "Your delivery: {date}"
-msgstr "Uw bezorging: {date}"
+msgstr "Je bezorging: {date}"
 
 msgid "today"
 msgstr "vandaag"
@@ -2899,34 +2899,34 @@ msgid "No card needed for the trial. When a license ends, Pro keeps working; onl
 msgstr "Voor de proefperiode is geen kaart nodig. Als een licentie afloopt, blijft Pro werken; alleen de updates stoppen."
 
 msgid "Days like Valentine's Day or Mother's Day: an extra delivery price and your own limit of deliveries."
-msgstr "Dagen zoals Valentijnsdag of Moederdag: een toeslag op de bezorging en uw eigen limiet aan bezorgingen."
+msgstr "Dagen zoals Valentijnsdag of Moederdag: een toeslag op de bezorging en je eigen beperking van het aantal bezorgingen."
 
 msgid "Marked in the checkout calendar and in your calendar; can repeat every year."
-msgstr "Gemarkeerd in de kassakalender en in uw kalender; kan elk jaar terugkomen."
+msgstr "Gemarkeerd in de kassakalender en in je kalender; kan elk jaar terugkomen."
 
 msgid "Orders marked as completed by themselves after the delivery time."
-msgstr "Bestellingen worden na de bezorgtijd vanzelf als voltooid gemarkeerd."
+msgstr "Bestellingen worden na de bezorgtijd vanzelf als afgerond gemarkeerd."
 
 msgid "\"Your order is ready\" e-mail with one click, and a review request a day after delivery."
-msgstr "E-mail \"Uw bestelling is klaar\" met één klik en een reviewverzoek een dag na de bezorging."
+msgstr "E-mail \"Je bestelling is klaar\" met één klik en een aanvraag om een beoordeling een dag na de bezorging."
 
 msgid "\"As soon as possible\" delivery today, within the hours you choose and at its own price."
-msgstr "Bezorging \"Zo snel mogelijk\" vandaag, binnen de uren die u kiest en voor een eigen prijs."
+msgstr "Bezorging \"Zo snel mogelijk\" vandaag, binnen de uren die je kiest en voor een eigen prijs."
 
 msgid "Extra prices for same-day and next-day delivery."
 msgstr "Toeslagen voor bezorging dezelfde en de volgende dag."
 
 msgid "Delivery zones for any city: city border from the map, your own drawn zone or a radius around the shop."
-msgstr "Bezorgzones voor elke stad: stadsgrens van de kaart, uw eigen getekende zone of een straal rond de winkel."
+msgstr "Bezorgzones voor elke stad: stadsgrens van de kaart, je eigen getekende zone of een straal rond de winkel."
 
 msgid "Outside the zone the road distance is added: km × your price per km. Too far → \"please contact us\"."
-msgstr "Buiten de zone komt de wegafstand erbij: km × uw prijs per km. Te ver → \"neem contact met ons op\"."
+msgstr "Buiten de zone wordt de wegafstand toegevoegd: km × je prijs per km. Te ver → \"neem contact met ons op\"."
 
 msgid "Delivery cost calculator for phone orders, with the route on a map."
 msgstr "Bezorgkostencalculator voor telefonische bestellingen, met de route op een kaart."
 
 msgid "Order cut-off times (e.g. same-day delivery only until 12:00)."
-msgstr "Besteltijden (bijv. bezorging op dezelfde dag alleen tot 12:00)."
+msgstr "Bestellingstijden (bijv. bezorging op dezelfde dag alleen tot 12:00)."
 
 msgid "Extra preparation days for chosen product categories."
 msgstr "Extra voorbereidingsdagen voor gekozen productcategorieën."
@@ -2935,28 +2935,28 @@ msgid "Your own checkout fields: text, list, checkbox, phone, time, photo upload
 msgstr "Eigen kassavelden: tekst, lijst, selectievakje, telefoon, tijd, foto uploaden."
 
 msgid "Required or optional, shown for delivery or pickup, for chosen categories, with an extra price."
-msgstr "Verplicht of optioneel, getoond bij bezorgen of afhalen, voor gekozen categorieën, met een toeslag."
+msgstr "Vereist of optioneel, getoond bij bezorgen of afhalen, voor gekozen categorieën, met een toeslag."
 
 msgid "The whole checkout in the same design as the delivery box: fields, summary, payment and the order button."
-msgstr "De hele kassa in hetzelfde ontwerp als het bezorgvak: velden, overzicht, betaling en de bestelknop."
+msgstr "De hele kassa in hetzelfde ontwerp als het bezorgvak: velden, overzicht, betaling en de bestellingsknop."
 
 msgid "A ready one-click checkout page."
 msgstr "Een kant-en-klare kassapagina met één klik."
 
 msgid "Customers change the delivery date themselves in My Account (once, until the time you set)."
-msgstr "Klanten wijzigen zelf de bezorgdatum in Mijn account (één keer, tot de tijd die u instelt)."
+msgstr "Klanten wijzigen zelf de bezorgdatum in Mijn account (één keer, tot de tijd die je instelt)."
 
 msgid "Reminder e-mails before the delivery and a daily plan for you."
-msgstr "Herinneringsmails vóór de bezorging en een dagplanning voor u."
+msgstr "Herinnerings-e-mails vóór de bezorging en een dagplanning voor je."
 
 msgid "My Account in the same design: next delivery at the top, orders as cards, \"Order again\", login by e-mail link."
-msgstr "Mijn account in hetzelfde ontwerp: volgende bezorging bovenaan, bestellingen als kaarten, \"Opnieuw bestellen\", inloggen via e-maillink."
+msgstr "Mijn account in hetzelfde ontwerp: volgende bezorging bovenaan, bestellingen als kaarten, \"Opnieuw bestellen\", login via e-maillink."
 
 msgid "Show free days on product pages or any page with a shortcode."
 msgstr "Vrije dagen tonen op productpagina's of elke pagina met een shortcode."
 
 msgid "Already booked: {times}. Want delivery at that time? Please contact us."
-msgstr "Al bezet: {times}. Wilt u op dat moment bezorging? Neem contact met ons op."
+msgstr "Al bezet: {times}. Wil je op dat moment bezorging? Neem contact met ons op."
 
 msgid "Pickup: %s"
 msgstr "Afhalen: %s"
@@ -2980,16 +2980,16 @@ msgid "All products"
 msgstr "Alle producten"
 
 msgid "Login link (My Account)"
-msgstr "Inloglink (Mijn account)"
+msgstr "Login-link (Mijn account)"
 
 msgid "Your login link — {shop}"
-msgstr "Uw inloglink — {shop}"
+msgstr "Je login-link — {shop}"
 
 msgid "Click the button to log in. The link works once, for 15 minutes.\n\n{button}\n\nIf you didn't ask for it, just ignore this e-mail."
-msgstr "Klik op de knop om in te loggen. De link werkt één keer, 15 minuten lang.\n\n{button}\n\nHeeft u er niet om gevraagd, negeer deze e-mail dan gewoon."
+msgstr "Klik op de knop om in te loggen. De link werkt één keer, 15 minuten lang.\n\n{button}\n\nHeb je er niet om gevraagd, negeer deze e-mail dan gewoon."
 
 msgid "{button} = the login button (required)."
-msgstr "{button} = de inlogknop (verplicht)."
+msgstr "{button} = de login-knop (vereist)."
 
 msgid "Reminder before the delivery"
 msgstr "Herinnering vóór de bezorging"
@@ -2998,13 +2998,13 @@ msgid "[{shop}] Reminder about order #{order}"
 msgstr "[{shop}] Herinnering aan bestelling #{order}"
 
 msgid "Hi {name},\n\na quick reminder about the delivery of your order:\n\n{details}\n\nIf anything has changed, just reply to this email."
-msgstr "Hallo {name},\n\neen korte herinnering aan de bezorging van uw bestelling:\n\n{details}\n\nIs er iets veranderd, beantwoord deze e-mail dan gewoon."
+msgstr "Hallo {name},\n\neen korte herinnering aan de bezorging van je bestelling:\n\n{details}\n\nIs er iets veranderd, beantwoord deze e-mail dan gewoon."
 
 msgid "Reminder before the pickup"
 msgstr "Herinnering vóór het afhalen"
 
 msgid "Hi {name},\n\na quick reminder about picking up your order:\n\n{details}\n\nIf anything has changed, just reply to this email."
-msgstr "Hallo {name},\n\neen korte herinnering aan het afhalen van uw bestelling:\n\n{details}\n\nIs er iets veranderd, beantwoord deze e-mail dan gewoon."
+msgstr "Hallo {name},\n\neen korte herinnering aan het afhalen van je bestelling:\n\n{details}\n\nIs er iets veranderd, beantwoord deze e-mail dan gewoon."
 
 msgid "A customer changed the date"
 msgstr "Een klant heeft de datum gewijzigd"
@@ -3022,49 +3022,49 @@ msgid "{before} = the old date, {after} = the new date, {button} = button to ope
 msgstr "{before} = de oude datum, {after} = de nieuwe datum, {button} = knop om de bestelling te openen."
 
 msgid "\"Your order is ready\" (delivery)"
-msgstr "\"Uw bestelling is klaar\" (bezorging)"
+msgstr "\"Je bestelling is klaar\" (bezorging)"
 
 msgid "\"Your order is ready\" (pickup)"
-msgstr "\"Uw bestelling is klaar\" (afhalen)"
+msgstr "\"Je bestelling is klaar\" (afhalen)"
 
 msgid "Hi {name},\n\nthank you for your order #{order}. We hope everything was just right!\nWould you leave us a short review? It helps us a lot.\n\n{button}"
-msgstr "Hallo {name},\n\nbedankt voor uw bestelling #{order}. We hopen dat alles precies goed was!\nWilt u een korte review achterlaten? Dat helpt ons enorm.\n\n{button}"
+msgstr "Hallo {name},\n\nbedankt voor je bestelling #{order}. We hopen dat alles precies goed was!\nWil je ons een korte beoordeling geven? Dat helpt ons enorm.\n\n{button}"
 
 msgid "{button} = the review button (its text and link are on the \"After the order\" tab)."
-msgstr "{button} = de reviewknop (tekst en link staan op het tabblad \"Na de bestelling\")."
+msgstr "{button} = de knop voor een beoordeling (tekst en link staan op het tabblad \"Na de bestelling\")."
 
 msgid "Subject and text: Settings → E-mails"
 msgstr "Onderwerp en tekst: Instellingen → E-mails"
 
 msgid "New delivery date (when you change it)"
-msgstr "Nieuwe bezorgdatum (als u hem wijzigt)"
+msgstr "Nieuwe bezorgdatum (als je hem wijzigt)"
 
 msgid "[{shop}] New delivery date for order #{order}"
 msgstr "[{shop}] Nieuwe bezorgdatum voor bestelling #{order}"
 
 msgid "Hi {name},\n\nthe delivery date for your order #{order} has been changed:\n\n{details}\n\nIf this doesn't suit you, just reply to this email."
-msgstr "Hallo {name},\n\nde bezorgdatum van uw bestelling #{order} is gewijzigd:\n\n{details}\n\nKomt dit niet uit, beantwoord deze e-mail dan gewoon."
+msgstr "Hallo {name},\n\nde bezorgdatum van je bestelling #{order} is gewijzigd:\n\n{details}\n\nKomt dit je niet uit, beantwoord deze e-mail dan gewoon."
 
 msgid "E-mails"
 msgstr "E-mails"
 
 msgid "Change the subject, heading and text of every e-mail Dayslot sends. Empty lines make paragraphs. To go back to the original, clear the field and save."
-msgstr "Wijzig onderwerp, kop en tekst van elke e-mail die Dayslot verstuurt. Lege regels maken alinea's. Om terug te gaan naar het origineel, maakt u het veld leeg en slaat u op."
+msgstr "Wijzig onderwerp, koptekst en tekst van elke e-mail die Dayslot verzendt. Lege regels maken alinea's. Om terug te gaan naar het origineel, maak je het veld leeg en sla je op."
 
 msgid "{name} = first name, {order} = order number, {when} = date and time, {place} = pickup point, {shop} = shop name, {details} = the delivery details table. Some e-mails have more, listed under them."
-msgstr "{name} = voornaam, {order} = bestelnummer, {when} = datum en tijd, {place} = afhaalpunt, {shop} = winkelnaam, {details} = tabel met de bezorggegevens. Sommige e-mails hebben er meer, eronder vermeld."
+msgstr "{name} = voornaam, {order} = bestellingsnummer, {when} = datum en tijd, {place} = afhaalpunt, {shop} = winkelnaam, {details} = tabel met de bezorgdetails. Sommige e-mails hebben er meer, eronder vermeld."
 
 msgid "to you"
-msgstr "aan u"
+msgstr "aan je"
 
 msgid "to the customer"
 msgstr "aan de klant"
 
 msgid "Heading"
-msgstr "Kop"
+msgstr "Koptekst"
 
 msgid "Delivery details (date, time, address)"
-msgstr "Bezorggegevens (datum, tijd, adres)"
+msgstr "Bezorgdetails (datum, tijd, adres)"
 
 msgid "Products with photos"
 msgstr "Producten met foto's"
@@ -3076,7 +3076,7 @@ msgid "\"Add to calendar\" links"
 msgstr "Links \"Aan agenda toevoegen\""
 
 msgid "Shop contact in the footer"
-msgstr "Winkelcontact in de voettekst"
+msgstr "Winkelcontact in de footer"
 
 msgid "Classic"
 msgstr "Klassiek"
@@ -3091,7 +3091,7 @@ msgid "Elegant"
 msgstr "Elegant"
 
 msgid "Your order"
-msgstr "Uw bestelling"
+msgstr "Je bestelling"
 
 msgid "Saturday, 10:00–12:00"
 msgstr "zaterdag, 10:00–12:00"
@@ -3106,7 +3106,7 @@ msgid "Unknown e-mail."
 msgstr "Onbekende e-mail."
 
 msgid "Test e-mail sent to %s."
-msgstr "Test-e-mail verstuurd naar %s."
+msgstr "Test-e-mail verzonden naar %s."
 
 msgid "Look of all e-mails"
 msgstr "Uiterlijk van alle e-mails"
@@ -3115,13 +3115,13 @@ msgid "WooCommerce"
 msgstr "WooCommerce"
 
 msgid "\"WooCommerce\" = the same look as your other WooCommerce e-mails (WooCommerce → Settings → E-mails)."
-msgstr "\"WooCommerce\" = hetzelfde uiterlijk als uw andere WooCommerce-e-mails (WooCommerce → Instellingen → E-mails)."
+msgstr "\"WooCommerce\" = dezelfde weergave als je andere WooCommerce-e-mails (WooCommerce → Instellingen → E-mails)."
 
 msgid "Colour"
 msgstr "Kleur"
 
 msgid "Header and buttons. Empty = the colour of the chosen look."
-msgstr "Kop en knoppen. Leeg = de kleur van het gekozen uiterlijk."
+msgstr "Header en knoppen. Leeg = de kleur van de gekozen weergave."
 
 msgid "Logo"
 msgstr "Logo"
@@ -3130,10 +3130,10 @@ msgid "Address of an image (Media → the image → \"Copy URL\"). Empty = the s
 msgstr "Adres van een afbeelding (Media → de afbeelding → \"URL kopiëren\"). Leeg = de winkelnaam als tekst."
 
 msgid "Footer"
-msgstr "Voettekst"
+msgstr "Footer"
 
 msgid "{shop} = shop name, {address} = the address from WooCommerce → Settings, {site} = your website. Add your phone number."
-msgstr "{shop} = winkelnaam, {address} = het adres uit WooCommerce → Instellingen, {site} = uw website. Voeg uw telefoonnummer toe."
+msgstr "{shop} = winkelnaam, {address} = het adres uit WooCommerce → Instellingen, {site} = je website. Voeg je telefoonnummer toe."
 
 msgid "Show in this e-mail:"
 msgstr "Tonen in deze e-mail:"
@@ -3142,19 +3142,19 @@ msgid "Send a test to me"
 msgstr "Stuur mij een test"
 
 msgid "The preview and the test use your newest order with a delivery date and the saved texts: save first to see your changes."
-msgstr "Voorbeeld en test gebruiken uw nieuwste bestelling met bezorgdatum en de opgeslagen teksten: sla eerst op om uw wijzigingen te zien."
+msgstr "Voorbeeld en test gebruiken je nieuwste bestelling met bezorgdatum en de opgeslagen teksten: sla eerst op om je wijzigingen te zien."
 
 msgid "E-mail designs and texts"
 msgstr "E-mailontwerpen en teksten"
 
 msgid "Six designs for the e-mails, your colour and logo, own texts and contents of every e-mail."
-msgstr "Zes ontwerpen voor de e-mails, uw kleur en logo, eigen teksten en inhoud van elke e-mail."
+msgstr "Zes ontwerpen voor de e-mails, je kleur en logo, eigen teksten en content van elke e-mail."
 
 msgid "Six beautiful designs for every e-mail Dayslot sends, with your colour, logo and footer."
-msgstr "Zes mooie ontwerpen voor elke e-mail die Dayslot verstuurt, met uw kleur, logo en voettekst."
+msgstr "Zes mooie ontwerpen voor elke e-mail die Dayslot verzendt, met je kleur, logo en footer."
 
 msgid "Change the subject, heading and text of every e-mail and choose what it shows: delivery details, products with photos, prices, \"Add to calendar\", contact. Preview and test e-mail."
-msgstr "Wijzig onderwerp, kop en tekst van elke e-mail en kies wat erin staat: bezorggegevens, producten met foto's, prijzen, \"Aan agenda toevoegen\", contact. Voorbeeld en test-e-mail."
+msgstr "Wijzig onderwerp, koptekst en tekst van elke e-mail en kies wat erin staat: bezorgdetails, producten met foto's, prijzen, \"Aan agenda toevoegen\", contact. Voorbeeld en test-e-mail."
 
 msgid "Free delivery rules"
 msgstr "Regels voor gratis bezorging"
@@ -3196,7 +3196,7 @@ msgid "Its own amount for each kind of delivery, e.g. 2-hour window free from 30
 msgstr "Een eigen bedrag per soort bezorging, bijv. tijdvak van 2 uur gratis vanaf 300, nacht nooit gratis."
 
 msgid "No free delivery on Sundays or holidays, if you want."
-msgstr "Geen gratis bezorging op zon- en feestdagen, als u wilt."
+msgstr "Geen gratis bezorging op zon- en feestdagen, als je wilt."
 
 msgid "Extra charges (distance, special dates, urgent delivery) can stay paid."
 msgstr "Toeslagen (afstand, speciale datums, spoedbezorging) kunnen betaald blijven."
@@ -3205,10 +3205,10 @@ msgid "Minimum order for delivery"
 msgstr "Minimale bestelling voor bezorging"
 
 msgid "Delivery only from an order value, with its own amount for each kind of delivery. Pickup is always possible."
-msgstr "Bezorging pas vanaf een bestelbedrag, met een eigen bedrag per soort bezorging. Afhalen kan altijd."
+msgstr "Bezorging pas vanaf een bestellingsbedrag, met een eigen bedrag per soort bezorging. Afhalen kan altijd."
 
 msgid "Delivery is possible for orders from {amount}. Add a little more to your cart or choose pickup."
-msgstr "Bezorging is mogelijk voor bestellingen vanaf {amount}. Voeg nog iets toe aan uw winkelwagen of kies afhalen."
+msgstr "Bezorging is mogelijk voor bestellingen vanaf {amount}. Voeg nog iets toe aan je winkelwagen of kies afhalen."
 
 msgid "for orders from %s"
 msgstr "voor bestellingen vanaf %s"
@@ -3235,13 +3235,13 @@ msgid "%1$s: minimum order (%2$s)"
 msgstr "%1$s: minimale bestelling (%2$s)"
 
 msgid "Message for the customer"
-msgstr "Melding voor de klant"
+msgstr "Bericht voor de klant"
 
 msgid "{amount} = the minimum order. Kinds of delivery below their minimum are shown as not available, with \"for orders from …\"."
 msgstr "{amount} = de minimale bestelling. Soorten bezorging onder hun minimum worden als niet beschikbaar getoond, met \"voor bestellingen vanaf …\"."
 
 msgid "Delivery is always free (whatever the order value; the prices in the table are not charged)"
-msgstr "Bezorging is altijd gratis (ongeacht het bestelbedrag; de prijzen in de tabel worden niet berekend)"
+msgstr "Bezorging is altijd gratis (ongeacht het bestellingsbedrag; de prijzen in de tabel worden niet berekend)"
 
 msgid "free delivery"
 msgstr "gratis bezorging"
@@ -3250,7 +3250,7 @@ msgid "Minimum order for delivery (e.g. delivery only from 100), with its own am
 msgstr "Minimale bestelling voor bezorging (bijv. bezorging pas vanaf 100), met een eigen bedrag per soort bezorging."
 
 msgid "Delivery price by order value"
-msgstr "Bezorgprijs naar bestelbedrag"
+msgstr "Bezorgprijs naar bestellingsbedrag"
 
 msgid "Order from (%s)"
 msgstr "Bestelling vanaf (%s)"
@@ -3259,16 +3259,16 @@ msgid "Order from"
 msgstr "Bestelling vanaf"
 
 msgid "Example: from 150 — 2-hour window 70, exact time 80; from 300 — 2-hour window 0. Empty = the price from the price table. On Sundays and holidays the usual extra of the price table is added on top. To remove a step, clear its amount. Two empty rows are added after each save."
-msgstr "Voorbeeld: vanaf 150 — tijdvak van 2 uur 70, exacte tijd 80; vanaf 300 — tijdvak van 2 uur 0. Leeg = de prijs uit de prijstabel. Op zon- en feestdagen komt de gewone toeslag uit de tabel erbij. Om een stap te verwijderen, maakt u het bedrag leeg. Na elke keer opslaan komen er twee lege rijen bij."
+msgstr "Voorbeeld: vanaf 150 — tijdvak van 2 uur 70, exacte tijd 80; vanaf 300 — tijdvak van 2 uur 0. Leeg = de prijs uit de prijstabel. Op zon- en feestdagen wordt de gewone toeslag uit de tabel toegevoegd. Om een stap te verwijderen, maak je het bedrag leeg. Na elke keer opslaan worden er twee lege rijen toegevoegd."
 
 msgid "Steps by order value with their own price for each kind of delivery."
-msgstr "Stappen naar bestelbedrag met een eigen prijs per soort bezorging."
+msgstr "Stappen naar bestellingsbedrag met een eigen prijs per soort bezorging."
 
 msgid "Below the minimum, hide delivery completely: the customer sees only pickup (when pickup is on)"
 msgstr "Onder het minimum bezorging helemaal verbergen: de klant ziet alleen afhalen (als dat aan staat)"
 
 msgid "Delivery price by order value, e.g. from 150 the 2-hour window costs 70."
-msgstr "Bezorgprijs naar bestelbedrag, bijv. vanaf 150 kost het tijdvak van 2 uur 70."
+msgstr "Bezorgprijs naar bestellingsbedrag, bijv. vanaf 150 kost het tijdvak van 2 uur 70."
 
 msgid "Price calculator for customers"
 msgstr "Prijscalculator voor klanten"
@@ -3280,13 +3280,13 @@ msgid "How much is the delivery?"
 msgstr "Wat kost de bezorging?"
 
 msgid "Enter your address and the day — you will see the price of every delivery option."
-msgstr "Vul uw adres en de dag in — u ziet de prijs van elke bezorgoptie."
+msgstr "Vul je adres en de dag in — je ziet de prijs van elke bezorgoptie."
 
 msgid "Check the price"
 msgstr "Prijs bekijken"
 
 msgid "The final price is shown at checkout."
-msgstr "De definitieve prijs ziet u bij het afrekenen."
+msgstr "De definitieve prijs zie je bij het afrekenen."
 
 msgid "Please enter the street, number and city."
 msgstr "Vul straat, huisnummer en plaats in."
@@ -3385,7 +3385,7 @@ msgid "Address field (needs a saved delivery zone with the distance price on)"
 msgstr "Adresveld (vereist een opgeslagen bezorgzone met de afstandsprijs aan)"
 
 msgid "Message about the zone and the km outside it"
-msgstr "Melding over de zone en de km daarbuiten"
+msgstr "Bericht over de zone en de km daarbuiten"
 
 msgid "Hours of each kind of delivery"
 msgstr "Tijden van elke soort bezorging"
@@ -3424,16 +3424,16 @@ msgid "in the middle"
 msgstr "in het midden"
 
 msgid "0 = the full width of the place where it stands. Colours, corners and font come from Checkout → Appearance, like the delivery box."
-msgstr "0 = de volle breedte van de plek waar hij staat. Kleuren, hoeken en lettertype komen uit Afrekenen → Uiterlijk, net als het bezorgvak."
+msgstr "0 = de volle breedte van de plek waar hij staat. Kleuren, hoeken en lettertype komen uit Afrekenen → Weergave, net als het bezorgvak."
 
 msgid "An empty field goes back to the standard text (in the language of the site); an empty title, text under the title or note is not shown."
 msgstr "Een leeg veld gaat terug naar de standaardtekst (in de taal van de site); een lege titel, tekst onder de titel of opmerking wordt niet getoond."
 
 msgid "The zone, km and \"please contact us\" messages are the same as at checkout: Delivery zone tab."
-msgstr "De meldingen over zone, km en \"neem contact op\" zijn dezelfde als bij het afrekenen: tab Bezorgzone."
+msgstr "De berichten over zone, km en \"neem contact op\" zijn dezelfde als bij het afrekenen: tab Bezorgzone."
 
 msgid "Delivery details as custom fields on the order (visible in the WooCommerce mobile app, \"View custom fields\")"
-msgstr "Bezorggegevens als aangepaste velden van de bestelling (zichtbaar in de WooCommerce-app, \"Aangepaste velden bekijken\")"
+msgstr "Bezorgdetails als aangepaste velden van de bestelling (zichtbaar in de WooCommerce-app, \"Aangepaste velden bekijken\")"
 
 msgid "%d times blocked"
 msgstr "%d tijden geblokkeerd"
@@ -3475,7 +3475,7 @@ msgid "The day is blocked (calendar or \"Days off\")."
 msgstr "De dag is geblokkeerd (kalender of ‘Vrije dagen’)."
 
 msgid "The limit of %d orders per day is reached."
-msgstr "De limiet van %d bestellingen per dag is bereikt."
+msgstr "De beperking van %d bestellingen per dag is bereikt."
 
 msgid "A Pro rule closes it (e.g. an imported calendar)."
 msgstr "Een Pro-regel sluit hem (bijv. een geïmporteerde kalender)."
@@ -3535,13 +3535,13 @@ msgid "Send this e-mail"
 msgstr "Deze e-mail versturen"
 
 msgid "Untick to stop sending it. \"Send a test to me\" still works."
-msgstr "Vink uit om hem niet meer te versturen. ‘Stuur mij een test’ werkt nog steeds."
+msgstr "Vink uit om hem niet meer te verzenden. ‘Stuur mij een test’ werkt nog steeds."
 
 msgid "Festive"
 msgstr "Feestelijk"
 
 msgid "Right away, when a customer asks for a login link."
-msgstr "Meteen, als een klant om een inloglink vraagt."
+msgstr "Meteen, als een klant om een login-link vraagt."
 
 msgid "Before the delivery, every day at the hour below."
 msgstr "Vóór de bezorging, elke dag op het uur hieronder."
@@ -3556,7 +3556,7 @@ msgid "Before the pickup, every day at the hour below (the same as the delivery 
 msgstr "Vóór het afhalen, elke dag op het uur hieronder (hetzelfde als de bezorgherinnering)."
 
 msgid "When it is sent:"
-msgstr "Wanneer hij wordt verstuurd:"
+msgstr "Wanneer hij wordt verzonden:"
 
 msgid "Also in WooCommerce → Settings → Emails."
 msgstr "Ook in WooCommerce → Instellingen → E-mails."
@@ -3565,10 +3565,10 @@ msgid "Right away, when a customer changes the date in My Account."
 msgstr "Meteen, als een klant de datum wijzigt in Mijn account."
 
 msgid "When you send it from the order (Order actions → Send \"Your order is ready\" e-mail), the orders list or the calendar."
-msgstr "Als je hem verstuurt vanuit de bestelling (Bestelacties → E-mail ‘Je bestelling is klaar’ versturen), de bestellijst of de kalender."
+msgstr "Als je hem verzendt vanuit de bestelling (Bestellingsacties → E-mail ‘Je bestelling is klaar’ verzenden), de bestellingenlijst of de kalender."
 
 msgid "After the delivery (completed orders): the days and the hour below."
-msgstr "Na de bezorging (voltooide bestellingen): de dagen en het uur hieronder."
+msgstr "Na de bezorging (afgeronde bestellingen): de dagen en het uur hieronder."
 
 msgid "Days after the delivery"
 msgstr "Dagen na de bezorging"
@@ -3577,7 +3577,7 @@ msgid "From (hour)"
 msgstr "Vanaf (uur)"
 
 msgid "days after the delivery (completed orders), from"
-msgstr "dagen na de bezorging (voltooide bestellingen), vanaf"
+msgstr "dagen na de bezorging (afgeronde bestellingen), vanaf"
 
 msgid "Enable/Disable"
 msgstr "In-/uitschakelen"
@@ -3592,7 +3592,7 @@ msgid "Texts and look"
 msgstr "Teksten en uiterlijk"
 
 msgid "The subject, text, contents and design of this e-mail are set in Delivery calendar → Settings → E-mails."
-msgstr "Onderwerp, tekst, inhoud en ontwerp van deze e-mail stel je in bij Bezorgkalender → Instellingen → E-mails."
+msgstr "Onderwerp, tekst, content en ontwerp van deze e-mail stel je in bij Bezorgkalender → Instellingen → E-mails."
 
 msgid "Right away, when you change the date or time of an order and choose to e-mail the customer."
 msgstr "Meteen, als je datum of tijd van een bestelling wijzigt en de klant wilt mailen."
@@ -3652,7 +3652,7 @@ msgid "Customer name"
 msgstr "Naam van de klant"
 
 msgid "Order description"
-msgstr "Omschrijving van de bestelling"
+msgstr "Beschrijving van de bestelling"
 
 msgid "e.g. 5 helium balloons, number 30, pink and gold"
 msgstr "bijv. 5 heliumballonnen, cijfer 30, roze en goud"
@@ -3676,7 +3676,7 @@ msgid "Ask the shop for a new one."
 msgstr "Vraag de winkel om een nieuwe."
 
 msgid "The delivery price calculator on the phone, as an app: address and day → the price of every kind of delivery and the free times, a text for the customer, and booking the time in the delivery calendar with the customer's name, phone and a description. No login: each person gets a personal link. Products can be added to a booking later, in the calendar."
-msgstr "De bezorgprijscalculator op de telefoon, als app: adres en dag → de prijs van elke soort bezorging en de vrije tijden, een tekst voor de klant en de tijd reserveren in de bezorgkalender met naam, telefoon en omschrijving. Zonder inloggen: iedereen krijgt een persoonlijke link. Producten voeg je later toe in de kalender."
+msgstr "De bezorgprijscalculator op de telefoon, als app: adres en dag → de prijs van elke soort bezorging en de vrije tijden, een tekst voor de klant en de tijd reserveren in de bezorgkalender met naam, telefoon en beschrijving. Geen login: iedereen krijgt een persoonlijke link. Producten worden later in de kalender toegevoegd."
 
 msgid "Without a delivery zone the app shows the prices of the price table only (no distance). Set the zone in Settings → Delivery zone."
 msgstr "Zonder bezorgzone toont de app alleen de prijzen uit de tabel (zonder afstand). Stel de zone in bij Instellingen → Bezorgzone."
@@ -3709,7 +3709,7 @@ msgid "iPhone: Share → Add to Home Screen. Android: menu ⋮ → Add to home s
 msgstr "iPhone: Deel → Zet op beginscherm. Android: menu ⋮ → Toevoegen aan startscherm / App installeren."
 
 msgid "From now on the app opens from its icon, without any login."
-msgstr "Vanaf nu opent de app via het icoon, zonder inloggen."
+msgstr "Vanaf nu opent de app via het icoon, zonder login."
 
 msgid "Send via WhatsApp"
 msgstr "Versturen via WhatsApp"
@@ -3775,7 +3775,7 @@ msgid "Until the end of today"
 msgstr "Tot het einde van de dag"
 
 msgid "Or your own hours on the day above:"
-msgstr "Of eigen uren op de dag hierboven:"
+msgstr "Of je eigen uren op de dag hierboven:"
 
 msgid "What to stop"
 msgstr "Wat stoppen"
@@ -3799,7 +3799,7 @@ msgid "Please check the day and the hours."
 msgstr "Controleer de dag en de uren."
 
 msgid "This point does not offer this. Please choose another point or way of getting the order."
-msgstr "Dit punt biedt dit niet aan. Kies een ander punt of een andere manier."
+msgstr "Dit punt biedt dit niet aan. Kies een ander punt of een andere manier om de bestelling te ontvangen."
 
 msgid "Pickup at this point"
 msgstr "Afhalen op dit punt"
@@ -3844,7 +3844,7 @@ msgid "The customer chooses the point first"
 msgstr "De klant kiest eerst het punt"
 
 msgid "then delivery or pickup, as that point offers. Each point has its own hours and limits."
-msgstr "daarna bezorging of afhalen, zoals dat punt aanbiedt. Elk punt heeft eigen uren en limieten."
+msgstr "daarna bezorging of afhalen, zoals dat punt aanbiedt. Elk punt heeft eigen uren en beperkingen."
 
 msgid "One delivery for the whole shop"
 msgstr "Eén bezorging voor de hele winkel"
@@ -3883,13 +3883,13 @@ msgid "Shown at checkout, on the \"Order received\" page and in the customer's o
 msgstr "Getoond bij het afrekenen, op de pagina „Bestelling ontvangen” en in de bestelmail aan de klant als de kaart het adres niet vindt of niet antwoordt. De bestelling kan toch geplaatst worden; je krijgt de notitie „controleer de afstand handmatig”."
 
 msgid "Backup map"
-msgstr "Reservekaart"
+msgstr "Back-upkaart"
 
 msgid "When Google doesn't answer (or there is no key), use the free OpenStreetMap services"
 msgstr "Als Google niet antwoordt (of er geen sleutel is), de gratis OpenStreetMap-diensten gebruiken"
 
 msgid "The address is sent to nominatim.openstreetmap.org (finding the address) and router.project-osrm.org (road distance). They are free public services for small traffic: at most one request per second, and every address is calculated only once and remembered. Mention them in your privacy policy."
-msgstr "Het adres wordt verstuurd naar nominatim.openstreetmap.org (adres zoeken) en router.project-osrm.org (afstand over de weg). Dat zijn gratis openbare diensten voor weinig verkeer: hooguit één verzoek per seconde, en elk adres wordt maar één keer berekend en onthouden. Noem ze in je privacybeleid."
+msgstr "Het adres wordt verzonden naar nominatim.openstreetmap.org (adres zoeken) en router.project-osrm.org (afstand over de weg). Dat zijn gratis openbare diensten voor weinig verkeer: hooguit één aanvraag per seconde, en elk adres wordt maar één keer berekend en onthouden. Noem ze in je privacybeleid."
 
 msgid "%1$s d. after, at %2$s:00"
 msgstr "%1$s d. na, om %2$s:00"
@@ -3901,7 +3901,7 @@ msgid "+ New message"
 msgstr "+ Nieuw bericht"
 
 msgid "Automatic sending works for e-mails. SMS and WhatsApp you send with one tap from the order: the phone opens the message ready to send, from your own number."
-msgstr "Automatisch versturen werkt voor e-mails. Sms en WhatsApp verstuur je met één tik vanuit de bestelling: de telefoon opent het bericht klaar om te versturen vanaf je eigen nummer."
+msgstr "Automatisch verzenden werkt voor e-mails. Sms en WhatsApp verzend je door één keer te tikken vanuit de bestelling: de telefoon opent het bericht klaar om te verzenden vanaf je eigen nummer."
 
 msgid "Automatically by e-mail, days after the delivery (completed orders)"
 msgstr "Automatisch per e-mail, dagen na de bezorging (afgeronde bestellingen)"
@@ -3940,7 +3940,7 @@ msgid "E-mail"
 msgstr "E-mail"
 
 msgid "E-mail sent."
-msgstr "E-mail verstuurd."
+msgstr "E-mail verzonden."
 
 msgid "E-mail subject"
 msgstr "Onderwerp van de e-mail"
@@ -3964,7 +3964,7 @@ msgid "Message"
 msgstr "Bericht"
 
 msgid "Message \"%1$s\" sent: %2$s (%3$s)."
-msgstr "Bericht „%1$s” verstuurd: %2$s (%3$s)."
+msgstr "Bericht „%1$s” verzonden: %2$s (%3$s)."
 
 msgid "Navigate"
 msgstr "Navigeren"
@@ -4000,7 +4000,7 @@ msgid "SMS"
 msgstr "Sms"
 
 msgid "Saved on the order as sent."
-msgstr "Opgeslagen bij de bestelling als verstuurd."
+msgstr "Bij de bestelling opgeslagen als verzonden."
 
 msgid "Saved."
 msgstr "Opgeslagen."
@@ -4009,25 +4009,25 @@ msgid "Send a message"
 msgstr "Bericht sturen"
 
 msgid "Sending"
-msgstr "Versturen"
+msgstr "Verzenden"
 
 msgid "Sent"
-msgstr "Verstuurd"
+msgstr "Verzonden"
 
 msgid "Tab \"Orders\": the orders of every day with all details; send a message by SMS or WhatsApp from your phone (the text is ready, you only tap Send) or by e-mail from the site, call or navigate. Tab \"Messages\": your own message texts; each can also go out automatically by e-mail."
-msgstr "Tabblad „Bestellingen”: de bestellingen van elke dag met alle details; stuur een bericht per sms of WhatsApp vanaf je telefoon (de tekst staat klaar, je tikt alleen op Versturen) of per e-mail vanaf de site, bel of navigeer. Tabblad „Berichten”: je eigen teksten; elk kan ook automatisch per e-mail gaan."
+msgstr "Tab „Bestellingen”: de bestellingen van elke dag met alle details; stuur een bericht per sms of WhatsApp vanaf je telefoon (de tekst staat klaar, je hoeft alleen op Verzenden te tikken) of per e-mail vanaf de site, bel of navigeer. Tab „Berichten”: je eigen teksten; elk kan ook automatisch per e-mail gaan."
 
 msgid "Thank you and review"
-msgstr "Bedankt en review"
+msgstr "Bedankt en beoordeling"
 
 msgid "Thank you for your order"
 msgstr "Bedankt voor je bestelling"
 
 msgid "The e-mail could not be sent. Please try again."
-msgstr "De e-mail kon niet worden verstuurd. Probeer het opnieuw."
+msgstr "De e-mail kon niet worden verzonden. Probeer het opnieuw."
 
 msgid "The link is like a key: whoever has it can check prices, book times, see the orders with the customers' details and send them messages. Give it only to people you trust and don't post it publicly; if a phone is lost, click \"New link\"."
-msgstr "De link is als een sleutel: wie hem heeft, kan prijzen bekijken, tijden boeken, de bestellingen met klantgegevens zien en klanten berichten sturen. Geef hem alleen aan mensen die je vertrouwt en publiceer hem niet; raakt een telefoon kwijt, klik dan op „Nieuwe link”."
+msgstr "De link is als een sleutel: wie hem heeft, kan prijzen bekijken, tijden boeken, de bestellingen met klantdetails zien en klanten berichten sturen. Geef hem alleen aan mensen die je vertrouwt en publiceer hem niet; raakt een telefoon kwijt, klik dan op „Nieuwe link”."
 
 msgid "Tomorrow we deliver your order"
 msgstr "Morgen bezorgen we je bestelling"
@@ -4081,7 +4081,7 @@ msgid "right after the order"
 msgstr "direct na de bestelling"
 
 msgid "Hello {name}!\nTo confirm your booking for {date}, please pay for the order {order} ({total}).\nAfter paying, please send us the confirmation. Thank you!"
-msgstr "Hallo {name}!\nOm je reservering voor {date} te bevestigen, betaal de bestelling {order} ({total}).\nStuur ons na het betalen de bevestiging. Dank je!"
+msgstr "Hallo {name}!\nOm je reservering voor {date} te bevestigen, betaal de bestelling {order} ({total}).\nStuur ons na het betalen de bevestiging. Bedankt!"
 
 msgid "Good morning {name}!\nA reminder: tomorrow, {date} at {time}, we'll deliver your order to {address}.\nSee you!"
 msgstr "Goedemorgen {name}!\nHerinnering: morgen, {date} om {time}, bezorgen we je bestelling op {address}.\nTot dan!"
@@ -4093,7 +4093,7 @@ msgid "Hello {name}!\nYour order {order} is ready.\nSee you soon!"
 msgstr "Hallo {name}!\nJe bestelling {order} is klaar.\nTot snel!"
 
 msgid "Thank you for your order, {name}!\nWe'd be very happy if you left us a short review — it helps us a lot.\nSee you next time!"
-msgstr "Bedankt voor je bestelling, {name}!\nWe zouden het heel fijn vinden als je een korte review achterlaat — dat helpt ons enorm.\nTot de volgende keer!"
+msgstr "Bedankt voor je bestelling, {name}!\nWe zouden het heel fijn vinden als je ons een korte beoordeling geeft — dat helpt ons enorm.\nTot de volgende keer!"
 
 msgid "Billing address"
 msgstr "Factuuradres"
@@ -4111,10 +4111,10 @@ msgid "Orders with a delivery date or pickup so far: %s."
 msgstr "Bestellingen met een bezorg- of afhaaldatum tot nu toe: %s."
 
 msgid "If it helps your shop, a short review on WordPress.org would mean a lot to us — it helps other shops find the plugin. Thank you!"
-msgstr "Als Dayslot je winkel helpt, zou een korte review op WordPress.org veel voor ons betekenen — zo vinden andere winkels de plugin. Bedankt!"
+msgstr "Als Dayslot je winkel helpt, zou een korte beoordeling op WordPress.org veel voor ons betekenen — zo vinden andere winkels de plugin. Bedankt!"
 
 msgid "Leave a review ★★★★★"
-msgstr "Schrijf een review ★★★★★"
+msgstr "Schrijf een beoordeling ★★★★★"
 
 msgid "Maybe later"
 msgstr "Misschien later"
@@ -4123,7 +4123,7 @@ msgid "I already did"
 msgstr "Heb ik al gedaan"
 
 msgid "Enjoying Dayslot? Please rate it %s on WordPress.org. Thank you!"
-msgstr "Bevalt Dayslot? Beoordeel het %s op WordPress.org. Bedankt!"
+msgstr "Bevalt Dayslot je? Beoordeel het %s op WordPress.org. Bedankt!"
 
 msgid "Sorry, you are not allowed to do that."
 msgstr "Sorry, je hebt geen toestemming om dat te doen."
@@ -4195,19 +4195,19 @@ msgid "Notes of the order"
 msgstr "Notities bij de bestelling"
 
 msgid "Takes a place (counts toward the limits)"
-msgstr "Neemt een plaats in (telt mee voor de limieten)"
+msgstr "Neemt een plaats in (telt mee voor de beperkingen)"
 
 msgid "Delete this entry? Its place becomes free again."
-msgstr "Dit item verwijderen? De plaats komt weer vrij."
+msgstr "Deze vermelding verwijderen? De plaats komt weer vrij."
 
 msgid "Entry deleted."
-msgstr "Item verwijderd."
+msgstr "Vermelding verwijderd."
 
 msgid "Undo"
 msgstr "Ongedaan maken"
 
 msgid "Restored."
-msgstr "Hersteld."
+msgstr "Teruggezet."
 
 msgid "Name, phone or number"
 msgstr "Naam, telefoon of nummer"
@@ -4300,7 +4300,7 @@ msgid "Are you sure?"
 msgstr "Weet je het zeker?"
 
 msgid "Owner: everything. Manager: prices, orders, messages, changing dates and statuses, but not closing days. Courier: the orders with address and phone, \"Mark as completed\", without prices. You can tick every right separately afterwards."
-msgstr "Eigenaar: alles. Manager: prijzen, bestellingen, berichten, datums en statussen wijzigen, maar geen dagen sluiten. Koerier: de bestellingen met adres en telefoon, \"Markeren als voltooid\", zonder prijzen. Daarna kun je elk recht apart aanvinken."
+msgstr "Eigenaar: alles. Manager: prijzen, bestellingen, berichten, datums en statussen wijzigen, maar geen dagen sluiten. Koerier: de bestellingen met adres en telefoon, \"Markeren als afgerond\", zonder prijzen. Daarna kun je elk recht apart aanvinken."
 
 msgid "own set of rights"
 msgstr "eigen set rechten"
@@ -4324,7 +4324,7 @@ msgid "The PIN must have 4 to 8 digits."
 msgstr "De pincode moet 4 tot 8 cijfers hebben."
 
 msgid "4 to 8 digits. The app asks for it before closing days or hours, cancelling an order and deleting an entry — in case the phone gets into other hands. Without a PIN the app only asks \"Are you sure?\"."
-msgstr "4 tot 8 cijfers. De app vraagt erom vóór het sluiten van dagen of uren, het annuleren van een bestelling en het verwijderen van een item, voor het geval de telefoon in andere handen komt. Zonder pincode vraagt de app alleen \"Weet je het zeker?\"."
+msgstr "4 tot 8 cijfers. De app vraagt erom vóór het sluiten van dagen of uren, het annuleren van een bestelling en het verwijderen van een vermelding, voor het geval de telefoon in andere handen komt. Zonder pincode vraagt de app alleen \"Weet je het zeker?\"."
 
 msgid "History of changes"
 msgstr "Geschiedenis van wijzigingen"
@@ -4354,7 +4354,7 @@ msgid "See prices, totals and payment"
 msgstr "Prijzen, totalen en betaling zien"
 
 msgid "Mark orders as completed"
-msgstr "Bestellingen als voltooid markeren"
+msgstr "Bestellingen als afgerond markeren"
 
 msgid "Send messages to customers"
 msgstr "Berichten naar klanten sturen"
@@ -4369,10 +4369,10 @@ msgid "Change the date and time of an order"
 msgstr "De datum en tijd van een bestelling wijzigen"
 
 msgid "Change the order status and add notes"
-msgstr "De bestelstatus wijzigen en notities toevoegen"
+msgstr "De bestellingsstatus wijzigen en notities toevoegen"
 
 msgid "Edit and delete own entries"
-msgstr "Eigen items bewerken en verwijderen"
+msgstr "Eigen vermeldingen bewerken en verwijderen"
 
 msgid "Close days and hours for new orders"
 msgstr "Dagen en uren sluiten voor nieuwe bestellingen"
@@ -4405,7 +4405,7 @@ msgid "Date changed in the phone app by %1$s%2$s."
 msgstr "Datum gewijzigd in de telefoon-app door %1$s%2$s."
 
 msgid "despite the limits"
-msgstr "ondanks de limieten"
+msgstr "ondanks de beperkingen"
 
 msgid "closed for new orders"
 msgstr "gesloten voor nieuwe bestellingen"
@@ -4417,13 +4417,13 @@ msgid "blocked times opened again"
 msgstr "geblokkeerde tijden weer open"
 
 msgid "Entry \"%s\" restored"
-msgstr "Item \"%s\" hersteld"
+msgstr "Vermelding \"%s\" teruggezet"
 
 msgid "Entry \"%s\" deleted"
-msgstr "Item \"%s\" verwijderd"
+msgstr "Vermelding \"%s\" verwijderd"
 
 msgid "Entry \"%s\" changed"
-msgstr "Item \"%s\" gewijzigd"
+msgstr "Vermelding \"%s\" gewijzigd"
 
 msgid "Please write the note."
 msgstr "Schrijf de notitie."
@@ -4436,4 +4436,352 @@ msgstr "notitie toegevoegd"
 
 msgid "Changed in the phone app by %s."
 msgstr "Gewijzigd in de telefoon-app door %s."
+
+msgid "+ New order"
+msgstr "+ Nieuwe bestelling"
+
+msgid "New order"
+msgstr "Nieuwe bestelling"
+
+msgid "Make the order"
+msgstr "Bestelling maken"
+
+msgid "Saving…"
+msgstr "Opslaan…"
+
+msgid "The order is made. The time is taken."
+msgstr "De bestelling is gemaakt. De tijd is bezet."
+
+msgid "Show the order"
+msgstr "Bestelling tonen"
+
+msgid "Send the payment link"
+msgstr "Betaallink sturen"
+
+msgid "+ Product"
+msgstr "+ Product"
+
+msgid "+ Own line"
+msgstr "+ Eigen regel"
+
+msgid "What is it? (e.g. balloon set by phone)"
+msgstr "Wat is het? (bijv. ballonnenset per telefoon)"
+
+msgid "Product name or SKU"
+msgstr "Productnaam of SKU"
+
+msgid "in stock: %1$s"
+msgstr "op voorraad: %1$s"
+
+msgid "out of stock"
+msgstr "niet op voorraad"
+
+msgid "Day and time"
+msgstr "Dag en tijd"
+
+msgid "Flat, floor, door code"
+msgstr "Appartement, verdieping, deurcode"
+
+msgid "Write the address to see the times and the delivery price."
+msgstr "Vul het adres in om de tijden en de bezorgprijs te zien."
+
+msgid "Own delivery price"
+msgstr "Eigen bezorgprijs"
+
+msgid "empty = counted automatically"
+msgstr "leeg = wordt automatisch berekend"
+
+msgid "Note to the order (the customer sees it)"
+msgstr "Opmerking bij de bestelling (de klant ziet die)"
+
+msgid "not chosen"
+msgstr "niet gekozen"
+
+msgid "Already paid"
+msgstr "Al betaald"
+
+msgid "Send the customer the order e-mail"
+msgstr "Stuur de klant de e-mail van de bestelling"
+
+msgid "Send the customer an e-mail with the payment link"
+msgstr "Stuur de klant een e-mail met de betaallink"
+
+msgid "Add at least one product."
+msgstr "Voeg minstens één product toe."
+
+msgid "Choose the time."
+msgstr "Kies de tijd."
+
+msgid "Leave without saving the order?"
+msgstr "Weggaan zonder de bestelling op te slaan?"
+
+msgid "Owner: everything. Manager: prices, new orders, orders, messages, changing dates and statuses, but not closing days. Courier: the orders with address and phone, \"Mark as completed\", without prices. You can tick every right separately afterwards."
+msgstr "Eigenaar: alles. Manager: prijzen, nieuwe bestellingen, bestellingen, berichten, datums en statussen wijzigen, maar geen dagen sluiten. Koerier: de bestellingen met adres en telefoon, \"Markeren als afgerond\", zonder prijzen. Daarna kun je elk recht apart aanvinken."
+
+msgid "An e-mail can only be sent to the address of the order."
+msgstr "Een e-mail kan alleen naar het adres van de bestelling worden verzonden."
+
+msgid "Too many e-mails today. Try again tomorrow."
+msgstr "Te veel e-mails vandaag. Probeer het morgen."
+
+msgid "This order can't be marked as completed."
+msgstr "Deze bestelling kan niet als afgerond worden gemarkeerd."
+
+msgid "One of the products is no longer available."
+msgstr "Een van de producten is niet meer beschikbaar."
+
+msgid "Not enough in stock: %s"
+msgstr "Niet genoeg op voorraad: %s"
+
+msgid "Order made in the phone app by %s."
+msgstr "Bestelling gemaakt in de telefoon-app door %s."
+
+msgid "order made"
+msgstr "bestelling gemaakt"
+
+msgid "Make new orders"
+msgstr "Nieuwe bestellingen maken"
+
+msgid "Unpaid orders keep the place"
+msgstr "Onbetaalde bestellingen houden de plaats vast"
+
+msgid "While a customer is paying, nobody else can take the same last place. After this time an unpaid order frees it. 0 = only for a moment, while the order is being placed."
+msgstr "Terwijl een klant betaalt, kan niemand anders dezelfde laatste plaats nemen. Daarna komt de plaats van een onbetaalde bestelling vrij. 0 = alleen even, tijdens het plaatsen van de bestelling."
+
+msgid "Many people are booking this day right now. Please try again in a moment."
+msgstr "Veel mensen boeken nu deze dag. Probeer het zo nog eens."
+
+msgid "Dayslot – Delivery Date, Time Slots & Pickup for WooCommerce"
+msgstr "Dayslot – leverdatum, tijdvakken en afhalen voor WooCommerce"
+
+msgid "Customers choose delivery or pickup, a date and a time at checkout (classic and block). Prices per time option and day type, daily and per-window limits, holidays and an order calendar with Google / Apple calendar sync."
+msgstr "Klanten kiezen bij het afrekenen (klassiek en blok) bezorgen of afhalen, een datum en een tijd. Prijzen per tijdsoptie en soort dag, beperkingen per dag en per tijdvak, feestdagen en een bestellingenkalender met synchronisatie met Google / Apple Agenda."
+
+msgid "Creonix"
+msgstr "Creonix"
+
+msgid "https://creonix.pl"
+msgstr "https://creonix.pl"
+
+msgid "https://creonix.pl/"
+msgstr "https://creonix.pl/"
+
+msgid "This browser can't get notifications."
+msgstr "Deze browser kan geen meldingen ontvangen."
+
+msgid "Notifications are on"
+msgstr "Meldingen staan aan"
+
+msgid "This is how new orders will show on this phone."
+msgstr "Zo verschijnen nieuwe bestellingen op deze telefoon."
+
+msgid "New order #%s"
+msgstr "Nieuwe bestelling #%s"
+
+msgid "Order #%s cancelled"
+msgstr "Bestelling #%s geannuleerd"
+
+msgid "Order #%s: the customer changed the date"
+msgstr "Bestelling #%s: de klant heeft de datum gewijzigd"
+
+msgid "Deliveries: %1$s, pickups: %2$s."
+msgstr "Bezorgingen: %1$s, afhalingen: %2$s."
+
+msgid "First at %1$s — %2$s."
+msgstr "De eerste om %1$s — %2$s."
+
+msgid "Today's plan"
+msgstr "Planning van vandaag"
+
+msgid "Something changed in the orders."
+msgstr "Er is iets veranderd in de bestellingen."
+
+msgid "Statistics"
+msgstr "Statistieken"
+
+msgid "No internet: saved on this phone, it will be sent when the internet is back."
+msgstr "Geen internet: op deze telefoon bewaard, wordt verstuurd zodra er weer internet is."
+
+msgid "Everything saved without internet is sent."
+msgstr "Alles wat zonder internet bewaard was, is verstuurd."
+
+msgid "No internet. The list is from %1$s."
+msgstr "Geen internet. De lijst is van %1$s."
+
+msgid "Marks waiting to be sent: %1$s"
+msgstr "Markeringen die wachten op verzenden: %1$s"
+
+msgid "On the way"
+msgstr "Onderweg"
+
+msgid "Delivered"
+msgstr "Bezorgd"
+
+msgid "Not there"
+msgstr "Niet thuis"
+
+msgid "Tell the customer you are on the way?"
+msgstr "De klant laten weten dat je onderweg bent?"
+
+msgid "Hello {name}, I am on my way with your order. — {shop}"
+msgstr "Hallo {name}, ik ben onderweg met je bestelling. — {shop}"
+
+msgid "Route"
+msgstr "Route"
+
+msgid "Route of the day (stops: %1$s)"
+msgstr "Route van de dag (stops: %1$s)"
+
+msgid "Open the whole route in Google Maps"
+msgstr "De hele route openen in Google Maps"
+
+msgid "Google Maps: stops %1$s–%2$s"
+msgstr "Google Maps: stops %1$s–%2$s"
+
+msgid "Delivered %1$s of %2$s"
+msgstr "Bezorgd: %1$s van %2$s"
+
+msgid "pickups: %1$s"
+msgstr "afhalingen: %1$s"
+
+msgid "The stops go by delivery time. Change the order with ▲ ▼ — the map follows it. The route starts where you are."
+msgstr "De stops volgen de bezorgtijd. Verander de volgorde met ▲ ▼ — de kaart volgt die. De route begint waar je bent."
+
+msgid "No deliveries with an address on this day."
+msgstr "Geen bezorgingen met adres op deze dag."
+
+msgid "Notifications on this phone"
+msgstr "Meldingen op deze telefoon"
+
+msgid "Get a notification about new orders, changes and the plan of the day."
+msgstr "Ontvang een melding over nieuwe bestellingen, wijzigingen en de planning van de dag."
+
+msgid "Notifications are on for this phone."
+msgstr "Meldingen staan aan op deze telefoon."
+
+msgid "Turn on notifications"
+msgstr "Meldingen aanzetten"
+
+msgid "Turn off"
+msgstr "Uitzetten"
+
+msgid "Send a test"
+msgstr "Test versturen"
+
+msgid "Test sent — it comes in a few seconds."
+msgstr "Test verstuurd — hij komt binnen een paar seconden."
+
+msgid "New orders"
+msgstr "Nieuwe bestellingen"
+
+msgid "Cancelled orders and dates changed by customers"
+msgstr "Geannuleerde bestellingen en door klanten gewijzigde datums"
+
+msgid "Plan of the day in the morning"
+msgstr "Planning van de dag in de ochtend"
+
+msgid "Plan of the day at"
+msgstr "Planning van de dag om"
+
+msgid "Notifications are blocked for this site. Allow them in the settings of the phone or the browser."
+msgstr "Meldingen zijn geblokkeerd voor deze site. Sta ze toe in de instellingen van de telefoon of de browser."
+
+msgid "Notifications could not be turned on. Please try again."
+msgstr "Meldingen konden niet worden aangezet. Probeer het opnieuw."
+
+msgid "On iPhone, notifications work when the app is on the home screen: open this page in Safari, tap Share → Add to Home Screen, then open the app from there."
+msgstr "Op een iPhone werken meldingen als de app op het beginscherm staat: open deze pagina in Safari, tik op Deel → Zet op beginscherm en open de app daarvandaan."
+
+msgid "Phones with notifications for this person: %1$s"
+msgstr "Telefoons met meldingen voor deze persoon: %1$s"
+
+msgid "This week"
+msgstr "Deze week"
+
+msgid "This month"
+msgstr "Deze maand"
+
+msgid "Last month"
+msgstr "Vorige maand"
+
+msgid "3 months"
+msgstr "3 maanden"
+
+msgid "Next 30 days"
+msgstr "Komende 30 dagen"
+
+msgid "Delivery dates %1$s – %2$s"
+msgstr "Bezorgdatums %1$s – %2$s"
+
+msgid "delivery %1$s · pickup %2$s"
+msgstr "bezorgen %1$s · afhalen %2$s"
+
+msgid "Revenue"
+msgstr "Omzet"
+
+msgid "of it delivery %1$s"
+msgstr "waarvan bezorging %1$s"
+
+msgid "Average order"
+msgstr "Gemiddelde bestelling"
+
+msgid "Cancelled"
+msgstr "Geannuleerd"
+
+msgid "not paid yet: %1$s"
+msgstr "nog niet betaald: %1$s"
+
+msgid "Busiest days of the week"
+msgstr "Drukste dagen van de week"
+
+msgid "Most chosen times"
+msgstr "Meest gekozen tijden"
+
+msgid "Top products"
+msgstr "Topproducten"
+
+msgid "Own entries (not counted above): %1$s"
+msgstr "Eigen vermeldingen (hierboven niet meegeteld): %1$s"
+
+msgid "Counted by the delivery date. Revenue = paid orders minus refunds."
+msgstr "Geteld op bezorgdatum. Omzet = betaalde bestellingen min terugbetalingen."
+
+msgid "Customer not there"
+msgstr "Klant niet thuis"
+
+msgid "Mark removed"
+msgstr "Markering verwijderd"
+
+msgid "%1$s (phone app, %2$s)."
+msgstr "%1$s (telefoon-app, %2$s)."
+
+msgid "Please check the dates."
+msgstr "Controleer de datums."
+
+msgid "See the statistics (orders, revenue)"
+msgstr "Statistieken zien (bestellingen, omzet)"
+
+msgid "Parts of the app"
+msgstr "Onderdelen van de app"
+
+msgid "Courier's route"
+msgstr "Route van de bezorger"
+
+msgid "Route of the day in Google Maps and the marks \"On the way\", \"Delivered\", \"Not there\"."
+msgstr "Route van de dag in Google Maps en de markeringen „Onderweg”, „Bezorgd”, „Niet thuis”."
+
+msgid "Works without internet"
+msgstr "Werkt zonder internet"
+
+msgid "The phone keeps the last list of orders and sends the marks later."
+msgstr "De telefoon bewaart de laatste lijst met bestellingen en verstuurt de markeringen later."
+
+msgid "Notifications on the phone"
+msgstr "Meldingen op de telefoon"
+
+msgid "New and cancelled orders, dates changed by customers, plan of the day."
+msgstr "Nieuwe en geannuleerde bestellingen, door klanten gewijzigde datums, planning van de dag."
+
+msgid "Orders, revenue and the busiest days, for people with this right."
+msgstr "Bestellingen, omzet en de drukste dagen, voor mensen met dit recht."
 

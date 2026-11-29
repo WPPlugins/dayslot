@@ -4437,3 +4437,351 @@ msgstr "додано нотатку"
 msgid "Changed in the phone app by %s."
 msgstr "Змінено в застосунку для телефона: %s."
 
+msgid "+ New order"
+msgstr "+ Нове замовлення"
+
+msgid "New order"
+msgstr "Нове замовлення"
+
+msgid "Make the order"
+msgstr "Створити замовлення"
+
+msgid "Saving…"
+msgstr "Зберігаю…"
+
+msgid "The order is made. The time is taken."
+msgstr "Замовлення створено. Час зайнято."
+
+msgid "Show the order"
+msgstr "Показати замовлення"
+
+msgid "Send the payment link"
+msgstr "Надіслати посилання на оплату"
+
+msgid "+ Product"
+msgstr "+ Товар"
+
+msgid "+ Own line"
+msgstr "+ Своя позиція"
+
+msgid "What is it? (e.g. balloon set by phone)"
+msgstr "Що це? (наприклад, набір кульок телефоном)"
+
+msgid "Product name or SKU"
+msgstr "Назва товару або артикул"
+
+msgid "in stock: %1$s"
+msgstr "на складі: %1$s"
+
+msgid "out of stock"
+msgstr "немає на складі"
+
+msgid "Day and time"
+msgstr "День і час"
+
+msgid "Flat, floor, door code"
+msgstr "Квартира, поверх, код дверей"
+
+msgid "Write the address to see the times and the delivery price."
+msgstr "Напишіть адресу, щоб побачити час і ціну доставки."
+
+msgid "Own delivery price"
+msgstr "Власна ціна доставки"
+
+msgid "empty = counted automatically"
+msgstr "порожньо = рахується сама"
+
+msgid "Note to the order (the customer sees it)"
+msgstr "Примітка до замовлення (бачить клієнт)"
+
+msgid "not chosen"
+msgstr "не вибрано"
+
+msgid "Already paid"
+msgstr "Уже оплачено"
+
+msgid "Send the customer the order e-mail"
+msgstr "Надіслати клієнту лист про замовлення"
+
+msgid "Send the customer an e-mail with the payment link"
+msgstr "Надіслати клієнту лист із посиланням на оплату"
+
+msgid "Add at least one product."
+msgstr "Додайте хоча б один товар."
+
+msgid "Choose the time."
+msgstr "Виберіть час."
+
+msgid "Leave without saving the order?"
+msgstr "Вийти, не зберігши замовлення?"
+
+msgid "Owner: everything. Manager: prices, new orders, orders, messages, changing dates and statuses, but not closing days. Courier: the orders with address and phone, \"Mark as completed\", without prices. You can tick every right separately afterwards."
+msgstr "Власник: усе. Менеджер: ціни, нові замовлення, замовлення, повідомлення, зміна дат і статусів, але без закриття днів. Кур'єр: замовлення з адресою і телефоном, «Позначити як виконане», без цін. Потім можна позначити кожне право окремо."
+
+msgid "An e-mail can only be sent to the address of the order."
+msgstr "Лист можна надіслати лише на адресу із замовлення."
+
+msgid "Too many e-mails today. Try again tomorrow."
+msgstr "Сьогодні забагато листів. Спробуйте завтра."
+
+msgid "This order can't be marked as completed."
+msgstr "Це замовлення не можна позначити виконаним."
+
+msgid "One of the products is no longer available."
+msgstr "Одного з товарів більше немає в продажу."
+
+msgid "Not enough in stock: %s"
+msgstr "Не вистачає на складі: %s"
+
+msgid "Order made in the phone app by %s."
+msgstr "Замовлення створено в застосунку для телефона: %s."
+
+msgid "order made"
+msgstr "замовлення створено"
+
+msgid "Make new orders"
+msgstr "Створювати нові замовлення"
+
+msgid "Unpaid orders keep the place"
+msgstr "Неоплачені замовлення тримають місце"
+
+msgid "While a customer is paying, nobody else can take the same last place. After this time an unpaid order frees it. 0 = only for a moment, while the order is being placed."
+msgstr "Поки клієнт платить, ніхто інший не може зайняти те саме останнє місце. Після цього часу неоплачене замовлення звільняє його. 0 = лише на момент оформлення замовлення."
+
+msgid "Many people are booking this day right now. Please try again in a moment."
+msgstr "Зараз цей день бронюють одразу кілька людей. Спробуйте за мить."
+
+msgid "Dayslot – Delivery Date, Time Slots & Pickup for WooCommerce"
+msgstr "Dayslot – дата доставки, часові слоти та самовивіз для WooCommerce"
+
+msgid "Customers choose delivery or pickup, a date and a time at checkout (classic and block). Prices per time option and day type, daily and per-window limits, holidays and an order calendar with Google / Apple calendar sync."
+msgstr "Покупці вибирають доставку або самовивіз, дату й час під час оформлення замовлення (класичне і блокове). Ціни за варіантом часу й типом дня, денні ліміти та ліміти на вікно, свята і календар замовлень із синхронізацією з календарями Google / Apple."
+
+msgid "Creonix"
+msgstr "Creonix"
+
+msgid "https://creonix.pl"
+msgstr "https://creonix.pl"
+
+msgid "https://creonix.pl/"
+msgstr "https://creonix.pl/"
+
+msgid "This browser can't get notifications."
+msgstr "Цей браузер не може отримувати сповіщення."
+
+msgid "Notifications are on"
+msgstr "Сповіщення увімкнено"
+
+msgid "This is how new orders will show on this phone."
+msgstr "Так нові замовлення виглядатимуть на цьому телефоні."
+
+msgid "New order #%s"
+msgstr "Нове замовлення #%s"
+
+msgid "Order #%s cancelled"
+msgstr "Замовлення #%s скасовано"
+
+msgid "Order #%s: the customer changed the date"
+msgstr "Замовлення #%s: клієнт змінив дату"
+
+msgid "Deliveries: %1$s, pickups: %2$s."
+msgstr "Доставки: %1$s, самовивіз: %2$s."
+
+msgid "First at %1$s — %2$s."
+msgstr "Перша о %1$s — %2$s."
+
+msgid "Today's plan"
+msgstr "План на сьогодні"
+
+msgid "Something changed in the orders."
+msgstr "У замовленнях щось змінилося."
+
+msgid "Statistics"
+msgstr "Статистика"
+
+msgid "No internet: saved on this phone, it will be sent when the internet is back."
+msgstr "Немає інтернету: збережено на цьому телефоні, буде надіслано, коли інтернет повернеться."
+
+msgid "Everything saved without internet is sent."
+msgstr "Усе, що збережено без інтернету, надіслано."
+
+msgid "No internet. The list is from %1$s."
+msgstr "Немає інтернету. Список від %1$s."
+
+msgid "Marks waiting to be sent: %1$s"
+msgstr "Позначки, що чекають на надсилання: %1$s"
+
+msgid "On the way"
+msgstr "У дорозі"
+
+msgid "Delivered"
+msgstr "Доставлено"
+
+msgid "Not there"
+msgstr "Не застав"
+
+msgid "Tell the customer you are on the way?"
+msgstr "Написати клієнту, що ви в дорозі?"
+
+msgid "Hello {name}, I am on my way with your order. — {shop}"
+msgstr "Добрий день, {name}! Я вже їду з вашим замовленням. — {shop}"
+
+msgid "Route"
+msgstr "Маршрут"
+
+msgid "Route of the day (stops: %1$s)"
+msgstr "Маршрут дня (зупинок: %1$s)"
+
+msgid "Open the whole route in Google Maps"
+msgstr "Відкрити весь маршрут у Google Maps"
+
+msgid "Google Maps: stops %1$s–%2$s"
+msgstr "Google Maps: зупинки %1$s–%2$s"
+
+msgid "Delivered %1$s of %2$s"
+msgstr "Доставлено %1$s з %2$s"
+
+msgid "pickups: %1$s"
+msgstr "самовивіз: %1$s"
+
+msgid "The stops go by delivery time. Change the order with ▲ ▼ — the map follows it. The route starts where you are."
+msgstr "Зупинки йдуть за часом доставки. Порядок змінюйте кнопками ▲ ▼ — карта йде за ним. Маршрут починається там, де ви зараз."
+
+msgid "No deliveries with an address on this day."
+msgstr "Цього дня немає доставок з адресою."
+
+msgid "Notifications on this phone"
+msgstr "Сповіщення на цьому телефоні"
+
+msgid "Get a notification about new orders, changes and the plan of the day."
+msgstr "Отримуйте сповіщення про нові замовлення, зміни та план дня."
+
+msgid "Notifications are on for this phone."
+msgstr "Сповіщення на цьому телефоні увімкнено."
+
+msgid "Turn on notifications"
+msgstr "Увімкнути сповіщення"
+
+msgid "Turn off"
+msgstr "Вимкнути"
+
+msgid "Send a test"
+msgstr "Надіслати тест"
+
+msgid "Test sent — it comes in a few seconds."
+msgstr "Тест надіслано — прийде за кілька секунд."
+
+msgid "New orders"
+msgstr "Нові замовлення"
+
+msgid "Cancelled orders and dates changed by customers"
+msgstr "Скасовані замовлення та дати, змінені клієнтами"
+
+msgid "Plan of the day in the morning"
+msgstr "План дня зранку"
+
+msgid "Plan of the day at"
+msgstr "План дня о"
+
+msgid "Notifications are blocked for this site. Allow them in the settings of the phone or the browser."
+msgstr "Сповіщення для цього сайту заблоковано. Дозвольте їх у налаштуваннях телефона або браузера."
+
+msgid "Notifications could not be turned on. Please try again."
+msgstr "Не вдалося увімкнути сповіщення. Спробуйте ще раз."
+
+msgid "On iPhone, notifications work when the app is on the home screen: open this page in Safari, tap Share → Add to Home Screen, then open the app from there."
+msgstr "На iPhone сповіщення працюють, коли застосунок додано на початковий екран: відкрийте цю сторінку в Safari, торкніться «Поширити» → «На початковий екран», а потім відкривайте застосунок звідти."
+
+msgid "Phones with notifications for this person: %1$s"
+msgstr "Телефонів зі сповіщеннями в цієї людини: %1$s"
+
+msgid "This week"
+msgstr "Цей тиждень"
+
+msgid "This month"
+msgstr "Цей місяць"
+
+msgid "Last month"
+msgstr "Минулий місяць"
+
+msgid "3 months"
+msgstr "3 місяці"
+
+msgid "Next 30 days"
+msgstr "Наступні 30 днів"
+
+msgid "Delivery dates %1$s – %2$s"
+msgstr "Дати доставки %1$s – %2$s"
+
+msgid "delivery %1$s · pickup %2$s"
+msgstr "доставка %1$s · самовивіз %2$s"
+
+msgid "Revenue"
+msgstr "Виручка"
+
+msgid "of it delivery %1$s"
+msgstr "з неї доставка %1$s"
+
+msgid "Average order"
+msgstr "Середнє замовлення"
+
+msgid "Cancelled"
+msgstr "Скасовано"
+
+msgid "not paid yet: %1$s"
+msgstr "ще не оплачено: %1$s"
+
+msgid "Busiest days of the week"
+msgstr "Найзавантаженіші дні тижня"
+
+msgid "Most chosen times"
+msgstr "Найчастіше обраний час"
+
+msgid "Top products"
+msgstr "Найпопулярніші товари"
+
+msgid "Own entries (not counted above): %1$s"
+msgstr "Власні записи (вище не враховано): %1$s"
+
+msgid "Counted by the delivery date. Revenue = paid orders minus refunds."
+msgstr "Рахується за датою доставки. Виручка = оплачені замовлення мінус повернення."
+
+msgid "Customer not there"
+msgstr "Клієнта не застали"
+
+msgid "Mark removed"
+msgstr "Позначку знято"
+
+msgid "%1$s (phone app, %2$s)."
+msgstr "%1$s (застосунок на телефоні, %2$s)."
+
+msgid "Please check the dates."
+msgstr "Будь ласка, перевірте дати."
+
+msgid "See the statistics (orders, revenue)"
+msgstr "Бачить статистику (замовлення, виручка)"
+
+msgid "Parts of the app"
+msgstr "Частини застосунку"
+
+msgid "Courier's route"
+msgstr "Маршрут кур’єра"
+
+msgid "Route of the day in Google Maps and the marks \"On the way\", \"Delivered\", \"Not there\"."
+msgstr "Маршрут дня в Google Maps і позначки «У дорозі», «Доставлено», «Не застав»."
+
+msgid "Works without internet"
+msgstr "Працює без інтернету"
+
+msgid "The phone keeps the last list of orders and sends the marks later."
+msgstr "Телефон зберігає останній список замовлень і надсилає позначки пізніше."
+
+msgid "Notifications on the phone"
+msgstr "Сповіщення на телефон"
+
+msgid "New and cancelled orders, dates changed by customers, plan of the day."
+msgstr "Нові й скасовані замовлення, дати, змінені клієнтами, план дня."
+
+msgid "Orders, revenue and the busiest days, for people with this right."
+msgstr "Замовлення, виручка й найзавантаженіші дні — для людей із цим правом."
+

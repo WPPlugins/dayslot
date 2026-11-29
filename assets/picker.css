@@ -77,6 +77,11 @@
 .dys-icon-delivery { --dys-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 6h11v9H3zM14 9h4l3 3v3h-7z' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='7' cy='17' r='2' fill='%23000'/%3E%3Ccircle cx='17' cy='17' r='2' fill='%23000'/%3E%3C/svg%3E"); }
 .dys-icon-pickup { --dys-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 10l8-6 8 6v10H4z M9 20v-6h6v6' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E"); }
 
+:is(.dys-picker,#dys-x#dys-y) .dys-place { display: flex; align-items: center; gap: 8px; margin: 0 0 var(--dys-gap, 12px) !important; padding: 0; font-size: .95em; overflow-wrap: anywhere; }
+:is(.dys-picker,#dys-x#dys-y) .dys-place[hidden] { display: none !important; }
+.dys-after-method .dys-place { margin-top: -4px !important; }
+.dys-place-icon { width: 20px; height: 20px; flex: none; background: currentColor; -webkit-mask: var(--dys-icon) center / contain no-repeat; mask: var(--dys-icon) center / contain no-repeat; }
+
 /* switch */
 .dys-mode-switch .dys-modes { display: inline-flex; flex-wrap: nowrap; padding: 4px; gap: 4px; border: 1px solid var(--dys-border); border-radius: calc(var(--dys-radius-btn, var(--dys-radius)) + 4px); }
 .dys-mode-switch .dys-mode-note { display: none; }

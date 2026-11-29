@@ -40,6 +40,7 @@ add_action(
 		// Module => feature that can be switched off in Settings → Features (null = always on).
 		$modules = array(
 			'schedule'         => null,
+			'locks'            => null,
 			'occupancy'        => null,
 			'availability'     => null,
 			'pickup'           => null,

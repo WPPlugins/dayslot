@@ -15,7 +15,7 @@ define( 'DAYSLOT_OCC_CACHE', 'dayslot_occupancy' );
  * Raw bookings between two dates: array of array( id, date, slot, mode, location, status, kind ).
  * Add-ons add their own rows (calendar entries, external calendars) via `dayslot_occupancy_rows`.
  */
-function dayslot_booking_rows( $start, $end, $statuses = null ) {
+function dayslot_booking_rows( $start, $end, $statuses = null, $holds = false ) {
 	global $wpdb;
 	if ( null === $statuses ) {
 		$statuses = (array) dayslot_get_settings()['statuses'];
@@ -35,13 +35,14 @@ function dayslot_booking_rows( $start, $end, $statuses = null ) {
 		if ( $hpos ) {
 			$result = $wpdb->get_results( // phpcs:ignore WordPress.DB.DirectDatabaseQuery -- one light query, cached by the caller.
 				$wpdb->prepare(
-					'SELECT o.id AS id, o.status AS status, d.meta_value AS date, s.meta_value AS slot, m.meta_value AS mode, l.meta_value AS location, v.meta_value AS variant
+					'SELECT o.id AS id, o.status AS status, d.meta_value AS date, s.meta_value AS slot, m.meta_value AS mode, l.meta_value AS location, v.meta_value AS variant, h.meta_value AS hold
 					FROM %i o
 					INNER JOIN %i d ON d.order_id = o.id AND d.meta_key = %s
 					LEFT JOIN %i s ON s.order_id = o.id AND s.meta_key = %s
 					LEFT JOIN %i m ON m.order_id = o.id AND m.meta_key = %s
 					LEFT JOIN %i l ON l.order_id = o.id AND l.meta_key = %s
 					LEFT JOIN %i v ON v.order_id = o.id AND v.meta_key = %s
+					LEFT JOIN %i h ON h.order_id = o.id AND h.meta_key = %s
 					WHERE o.type = %s AND d.meta_value BETWEEN %s AND %s',
 					$wpdb->prefix . 'wc_orders',
 					$wpdb->prefix . 'wc_orders_meta',
@@ -54,6 +55,8 @@ function dayslot_booking_rows( $start, $end, $statuses = null ) {
 					DAYSLOT_LOCATION_META,
 					$wpdb->prefix . 'wc_orders_meta',
 					DAYSLOT_VARIANT_META,
+					$wpdb->prefix . 'wc_orders_meta',
+					DAYSLOT_HOLD_META,
 					'shop_order',
 					$start,
 					$end
@@ -63,13 +66,14 @@ function dayslot_booking_rows( $start, $end, $statuses = null ) {
 		} else {
 			$result = $wpdb->get_results( // phpcs:ignore WordPress.DB.DirectDatabaseQuery -- one light query, cached by the caller.
 				$wpdb->prepare(
-					'SELECT p.ID AS id, p.post_status AS status, d.meta_value AS date, s.meta_value AS slot, m.meta_value AS mode, l.meta_value AS location, v.meta_value AS variant
+					'SELECT p.ID AS id, p.post_status AS status, d.meta_value AS date, s.meta_value AS slot, m.meta_value AS mode, l.meta_value AS location, v.meta_value AS variant, h.meta_value AS hold
 					FROM %i p
 					INNER JOIN %i d ON d.post_id = p.ID AND d.meta_key = %s
 					LEFT JOIN %i s ON s.post_id = p.ID AND s.meta_key = %s
 					LEFT JOIN %i m ON m.post_id = p.ID AND m.meta_key = %s
 					LEFT JOIN %i l ON l.post_id = p.ID AND l.meta_key = %s
 					LEFT JOIN %i v ON v.post_id = p.ID AND v.meta_key = %s
+					LEFT JOIN %i h ON h.post_id = p.ID AND h.meta_key = %s
 					WHERE p.post_type = %s AND d.meta_value BETWEEN %s AND %s',
 					$wpdb->posts,
 					$wpdb->postmeta,
@@ -82,6 +86,8 @@ function dayslot_booking_rows( $start, $end, $statuses = null ) {
 					DAYSLOT_LOCATION_META,
 					$wpdb->postmeta,
 					DAYSLOT_VARIANT_META,
+					$wpdb->postmeta,
+					DAYSLOT_HOLD_META,
 					'shop_order',
 					$start,
 					$end
@@ -90,8 +96,13 @@ function dayslot_booking_rows( $start, $end, $statuses = null ) {
 			);
 		}
 		foreach ( (array) $result as $row ) {
+			$hold = 0;
 			if ( ! isset( $wanted[ $row['status'] ] ) ) {
-				continue;
+				// Waiting for payment: the place is kept for a while.
+				$hold = $holds ? (int) $row['hold'] : 0;
+				if ( ! dayslot_hold_counts( preg_replace( '/^wc-/', '', (string) $row['status'] ), $hold ) ) {
+					continue;
+				}
 			}
 			$rows[] = array(
 				'kind'     => 'order',
@@ -102,6 +113,7 @@ function dayslot_booking_rows( $start, $end, $statuses = null ) {
 				'location' => (string) $row['location'],
 				'variant'  => (string) $row['variant'],
 				'status'   => substr( (string) $row['status'], 3 ),
+				'hold'     => $hold,
 			);
 		}
 	}
@@ -165,17 +177,26 @@ function dayslot_occupancy_all() {
 	}
 	list( $start, $end ) = dayslot_occupancy_window();
 	$cached              = get_transient( DAYSLOT_OCC_CACHE );
-	if ( is_array( $cached ) && isset( $cached['start'], $cached['end'], $cached['data'] ) && $cached['start'] === $start && $cached['end'] === $end ) {
+	if ( is_array( $cached ) && isset( $cached['start'], $cached['end'], $cached['data'] ) && $cached['start'] === $start && $cached['end'] === $end && ( empty( $cached['until'] ) || $cached['until'] > time() ) ) {
 		$dayslot_occ_memo = $cached['data'];
 		return $dayslot_occ_memo;
 	}
-	$dayslot_occ_memo = dayslot_aggregate_rows( dayslot_booking_rows( $start, $end ) );
+	$rows             = dayslot_booking_rows( $start, $end, null, true );
+	$dayslot_occ_memo = dayslot_aggregate_rows( $rows );
+	$holds            = array();
+	foreach ( $rows as $row ) {
+		if ( ! empty( $row['hold'] ) ) {
+			$holds[] = (int) $row['hold'];
+		}
+	}
 	set_transient(
 		DAYSLOT_OCC_CACHE,
 		array(
 			'start' => $start,
 			'end'   => $end,
 			'data'  => $dayslot_occ_memo,
+			// Counted again when the first place held for an unpaid order becomes free.
+			'until' => $holds ? min( $holds ) : 0,
 		),
 		12 * HOUR_IN_SECONDS
 	);
@@ -202,7 +223,7 @@ function dayslot_occupancy( $date, $ctx = array() ) {
 	if ( $date >= $start && $date <= $end ) {
 		$all = dayslot_occupancy_all();
 	} else {
-		$all = dayslot_aggregate_rows( dayslot_booking_rows( $date, $date ) );
+		$all = dayslot_aggregate_rows( dayslot_booking_rows( $date, $date, null, true ) );
 	}
 	$pool = dayslot_pool_key( $ctx );
 	$occ  = isset( $all[ $date ][ $pool ] ) ? $all[ $date ][ $pool ] : array(
@@ -212,7 +233,7 @@ function dayslot_occupancy( $date, $ctx = array() ) {
 
 	if ( $ctx['exclude_order'] ) {
 		$order = wc_get_order( $ctx['exclude_order'] );
-		if ( $order && $order->get_meta( DAYSLOT_META ) === $date && in_array( $order->get_status(), (array) dayslot_get_settings()['statuses'], true ) ) {
+		if ( $order && $order->get_meta( DAYSLOT_META ) === $date && dayslot_order_takes_place( $order ) ) {
 			$c = dayslot_order_choice( $order );
 			if ( dayslot_pool_key( dayslot_ctx_for_choice( $c ) ) === $pool ) {
 				$occ['total'] = max( 0, $occ['total'] - 1 );

@@ -4437,3 +4437,351 @@ msgstr "nota aggiunta"
 msgid "Changed in the phone app by %s."
 msgstr "Modificato nell'app per il telefono da %s."
 
+msgid "+ New order"
+msgstr "+ Nuovo ordine"
+
+msgid "New order"
+msgstr "Nuovo ordine"
+
+msgid "Make the order"
+msgstr "Crea l'ordine"
+
+msgid "Saving…"
+msgstr "Salvataggio…"
+
+msgid "The order is made. The time is taken."
+msgstr "L'ordine è creato. L'orario è occupato."
+
+msgid "Show the order"
+msgstr "Mostra l'ordine"
+
+msgid "Send the payment link"
+msgstr "Invia il link di pagamento"
+
+msgid "+ Product"
+msgstr "+ Prodotto"
+
+msgid "+ Own line"
+msgstr "+ Riga libera"
+
+msgid "What is it? (e.g. balloon set by phone)"
+msgstr "Che cos'è? (es. set di palloncini per telefono)"
+
+msgid "Product name or SKU"
+msgstr "Nome del prodotto o SKU"
+
+msgid "in stock: %1$s"
+msgstr "disponibili: %1$s"
+
+msgid "out of stock"
+msgstr "esaurito"
+
+msgid "Day and time"
+msgstr "Giorno e orario"
+
+msgid "Flat, floor, door code"
+msgstr "Interno, piano, codice porta"
+
+msgid "Write the address to see the times and the delivery price."
+msgstr "Scrivi l'indirizzo per vedere gli orari e il prezzo di consegna."
+
+msgid "Own delivery price"
+msgstr "Prezzo di consegna libero"
+
+msgid "empty = counted automatically"
+msgstr "vuoto = calcolato da solo"
+
+msgid "Note to the order (the customer sees it)"
+msgstr "Nota dell'ordine (la vede il cliente)"
+
+msgid "not chosen"
+msgstr "non scelto"
+
+msgid "Already paid"
+msgstr "Già pagato"
+
+msgid "Send the customer the order e-mail"
+msgstr "Invia al cliente l'e-mail dell'ordine"
+
+msgid "Send the customer an e-mail with the payment link"
+msgstr "Invia al cliente un'e-mail con il link di pagamento"
+
+msgid "Add at least one product."
+msgstr "Aggiungi almeno un prodotto."
+
+msgid "Choose the time."
+msgstr "Scegli l'orario."
+
+msgid "Leave without saving the order?"
+msgstr "Uscire senza salvare l'ordine?"
+
+msgid "Owner: everything. Manager: prices, new orders, orders, messages, changing dates and statuses, but not closing days. Courier: the orders with address and phone, \"Mark as completed\", without prices. You can tick every right separately afterwards."
+msgstr "Proprietario: tutto. Responsabile: prezzi, nuovi ordini, ordini, messaggi, cambio di date e stati, ma senza chiudere i giorni. Corriere: gli ordini con indirizzo e telefono, \"Segna come completato\", senza prezzi. Poi puoi spuntare ogni permesso separatamente."
+
+msgid "An e-mail can only be sent to the address of the order."
+msgstr "Un'e-mail può essere inviata solo all'indirizzo dell'ordine."
+
+msgid "Too many e-mails today. Try again tomorrow."
+msgstr "Troppe e-mail oggi. Riprova domani."
+
+msgid "This order can't be marked as completed."
+msgstr "Questo ordine non può essere segnato come completato."
+
+msgid "One of the products is no longer available."
+msgstr "Uno dei prodotti non è più disponibile."
+
+msgid "Not enough in stock: %s"
+msgstr "Scorte insufficienti: %s"
+
+msgid "Order made in the phone app by %s."
+msgstr "Ordine creato nell'app per il telefono da %s."
+
+msgid "order made"
+msgstr "ordine creato"
+
+msgid "Make new orders"
+msgstr "Creare nuovi ordini"
+
+msgid "Unpaid orders keep the place"
+msgstr "Gli ordini non pagati tengono il posto"
+
+msgid "While a customer is paying, nobody else can take the same last place. After this time an unpaid order frees it. 0 = only for a moment, while the order is being placed."
+msgstr "Mentre un cliente paga, nessun altro può prendere lo stesso ultimo posto. Dopo questo tempo un ordine non pagato lo libera. 0 = solo un momento, durante l'invio dell'ordine."
+
+msgid "Many people are booking this day right now. Please try again in a moment."
+msgstr "Molte persone stanno prenotando questo giorno. Riprova tra un momento."
+
+msgid "Dayslot – Delivery Date, Time Slots & Pickup for WooCommerce"
+msgstr "Dayslot – data di consegna, fasce orarie e ritiro per WooCommerce"
+
+msgid "Customers choose delivery or pickup, a date and a time at checkout (classic and block). Prices per time option and day type, daily and per-window limits, holidays and an order calendar with Google / Apple calendar sync."
+msgstr "I clienti scelgono consegna o ritiro, una data e un orario al checkout (classico e a blocchi). Prezzi per opzione oraria e tipo di giorno, limiti giornalieri e per fascia, festività e un calendario ordini sincronizzato con Google / Apple Calendar."
+
+msgid "Creonix"
+msgstr "Creonix"
+
+msgid "https://creonix.pl"
+msgstr "https://creonix.pl"
+
+msgid "https://creonix.pl/"
+msgstr "https://creonix.pl/"
+
+msgid "This browser can't get notifications."
+msgstr "Questo browser non può ricevere notifiche."
+
+msgid "Notifications are on"
+msgstr "Le notifiche sono attive"
+
+msgid "This is how new orders will show on this phone."
+msgstr "Ecco come appariranno i nuovi ordini su questo telefono."
+
+msgid "New order #%s"
+msgstr "Nuovo ordine #%s"
+
+msgid "Order #%s cancelled"
+msgstr "Ordine #%s annullato"
+
+msgid "Order #%s: the customer changed the date"
+msgstr "Ordine #%s: il cliente ha cambiato la data"
+
+msgid "Deliveries: %1$s, pickups: %2$s."
+msgstr "Consegne: %1$s, ritiri: %2$s."
+
+msgid "First at %1$s — %2$s."
+msgstr "La prima alle %1$s — %2$s."
+
+msgid "Today's plan"
+msgstr "Il piano di oggi"
+
+msgid "Something changed in the orders."
+msgstr "Qualcosa è cambiato negli ordini."
+
+msgid "Statistics"
+msgstr "Statistiche"
+
+msgid "No internet: saved on this phone, it will be sent when the internet is back."
+msgstr "Niente internet: salvato su questo telefono, verrà inviato quando torna internet."
+
+msgid "Everything saved without internet is sent."
+msgstr "Tutto ciò che era salvato senza internet è stato inviato."
+
+msgid "No internet. The list is from %1$s."
+msgstr "Niente internet. L’elenco è delle %1$s."
+
+msgid "Marks waiting to be sent: %1$s"
+msgstr "Segni in attesa di invio: %1$s"
+
+msgid "On the way"
+msgstr "In viaggio"
+
+msgid "Delivered"
+msgstr "Consegnato"
+
+msgid "Not there"
+msgstr "Assente"
+
+msgid "Tell the customer you are on the way?"
+msgstr "Avvisare il cliente che sei in viaggio?"
+
+msgid "Hello {name}, I am on my way with your order. — {shop}"
+msgstr "Ciao {name}, sto arrivando con il tuo ordine. — {shop}"
+
+msgid "Route"
+msgstr "Percorso"
+
+msgid "Route of the day (stops: %1$s)"
+msgstr "Percorso del giorno (fermate: %1$s)"
+
+msgid "Open the whole route in Google Maps"
+msgstr "Apri tutto il percorso in Google Maps"
+
+msgid "Google Maps: stops %1$s–%2$s"
+msgstr "Google Maps: fermate %1$s–%2$s"
+
+msgid "Delivered %1$s of %2$s"
+msgstr "Consegnati %1$s su %2$s"
+
+msgid "pickups: %1$s"
+msgstr "ritiri: %1$s"
+
+msgid "The stops go by delivery time. Change the order with ▲ ▼ — the map follows it. The route starts where you are."
+msgstr "Le fermate seguono l’orario di consegna. Cambia l’ordine con ▲ ▼ — la mappa lo segue. Il percorso parte da dove sei."
+
+msgid "No deliveries with an address on this day."
+msgstr "Nessuna consegna con indirizzo in questo giorno."
+
+msgid "Notifications on this phone"
+msgstr "Notifiche su questo telefono"
+
+msgid "Get a notification about new orders, changes and the plan of the day."
+msgstr "Ricevi una notifica per nuovi ordini, modifiche e il piano del giorno."
+
+msgid "Notifications are on for this phone."
+msgstr "Le notifiche sono attive su questo telefono."
+
+msgid "Turn on notifications"
+msgstr "Attiva le notifiche"
+
+msgid "Turn off"
+msgstr "Disattiva"
+
+msgid "Send a test"
+msgstr "Invia una prova"
+
+msgid "Test sent — it comes in a few seconds."
+msgstr "Prova inviata — arriva tra pochi secondi."
+
+msgid "New orders"
+msgstr "Nuovi ordini"
+
+msgid "Cancelled orders and dates changed by customers"
+msgstr "Ordini annullati e date cambiate dai clienti"
+
+msgid "Plan of the day in the morning"
+msgstr "Piano del giorno al mattino"
+
+msgid "Plan of the day at"
+msgstr "Piano del giorno alle"
+
+msgid "Notifications are blocked for this site. Allow them in the settings of the phone or the browser."
+msgstr "Le notifiche sono bloccate per questo sito. Consentile nelle impostazioni del telefono o del browser."
+
+msgid "Notifications could not be turned on. Please try again."
+msgstr "Impossibile attivare le notifiche. Riprova."
+
+msgid "On iPhone, notifications work when the app is on the home screen: open this page in Safari, tap Share → Add to Home Screen, then open the app from there."
+msgstr "Su iPhone le notifiche funzionano quando l’app è nella schermata Home: apri questa pagina in Safari, tocca Condividi → Aggiungi alla schermata Home, poi apri l’app da lì."
+
+msgid "Phones with notifications for this person: %1$s"
+msgstr "Telefoni con notifiche per questa persona: %1$s"
+
+msgid "This week"
+msgstr "Questa settimana"
+
+msgid "This month"
+msgstr "Questo mese"
+
+msgid "Last month"
+msgstr "Il mese scorso"
+
+msgid "3 months"
+msgstr "3 mesi"
+
+msgid "Next 30 days"
+msgstr "Prossimi 30 giorni"
+
+msgid "Delivery dates %1$s – %2$s"
+msgstr "Date di consegna %1$s – %2$s"
+
+msgid "delivery %1$s · pickup %2$s"
+msgstr "consegna %1$s · ritiro %2$s"
+
+msgid "Revenue"
+msgstr "Incasso"
+
+msgid "of it delivery %1$s"
+msgstr "di cui consegna %1$s"
+
+msgid "Average order"
+msgstr "Ordine medio"
+
+msgid "Cancelled"
+msgstr "Annullati"
+
+msgid "not paid yet: %1$s"
+msgstr "non ancora pagati: %1$s"
+
+msgid "Busiest days of the week"
+msgstr "Giorni della settimana più pieni"
+
+msgid "Most chosen times"
+msgstr "Orari più scelti"
+
+msgid "Top products"
+msgstr "Prodotti più venduti"
+
+msgid "Own entries (not counted above): %1$s"
+msgstr "Voci personali (non contate sopra): %1$s"
+
+msgid "Counted by the delivery date. Revenue = paid orders minus refunds."
+msgstr "Contato per data di consegna. Incasso = ordini pagati meno rimborsi."
+
+msgid "Customer not there"
+msgstr "Cliente assente"
+
+msgid "Mark removed"
+msgstr "Segno rimosso"
+
+msgid "%1$s (phone app, %2$s)."
+msgstr "%1$s (app del telefono, %2$s)."
+
+msgid "Please check the dates."
+msgstr "Controlla le date."
+
+msgid "See the statistics (orders, revenue)"
+msgstr "Vedere le statistiche (ordini, incasso)"
+
+msgid "Parts of the app"
+msgstr "Parti dell’app"
+
+msgid "Courier's route"
+msgstr "Percorso del corriere"
+
+msgid "Route of the day in Google Maps and the marks \"On the way\", \"Delivered\", \"Not there\"."
+msgstr "Percorso del giorno in Google Maps e i segni «In viaggio», «Consegnato», «Assente»."
+
+msgid "Works without internet"
+msgstr "Funziona senza internet"
+
+msgid "The phone keeps the last list of orders and sends the marks later."
+msgstr "Il telefono conserva l’ultimo elenco di ordini e invia i segni più tardi."
+
+msgid "Notifications on the phone"
+msgstr "Notifiche sul telefono"
+
+msgid "New and cancelled orders, dates changed by customers, plan of the day."
+msgstr "Ordini nuovi e annullati, date cambiate dai clienti, piano del giorno."
+
+msgid "Orders, revenue and the busiest days, for people with this right."
+msgstr "Ordini, incasso e giorni più pieni, per chi ha questo permesso."
+

@@ -138,7 +138,7 @@ function dayslot_settings_tabs() {
 	$tabs = array(
 		'general'    => array(
 			'title' => __( 'General', 'dayslot' ),
-			'keys'  => array( 'max_per_day', 'min_days', 'max_days', 'closed_weekdays', 'blocked_dates', 'holidays', 'holiday_country', 'statuses', 'notify_customer' ),
+			'keys'  => array( 'max_per_day', 'min_days', 'max_days', 'closed_weekdays', 'blocked_dates', 'holidays', 'holiday_country', 'statuses', 'hold_minutes', 'notify_customer' ),
 		),
 		'delivery'   => array(
 			'title' => __( 'Delivery options & prices', 'dayslot' ),
@@ -247,6 +247,10 @@ function dayslot_sanitize_settings( $input ) {
 			case 'min_days':
 			case 'slot_prep_minutes':
 				$out[ $key ] = isset( $input[ $key ] ) ? absint( $input[ $key ] ) : 0;
+				break;
+
+			case 'hold_minutes':
+				$out[ $key ] = isset( $input[ $key ] ) ? min( 1440, absint( $input[ $key ] ) ) : 30;
 				break;
 
 			case 'max_days':
@@ -569,6 +573,13 @@ function dayslot_render_general_tab( $s ) {
 					</label>
 				<?php endforeach; ?>
 				<p class="description"><?php esc_html_e( 'Only these orders count toward limits. Cancelled and refunded orders free the date again.', 'dayslot' ); ?></p>
+			</td>
+		</tr>
+		<tr>
+			<th scope="row"><label for="dayslot_hold"><?php esc_html_e( 'Unpaid orders keep the place', 'dayslot' ); ?></label></th>
+			<td>
+				<input type="number" min="0" max="1440" id="dayslot_hold" name="dayslot_settings[hold_minutes]" value="<?php echo esc_attr( $s['hold_minutes'] ); ?>" class="small-text"> <?php esc_html_e( 'minutes', 'dayslot' ); ?>
+				<p class="description"><?php esc_html_e( 'While a customer is paying, nobody else can take the same last place. After this time an unpaid order frees it. 0 = only for a moment, while the order is being placed.', 'dayslot' ); ?></p>
 			</td>
 		</tr>
 		<tr>

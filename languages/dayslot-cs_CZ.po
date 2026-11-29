@@ -4437,3 +4437,351 @@ msgstr "poznámka přidána"
 msgid "Changed in the phone app by %s."
 msgstr "Změněno v aplikaci do telefonu: %s."
 
+msgid "+ New order"
+msgstr "+ Nová objednávka"
+
+msgid "New order"
+msgstr "Nová objednávka"
+
+msgid "Make the order"
+msgstr "Vytvořit objednávku"
+
+msgid "Saving…"
+msgstr "Ukládám…"
+
+msgid "The order is made. The time is taken."
+msgstr "Objednávka je vytvořena. Čas je obsazen."
+
+msgid "Show the order"
+msgstr "Zobrazit objednávku"
+
+msgid "Send the payment link"
+msgstr "Poslat odkaz k platbě"
+
+msgid "+ Product"
+msgstr "+ Produkt"
+
+msgid "+ Own line"
+msgstr "+ Vlastní položka"
+
+msgid "What is it? (e.g. balloon set by phone)"
+msgstr "Co to je? (např. sada balónků po telefonu)"
+
+msgid "Product name or SKU"
+msgstr "Název produktu nebo SKU"
+
+msgid "in stock: %1$s"
+msgstr "skladem: %1$s"
+
+msgid "out of stock"
+msgstr "není skladem"
+
+msgid "Day and time"
+msgstr "Den a čas"
+
+msgid "Flat, floor, door code"
+msgstr "Byt, patro, kód dveří"
+
+msgid "Write the address to see the times and the delivery price."
+msgstr "Napište adresu, abyste viděli časy a cenu doručení."
+
+msgid "Own delivery price"
+msgstr "Vlastní cena doručení"
+
+msgid "empty = counted automatically"
+msgstr "prázdné = spočítá se sama"
+
+msgid "Note to the order (the customer sees it)"
+msgstr "Poznámka k objednávce (zákazník ji vidí)"
+
+msgid "not chosen"
+msgstr "nevybráno"
+
+msgid "Already paid"
+msgstr "Již zaplaceno"
+
+msgid "Send the customer the order e-mail"
+msgstr "Poslat zákazníkovi e-mail o objednávce"
+
+msgid "Send the customer an e-mail with the payment link"
+msgstr "Poslat zákazníkovi e-mail s odkazem k platbě"
+
+msgid "Add at least one product."
+msgstr "Přidejte alespoň jeden produkt."
+
+msgid "Choose the time."
+msgstr "Vyberte čas."
+
+msgid "Leave without saving the order?"
+msgstr "Odejít bez uložení objednávky?"
+
+msgid "Owner: everything. Manager: prices, new orders, orders, messages, changing dates and statuses, but not closing days. Courier: the orders with address and phone, \"Mark as completed\", without prices. You can tick every right separately afterwards."
+msgstr "Majitel: vše. Manažer: ceny, nové objednávky, objednávky, zprávy, změna termínů a stavů, ale bez zavírání dnů. Kurýr: objednávky s adresou a telefonem, „Označit jako dokončené“, bez cen. Každé oprávnění pak můžete zaškrtnout zvlášť."
+
+msgid "An e-mail can only be sent to the address of the order."
+msgstr "E-mail lze poslat jen na adresu z objednávky."
+
+msgid "Too many e-mails today. Try again tomorrow."
+msgstr "Dnes příliš mnoho e-mailů. Zkuste to zítra."
+
+msgid "This order can't be marked as completed."
+msgstr "Tuto objednávku nelze označit jako dokončenou."
+
+msgid "One of the products is no longer available."
+msgstr "Jeden z produktů už není k dispozici."
+
+msgid "Not enough in stock: %s"
+msgstr "Nedostatek na skladě: %s"
+
+msgid "Order made in the phone app by %s."
+msgstr "Objednávka vytvořena v aplikaci do telefonu: %s."
+
+msgid "order made"
+msgstr "objednávka vytvořena"
+
+msgid "Make new orders"
+msgstr "Vytvářet nové objednávky"
+
+msgid "Unpaid orders keep the place"
+msgstr "Nezaplacené objednávky drží místo"
+
+msgid "While a customer is paying, nobody else can take the same last place. After this time an unpaid order frees it. 0 = only for a moment, while the order is being placed."
+msgstr "Když zákazník platí, nikdo jiný nemůže obsadit totéž poslední místo. Po této době ho nezaplacená objednávka uvolní. 0 = jen na okamžik při odesílání objednávky."
+
+msgid "Many people are booking this day right now. Please try again in a moment."
+msgstr "Tento den teď rezervuje více lidí. Zkuste to za chvíli."
+
+msgid "Dayslot – Delivery Date, Time Slots & Pickup for WooCommerce"
+msgstr "Dayslot – datum doručení, časová okna a vyzvednutí pro WooCommerce"
+
+msgid "Customers choose delivery or pickup, a date and a time at checkout (classic and block). Prices per time option and day type, daily and per-window limits, holidays and an order calendar with Google / Apple calendar sync."
+msgstr "Zákazníci si v pokladně (klasické i blokové) vyberou doručení nebo vyzvednutí, datum a čas. Ceny podle časové možnosti a typu dne, denní limity a limity na okno, svátky a kalendář objednávek se synchronizací s kalendáři Google / Apple."
+
+msgid "Creonix"
+msgstr "Creonix"
+
+msgid "https://creonix.pl"
+msgstr "https://creonix.pl"
+
+msgid "https://creonix.pl/"
+msgstr "https://creonix.pl/"
+
+msgid "This browser can't get notifications."
+msgstr "Tento prohlížeč nemůže dostávat oznámení."
+
+msgid "Notifications are on"
+msgstr "Oznámení jsou zapnutá"
+
+msgid "This is how new orders will show on this phone."
+msgstr "Takto se budou nové objednávky zobrazovat na tomto telefonu."
+
+msgid "New order #%s"
+msgstr "Nová objednávka #%s"
+
+msgid "Order #%s cancelled"
+msgstr "Objednávka #%s zrušena"
+
+msgid "Order #%s: the customer changed the date"
+msgstr "Objednávka #%s: zákazník změnil datum"
+
+msgid "Deliveries: %1$s, pickups: %2$s."
+msgstr "Doručení: %1$s, odběry: %2$s."
+
+msgid "First at %1$s — %2$s."
+msgstr "První v %1$s — %2$s."
+
+msgid "Today's plan"
+msgstr "Plán na dnešek"
+
+msgid "Something changed in the orders."
+msgstr "V objednávkách se něco změnilo."
+
+msgid "Statistics"
+msgstr "Statistiky"
+
+msgid "No internet: saved on this phone, it will be sent when the internet is back."
+msgstr "Bez internetu: uloženo v tomto telefonu, odešle se, až bude internet zpět."
+
+msgid "Everything saved without internet is sent."
+msgstr "Vše uložené bez internetu bylo odesláno."
+
+msgid "No internet. The list is from %1$s."
+msgstr "Bez internetu. Seznam je z %1$s."
+
+msgid "Marks waiting to be sent: %1$s"
+msgstr "Značky čekající na odeslání: %1$s"
+
+msgid "On the way"
+msgstr "Na cestě"
+
+msgid "Delivered"
+msgstr "Doručeno"
+
+msgid "Not there"
+msgstr "Nezastižen"
+
+msgid "Tell the customer you are on the way?"
+msgstr "Napsat zákazníkovi, že jste na cestě?"
+
+msgid "Hello {name}, I am on my way with your order. — {shop}"
+msgstr "Dobrý den {name}, jsem na cestě s vaší objednávkou. — {shop}"
+
+msgid "Route"
+msgstr "Trasa"
+
+msgid "Route of the day (stops: %1$s)"
+msgstr "Trasa dne (zastávky: %1$s)"
+
+msgid "Open the whole route in Google Maps"
+msgstr "Otevřít celou trasu v Mapách Google"
+
+msgid "Google Maps: stops %1$s–%2$s"
+msgstr "Mapy Google: zastávky %1$s–%2$s"
+
+msgid "Delivered %1$s of %2$s"
+msgstr "Doručeno %1$s z %2$s"
+
+msgid "pickups: %1$s"
+msgstr "odběry: %1$s"
+
+msgid "The stops go by delivery time. Change the order with ▲ ▼ — the map follows it. The route starts where you are."
+msgstr "Zastávky jsou podle času doručení. Pořadí změníte pomocí ▲ ▼ — mapa ho následuje. Trasa začíná tam, kde jste."
+
+msgid "No deliveries with an address on this day."
+msgstr "Tento den nejsou žádná doručení s adresou."
+
+msgid "Notifications on this phone"
+msgstr "Oznámení na tomto telefonu"
+
+msgid "Get a notification about new orders, changes and the plan of the day."
+msgstr "Dostávejte oznámení o nových objednávkách, změnách a plánu dne."
+
+msgid "Notifications are on for this phone."
+msgstr "Oznámení jsou na tomto telefonu zapnutá."
+
+msgid "Turn on notifications"
+msgstr "Zapnout oznámení"
+
+msgid "Turn off"
+msgstr "Vypnout"
+
+msgid "Send a test"
+msgstr "Poslat test"
+
+msgid "Test sent — it comes in a few seconds."
+msgstr "Test odeslán — přijde za pár sekund."
+
+msgid "New orders"
+msgstr "Nové objednávky"
+
+msgid "Cancelled orders and dates changed by customers"
+msgstr "Zrušené objednávky a data změněná zákazníky"
+
+msgid "Plan of the day in the morning"
+msgstr "Plán dne ráno"
+
+msgid "Plan of the day at"
+msgstr "Plán dne v"
+
+msgid "Notifications are blocked for this site. Allow them in the settings of the phone or the browser."
+msgstr "Oznámení jsou pro tento web zablokovaná. Povolte je v nastavení telefonu nebo prohlížeče."
+
+msgid "Notifications could not be turned on. Please try again."
+msgstr "Oznámení se nepodařilo zapnout. Zkuste to prosím znovu."
+
+msgid "On iPhone, notifications work when the app is on the home screen: open this page in Safari, tap Share → Add to Home Screen, then open the app from there."
+msgstr "Na iPhonu oznámení fungují, když je aplikace na ploše: otevřete tuto stránku v Safari, klepněte na Sdílet → Přidat na plochu a pak aplikaci otevírejte odtud."
+
+msgid "Phones with notifications for this person: %1$s"
+msgstr "Telefony s oznámeními této osoby: %1$s"
+
+msgid "This week"
+msgstr "Tento týden"
+
+msgid "This month"
+msgstr "Tento měsíc"
+
+msgid "Last month"
+msgstr "Minulý měsíc"
+
+msgid "3 months"
+msgstr "3 měsíce"
+
+msgid "Next 30 days"
+msgstr "Příštích 30 dní"
+
+msgid "Delivery dates %1$s – %2$s"
+msgstr "Data doručení %1$s – %2$s"
+
+msgid "delivery %1$s · pickup %2$s"
+msgstr "doručení %1$s · odběr %2$s"
+
+msgid "Revenue"
+msgstr "Tržby"
+
+msgid "of it delivery %1$s"
+msgstr "z toho doprava %1$s"
+
+msgid "Average order"
+msgstr "Průměrná objednávka"
+
+msgid "Cancelled"
+msgstr "Zrušené"
+
+msgid "not paid yet: %1$s"
+msgstr "zatím nezaplacené: %1$s"
+
+msgid "Busiest days of the week"
+msgstr "Nejrušnější dny v týdnu"
+
+msgid "Most chosen times"
+msgstr "Nejčastěji volené časy"
+
+msgid "Top products"
+msgstr "Nejprodávanější produkty"
+
+msgid "Own entries (not counted above): %1$s"
+msgstr "Vlastní záznamy (výše nezapočítané): %1$s"
+
+msgid "Counted by the delivery date. Revenue = paid orders minus refunds."
+msgstr "Počítáno podle data doručení. Tržby = zaplacené objednávky minus vrácené peníze."
+
+msgid "Customer not there"
+msgstr "Zákazník nezastižen"
+
+msgid "Mark removed"
+msgstr "Značka odstraněna"
+
+msgid "%1$s (phone app, %2$s)."
+msgstr "%1$s (aplikace v telefonu, %2$s)."
+
+msgid "Please check the dates."
+msgstr "Zkontrolujte prosím data."
+
+msgid "See the statistics (orders, revenue)"
+msgstr "Vidí statistiky (objednávky, tržby)"
+
+msgid "Parts of the app"
+msgstr "Části aplikace"
+
+msgid "Courier's route"
+msgstr "Trasa kurýra"
+
+msgid "Route of the day in Google Maps and the marks \"On the way\", \"Delivered\", \"Not there\"."
+msgstr "Trasa dne v Mapách Google a značky „Na cestě“, „Doručeno“, „Nezastižen“."
+
+msgid "Works without internet"
+msgstr "Funguje bez internetu"
+
+msgid "The phone keeps the last list of orders and sends the marks later."
+msgstr "Telefon si ponechá poslední seznam objednávek a značky odešle později."
+
+msgid "Notifications on the phone"
+msgstr "Oznámení v telefonu"
+
+msgid "New and cancelled orders, dates changed by customers, plan of the day."
+msgstr "Nové a zrušené objednávky, data změněná zákazníky, plán dne."
+
+msgid "Orders, revenue and the busiest days, for people with this right."
+msgstr "Objednávky, tržby a nejrušnější dny — pro osoby s tímto právem."
+
