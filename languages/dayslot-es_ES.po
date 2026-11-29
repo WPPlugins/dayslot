@@ -4785,3 +4785,30 @@ msgstr "Pedidos nuevos y cancelados, fechas cambiadas por los clientes, plan del
 msgid "Orders, revenue and the busiest days, for people with this right."
 msgstr "Pedidos, ingresos y días con más pedidos, para quienes tengan este permiso."
 
+msgid "Instagram"
+msgstr "Instagram"
+
+msgid "Instagram profile (optional)"
+msgstr "Perfil de Instagram (opcional)"
+
+msgid "@name"
+msgstr "@nombre"
+
+msgid "Text copied — paste it in the Instagram chat."
+msgstr "Texto copiado: pégalo en el chat de Instagram."
+
+msgid "Mark as paid"
+msgstr "Marcar como pagado"
+
+msgid "Not paid yet"
+msgstr "Aún no pagado"
+
+msgid "Marked as paid."
+msgstr "Marcado como pagado."
+
+msgid "Marked as paid in the phone app by %s."
+msgstr "Marcado como pagado en la app por %s."
+
+msgid "Marked as not paid in the phone app by %s."
+msgstr "Marcado como no pagado en la app por %s."
+

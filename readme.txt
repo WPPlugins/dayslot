@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.4.0
+Stable tag: 1.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -208,6 +208,11 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 
 == Changelog ==
 
+= 1.4.1 =
+* Pro: Phone app — "Mark as paid" for shops where customers pay directly (cash, transfer): unpaid orders get a badge, one tap marks them paid (with Undo); orders paid on delivery or by transfer count as unpaid until marked or completed.
+* Pro: Phone app — Instagram button in the message box: the text is copied and the customer's Instagram chat (or Direct) opens.
+* Pro: Phone app — saving answers at once: e-mails go out right after the answer, so nobody waits for the mail server; switching notifications on is faster.
+
 = 1.4.0 =
 * Pro: Phone app — the courier's day: "Route of the day" with all deliveries in the order of their time, the whole route in Google Maps with one tap, the order of stops changed with ▲ ▼; marks "On the way" (with a ready SMS to the customer), "Delivered" and "Not there", saved on the order.
 * Pro: Phone app — works without internet: the last list of orders opens, marks are kept on the phone and sent by themselves when the internet is back.
@@ -354,6 +359,9 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 * First release as Dayslot (previously "Delivery & Event Date Calendar"): delivery or pickup, date and time at checkout, price table per day type, limits, holidays, delivery calendar, .ics link, setup wizard, 10 translations.
 
 == Upgrade Notice ==
+
+= 1.4.1 =
+Pro: "Mark as paid" and an Instagram button in the phone app; saving in the app is faster.
 
 = 1.4.0 =
 Pro: courier's route, notifications on the phone, offline list and statistics in the phone app.

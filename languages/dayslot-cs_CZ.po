@@ -4785,3 +4785,30 @@ msgstr "Nové a zrušené objednávky, data změněná zákazníky, plán dne."
 msgid "Orders, revenue and the busiest days, for people with this right."
 msgstr "Objednávky, tržby a nejrušnější dny — pro osoby s tímto právem."
 
+msgid "Instagram"
+msgstr "Instagram"
+
+msgid "Instagram profile (optional)"
+msgstr "Profil na Instagramu (nepovinné)"
+
+msgid "@name"
+msgstr "@jméno"
+
+msgid "Text copied — paste it in the Instagram chat."
+msgstr "Text zkopírován — vložte ho do chatu na Instagramu."
+
+msgid "Mark as paid"
+msgstr "Označit jako zaplaceno"
+
+msgid "Not paid yet"
+msgstr "Zatím nezaplaceno"
+
+msgid "Marked as paid."
+msgstr "Označeno jako zaplaceno."
+
+msgid "Marked as paid in the phone app by %s."
+msgstr "Označeno jako zaplaceno v aplikaci (%s)."
+
+msgid "Marked as not paid in the phone app by %s."
+msgstr "Označeno jako nezaplaceno v aplikaci (%s)."
+

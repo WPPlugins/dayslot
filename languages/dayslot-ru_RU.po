@@ -4785,3 +4785,30 @@ msgstr "Новые и отменённые заказы, даты, изменё�
 msgid "Orders, revenue and the busiest days, for people with this right."
 msgstr "Заказы, выручка и самые загруженные дни — для людей с этим правом."
 
+msgid "Instagram"
+msgstr "Instagram"
+
+msgid "Instagram profile (optional)"
+msgstr "Профиль в Instagram (необязательно)"
+
+msgid "@name"
+msgstr "@имя"
+
+msgid "Text copied — paste it in the Instagram chat."
+msgstr "Текст скопирован — вставьте его в чат Instagram."
+
+msgid "Mark as paid"
+msgstr "Отметить: оплачено"
+
+msgid "Not paid yet"
+msgstr "Ещё не оплачен"
+
+msgid "Marked as paid."
+msgstr "Отмечено как оплаченный."
+
+msgid "Marked as paid in the phone app by %s."
+msgstr "Отмечено как оплаченный в приложении (%s)."
+
+msgid "Marked as not paid in the phone app by %s."
+msgstr "Отмечено как неоплаченный в приложении (%s)."
+
