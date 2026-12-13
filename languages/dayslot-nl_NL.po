@@ -4812,3 +4812,216 @@ msgstr "In de app als betaald gemarkeerd door %s."
 msgid "Marked as not paid in the phone app by %s."
 msgstr "In de app als niet betaald gemarkeerd door %s."
 
+msgid "SMS from the site is not set up. Delivery calendar → Phone app → SMS from the site."
+msgstr "Sms vanaf de site is niet ingesteld. Bezorgkalender → Telefoon-app → Sms vanaf de site."
+
+msgid "No phone number or no text."
+msgstr "Geen telefoonnummer of geen tekst."
+
+msgid "The limit of SMS for today is reached. You can raise it on the Phone app page."
+msgstr "De sms-limiet voor vandaag is bereikt. Je kunt hem verhogen op de pagina Telefoon-app."
+
+msgid "The SMS was not sent: %s"
+msgstr "De sms is niet verzonden: %s"
+
+msgid "This order has no phone number."
+msgstr "Deze bestelling heeft geen telefoonnummer."
+
+msgid "SMS from the site"
+msgstr "Sms vanaf de site"
+
+msgid "With an account at an SMS service the site sends SMS by itself: the button \"SMS from the site\" in the app, and message templates set to go out automatically by SMS. Without it the app opens the messages on your phone and you tap Send."
+msgstr "Met een account bij een sms-dienst verstuurt de site zelf sms’jes: de knop ‘Sms versturen vanaf de site’ in de app, en berichtsjablonen die automatisch per sms verzonden worden. Zonder dit opent de app de berichten op je telefoon en tik je zelf op Versturen."
+
+msgid "Test SMS sent."
+msgstr "Test-sms verzonden."
+
+msgid "The test SMS was not sent."
+msgstr "De test-sms is niet verzonden."
+
+msgid "SMS service"
+msgstr "Sms-dienst"
+
+msgid "None — SMS from my phone only"
+msgstr "Geen — sms alleen vanaf mijn telefoon"
+
+msgid "SMSAPI.pl for Poland, SMSAPI.com or Twilio for other countries. The SMS are paid to the service from your own account."
+msgstr "SMSAPI.pl voor Polen, SMSAPI.com of Twilio voor andere landen. De sms’jes betaal je aan de dienst vanaf je eigen account."
+
+msgid "Twilio Account SID"
+msgstr "Twilio Account SID"
+
+msgid "Only for Twilio."
+msgstr "Alleen voor Twilio."
+
+msgid "Token / Auth token"
+msgstr "Token / Auth token"
+
+msgid "saved — leave empty to keep it"
+msgstr "opgeslagen — laat leeg om hem te houden"
+
+msgid "SMSAPI: Panel → API settings → OAuth tokens (with the right to send SMS). Twilio: Console → Account info."
+msgstr "SMSAPI: Panel → API-instellingen → OAuth-tokens (met het recht om sms te versturen). Twilio: Console → Account info."
+
+msgid "Sender"
+msgstr "Afzender"
+
+msgid "SMSAPI: a sender name approved in your panel (empty = their default). Twilio: your Twilio phone number, e.g. +15551234567."
+msgstr "SMSAPI: een afzendernaam die in je panel goedgekeurd is (leeg = de standaard). Twilio: je Twilio-telefoonnummer, bijv. +15551234567."
+
+msgid "At most SMS per day"
+msgstr "Hoogstens sms’jes per dag"
+
+msgid "A safety limit: a mistake can never send more than this in one day."
+msgstr "Een veiligheidslimiet: een fout kan nooit meer dan dit op één dag versturen."
+
+msgid "Test SMS to"
+msgstr "Test-sms naar"
+
+msgid "Save and send a test SMS"
+msgstr "Opslaan en een test-sms versturen"
+
+msgid "SMS from the site is on"
+msgstr "Sms vanaf de site staat aan"
+
+msgid "Last SMS"
+msgstr "Laatste sms’jes"
+
+msgid "sent"
+msgstr "verzonden"
+
+msgid "Test SMS from %s. SMS from the site works."
+msgstr "Test-sms van %s. Sms vanaf de site werkt."
+
+msgid "Write the text first."
+msgstr "Schrijf eerst de tekst."
+
+msgid "Send SMS from the site"
+msgstr "Sms versturen vanaf de site"
+
+msgid "SMS sent."
+msgstr "Sms verzonden."
+
+msgid "Remind me to write"
+msgstr "Herinner me eraan om te schrijven"
+
+msgid "In 1 hour"
+msgstr "Over 1 uur"
+
+msgid "This evening 18:00"
+msgstr "Vanavond 18:00"
+
+msgid "Tomorrow 9:00"
+msgstr "Morgen 9:00"
+
+msgid "Day before, 18:00"
+msgstr "Dag ervoor, 18:00"
+
+msgid "Own time"
+msgstr "Eigen tijd"
+
+msgid "Remind"
+msgstr "Herinneren"
+
+msgid "Choose a time in the future."
+msgstr "Kies een tijd in de toekomst."
+
+msgid "Reminders waiting"
+msgstr "Wachtende herinneringen"
+
+msgid "I will remind you: %1$s"
+msgstr "Ik herinner je eraan: %1$s"
+
+msgid "Reminders"
+msgstr "Herinneringen"
+
+msgid "Write"
+msgstr "Schrijven"
+
+msgid "Send by"
+msgstr "Versturen via"
+
+msgid "e-mail and SMS"
+msgstr "e-mail en sms"
+
+msgid "Evening reminder: tomorrow's customers without a message"
+msgstr "Avondherinnering: klanten van morgen zonder bericht"
+
+msgid "Evening reminder at"
+msgstr "Avondherinnering om"
+
+msgid "SMS, automatic"
+msgstr "Sms, automatisch"
+
+msgid "Too many reminders waiting. Remove some first."
+msgstr "Te veel wachtende herinneringen. Verwijder er eerst een paar."
+
+msgid "reminder"
+msgstr "herinnering"
+
+msgid "Reminder: write to the customer"
+msgstr "Herinnering: schrijf de klant"
+
+msgid "Tomorrow: %1$s orders, %2$s without a message yet. Tap to write to the customers."
+msgstr "Morgen: bestellingen %1$s, zonder bericht %2$s. Tik om de klanten te schrijven."
+
+msgid "Write to tomorrow's customers"
+msgstr "Schrijf de klanten van morgen"
+
+msgid "In %1$s h"
+msgstr "Over %1$s u"
+
+msgid "Today %1$s"
+msgstr "Vandaag %1$s"
+
+msgid "Tomorrow %1$s"
+msgstr "Morgen %1$s"
+
+msgid "%1$s d. before the delivery, %2$s"
+msgstr "%1$s d. voor de bezorging, %2$s"
+
+msgid "%1$s h before the delivery"
+msgstr "%1$s u voor de bezorging"
+
+msgid "Set up buttons"
+msgstr "Knoppen instellen"
+
+msgid "New button"
+msgstr "Nieuwe knop"
+
+msgid "Hours before the delivery time"
+msgstr "Uren voor de bezorgtijd"
+
+msgid "Days before the delivery, at a time"
+msgstr "Dagen voor de bezorging, op een tijd"
+
+msgid "In a few hours from now"
+msgstr "Over een paar uur"
+
+msgid "Today at a time"
+msgstr "Vandaag op een tijd"
+
+msgid "Tomorrow at a time"
+msgstr "Morgen op een tijd"
+
+msgid "How many"
+msgstr "Hoeveel"
+
+msgid "Add button"
+msgstr "Knop toevoegen"
+
+msgid "Back to the standard buttons"
+msgstr "Terug naar de standaardknoppen"
+
+msgid "Automatically, hours before the delivery time"
+msgstr "Automatisch, uren voor de bezorgtijd"
+
+msgid "Hours before"
+msgstr "Uren ervoor"
+
+msgid "%1$s h before the delivery time"
+msgstr "%1$s u voor de bezorgtijd"
+
+msgid "Automatic messages go by e-mail or by SMS from the site. WhatsApp and Instagram you send with one tap from the order."
+msgstr "Automatische berichten gaan per e-mail of per sms vanaf de site. WhatsApp en Instagram verstuur je met één tik vanuit de bestelling."
+

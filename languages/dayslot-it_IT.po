@@ -4812,3 +4812,216 @@ msgstr "Segnato come pagato nell’app da %s."
 msgid "Marked as not paid in the phone app by %s."
 msgstr "Segnato come non pagato nell’app da %s."
 
+msgid "SMS from the site is not set up. Delivery calendar → Phone app → SMS from the site."
+msgstr "Gli SMS dal sito non sono configurati. Calendario consegne → App per il telefono → SMS dal sito."
+
+msgid "No phone number or no text."
+msgstr "Nessun numero di telefono o nessun testo."
+
+msgid "The limit of SMS for today is reached. You can raise it on the Phone app page."
+msgstr "Il limite di SMS di oggi è stato raggiunto. Puoi aumentarlo nella pagina App per il telefono."
+
+msgid "The SMS was not sent: %s"
+msgstr "L’SMS non è stato inviato: %s"
+
+msgid "This order has no phone number."
+msgstr "Questo ordine non ha un numero di telefono."
+
+msgid "SMS from the site"
+msgstr "SMS dal sito"
+
+msgid "With an account at an SMS service the site sends SMS by itself: the button \"SMS from the site\" in the app, and message templates set to go out automatically by SMS. Without it the app opens the messages on your phone and you tap Send."
+msgstr "Con un account presso un servizio SMS, il sito invia gli SMS da solo: il pulsante «Invia SMS dal sito» nell’app e i modelli di messaggio inviati automaticamente via SMS. Senza, l’app apre i messaggi del tuo telefono e tu tocchi Invia."
+
+msgid "Test SMS sent."
+msgstr "SMS di prova inviato."
+
+msgid "The test SMS was not sent."
+msgstr "L’SMS di prova non è stato inviato."
+
+msgid "SMS service"
+msgstr "Servizio SMS"
+
+msgid "None — SMS from my phone only"
+msgstr "Nessuno — SMS solo dal mio telefono"
+
+msgid "SMSAPI.pl for Poland, SMSAPI.com or Twilio for other countries. The SMS are paid to the service from your own account."
+msgstr "SMSAPI.pl per la Polonia, SMSAPI.com o Twilio per gli altri paesi. Gli SMS si pagano al servizio dal tuo account."
+
+msgid "Twilio Account SID"
+msgstr "Twilio Account SID"
+
+msgid "Only for Twilio."
+msgstr "Solo per Twilio."
+
+msgid "Token / Auth token"
+msgstr "Token / Auth token"
+
+msgid "saved — leave empty to keep it"
+msgstr "salvato — lascia vuoto per mantenerlo"
+
+msgid "SMSAPI: Panel → API settings → OAuth tokens (with the right to send SMS). Twilio: Console → Account info."
+msgstr "SMSAPI: Panel → Impostazioni API → Token OAuth (con il permesso di inviare SMS). Twilio: Console → Account info."
+
+msgid "Sender"
+msgstr "Mittente"
+
+msgid "SMSAPI: a sender name approved in your panel (empty = their default). Twilio: your Twilio phone number, e.g. +15551234567."
+msgstr "SMSAPI: un nome mittente approvato nel tuo pannello (vuoto = predefinito). Twilio: il tuo numero Twilio, es. +15551234567."
+
+msgid "At most SMS per day"
+msgstr "Al massimo SMS al giorno"
+
+msgid "A safety limit: a mistake can never send more than this in one day."
+msgstr "Un limite di sicurezza: un errore non può mai inviarne di più in un giorno."
+
+msgid "Test SMS to"
+msgstr "SMS di prova a"
+
+msgid "Save and send a test SMS"
+msgstr "Salva e invia un SMS di prova"
+
+msgid "SMS from the site is on"
+msgstr "Gli SMS dal sito sono attivi"
+
+msgid "Last SMS"
+msgstr "Ultimi SMS"
+
+msgid "sent"
+msgstr "inviato"
+
+msgid "Test SMS from %s. SMS from the site works."
+msgstr "SMS di prova da %s. Gli SMS dal sito funzionano."
+
+msgid "Write the text first."
+msgstr "Scrivi prima il testo."
+
+msgid "Send SMS from the site"
+msgstr "Invia SMS dal sito"
+
+msgid "SMS sent."
+msgstr "SMS inviato."
+
+msgid "Remind me to write"
+msgstr "Ricordami di scrivere"
+
+msgid "In 1 hour"
+msgstr "Tra 1 ora"
+
+msgid "This evening 18:00"
+msgstr "Stasera 18:00"
+
+msgid "Tomorrow 9:00"
+msgstr "Domani 9:00"
+
+msgid "Day before, 18:00"
+msgstr "Il giorno prima, 18:00"
+
+msgid "Own time"
+msgstr "Altro orario"
+
+msgid "Remind"
+msgstr "Ricorda"
+
+msgid "Choose a time in the future."
+msgstr "Scegli un orario nel futuro."
+
+msgid "Reminders waiting"
+msgstr "Promemoria in attesa"
+
+msgid "I will remind you: %1$s"
+msgstr "Te lo ricorderò: %1$s"
+
+msgid "Reminders"
+msgstr "Promemoria"
+
+msgid "Write"
+msgstr "Scrivi"
+
+msgid "Send by"
+msgstr "Invia con"
+
+msgid "e-mail and SMS"
+msgstr "e-mail e SMS"
+
+msgid "Evening reminder: tomorrow's customers without a message"
+msgstr "Promemoria serale: clienti di domani senza messaggio"
+
+msgid "Evening reminder at"
+msgstr "Promemoria serale alle"
+
+msgid "SMS, automatic"
+msgstr "SMS, automatico"
+
+msgid "Too many reminders waiting. Remove some first."
+msgstr "Troppi promemoria in attesa. Eliminane prima alcuni."
+
+msgid "reminder"
+msgstr "promemoria"
+
+msgid "Reminder: write to the customer"
+msgstr "Promemoria: scrivi al cliente"
+
+msgid "Tomorrow: %1$s orders, %2$s without a message yet. Tap to write to the customers."
+msgstr "Domani: ordini %1$s, senza messaggio %2$s. Tocca per scrivere ai clienti."
+
+msgid "Write to tomorrow's customers"
+msgstr "Scrivi ai clienti di domani"
+
+msgid "In %1$s h"
+msgstr "Tra %1$s h"
+
+msgid "Today %1$s"
+msgstr "Oggi %1$s"
+
+msgid "Tomorrow %1$s"
+msgstr "Domani %1$s"
+
+msgid "%1$s d. before the delivery, %2$s"
+msgstr "%1$s g prima della consegna, %2$s"
+
+msgid "%1$s h before the delivery"
+msgstr "%1$s h prima della consegna"
+
+msgid "Set up buttons"
+msgstr "Imposta i pulsanti"
+
+msgid "New button"
+msgstr "Nuovo pulsante"
+
+msgid "Hours before the delivery time"
+msgstr "Ore prima dell’orario di consegna"
+
+msgid "Days before the delivery, at a time"
+msgstr "Giorni prima della consegna, a un orario"
+
+msgid "In a few hours from now"
+msgstr "Tra qualche ora"
+
+msgid "Today at a time"
+msgstr "Oggi a un orario"
+
+msgid "Tomorrow at a time"
+msgstr "Domani a un orario"
+
+msgid "How many"
+msgstr "Quante"
+
+msgid "Add button"
+msgstr "Aggiungi pulsante"
+
+msgid "Back to the standard buttons"
+msgstr "Torna ai pulsanti standard"
+
+msgid "Automatically, hours before the delivery time"
+msgstr "Automaticamente, ore prima dell’orario di consegna"
+
+msgid "Hours before"
+msgstr "Ore prima"
+
+msgid "%1$s h before the delivery time"
+msgstr "%1$s h prima dell’orario di consegna"
+
+msgid "Automatic messages go by e-mail or by SMS from the site. WhatsApp and Instagram you send with one tap from the order."
+msgstr "I messaggi automatici partono via e-mail o via SMS dal sito. WhatsApp e Instagram li invii con un tocco dall’ordine."
+

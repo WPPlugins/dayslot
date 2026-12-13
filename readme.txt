@@ -2,10 +2,10 @@
 Contributors: creonix
 Tags: delivery date, delivery time, time slots, local pickup, pickup date
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.4.1
+Stable tag: 1.5.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,8 @@ It is made for shops that deliver on a chosen day and at a chosen time: florists
 At checkout the customer goes through three short steps — **how** (delivery or pickup), **which day**, **what time** — on a calendar made for phones. Busy days and full time slots can't be picked, the price of each option is shown before choosing, and the delivery price lands in the WooCommerce total as a normal shipping cost. You see every order on a delivery calendar and move it with drag & drop.
 
 Right after activation a short setup wizard (about 5 minutes) asks for your days, times, prices and pickup address — and your checkout is ready.
+
+Dayslot is made by a small balloon and party shop in Kraków for its own deliveries, so every feature comes from real orders, real couriers and real busy Saturdays.
 
 = Delivery days and time slots =
 
@@ -97,7 +99,9 @@ Dayslot is fully usable for free. If you need more, Dayslot Pro adds (14-day fre
 * Google Calendar sync in real time, your own calendar entries (orders by phone or social media) and calendar import
 * Orders completed by themselves after delivery, a "your order is ready" e-mail and a review request
 * The whole checkout and My Account styled to match, custom CSS and an availability calendar widget
-* A phone app for you and your team (an icon on the home screen, no login): the orders of every day, week or month with products and pictures, call or navigate (Apple Maps, Google Maps, Waze), and your own messages sent by SMS or WhatsApp from your phone or by e-mail — also automatically
+* A phone app for you and your team (an icon on the home screen, no login): the orders of every day, week or month with products and pictures, call or navigate (Apple Maps, Google Maps, Waze), and your own messages by SMS, WhatsApp, Instagram or e-mail
+* SMS reminders to customers sent by the site itself through your own SMSAPI or Twilio account — by hand or automatically, days or hours before the delivery ("The courier will be with you in 2 hours")
+* "Remind me to write" on every order (1 hour before the delivery, the day before, your own buttons) and an evening reminder about tomorrow's customers who got no message yet
 * New orders in the phone app: products, delivery price counted from the address, day and time, customer, notes, payment link
 * Manage the shop from the phone app: move an order to a free date and time, change its status, add notes, close a day or a few hours ("No more orders for today"), see how full each day is, search by name, phone or number
 * Roles for the phone app: owner, manager, courier (no prices), every right separately, an optional PIN and a history of changes
@@ -189,6 +193,10 @@ Yes: a limit per time window and per day. Full slots are greyed out, hidden or r
 
 Yes. The delivery date, time, method and address are saved as plain custom fields on the order, so the WooCommerce app shows them ("View custom fields"). Dayslot Pro also has its own phone app for managing deliveries.
 
+= Can I send SMS or e-mail reminders to customers before the delivery? =
+
+The free version sends the order e-mails with the delivery date and time. Dayslot Pro adds your own messages that go out automatically by e-mail or by SMS (through your own SMSAPI or Twilio account) a number of days or hours before the delivery, right after the order or after the delivery.
+
 = Can customers change the date later? =
 
 You can change it on any order in the admin or by dragging it in the calendar, with an e-mail to the customer. Letting customers change the date themselves in My Account is part of Dayslot Pro.
@@ -207,6 +215,16 @@ You can change it on any order in the admin or by dragging it in the calendar, w
 10. The order e-mail to the customer with the delivery date and time.
 
 == Changelog ==
+
+= 1.5.1 =
+* Pro: Phone app — message templates can go out automatically a number of hours before the delivery time (e.g. "The courier will be with you in 2 hours"), on time to the minute.
+* Pro: Phone app — reminder buttons "1 h before the delivery" and "1 day before the delivery"; each phone can set up its own buttons (hours or days before the delivery, in a few hours, today or tomorrow at a time).
+* Pro: Delivery zones — addresses written with "ul." ("ul. Mokra 3K, Bibice") are now found by the OpenStreetMap backup; "al.", "pl." and "os." are read as Aleja, Plac and Osiedle.
+
+= 1.5.0 =
+* Pro: Phone app — SMS sent by the site itself through your own SMSAPI or Twilio account: the button "Send SMS from the site" in the message box, and message templates that go out automatically by e-mail, SMS or both. Daily limit, test SMS and the last SMS on the Phone app page.
+* Pro: Phone app — "Remind me to write" on every order (in 1 hour, this evening, tomorrow, the day before the delivery or your own time): a notification on the phone and a card on top of the Orders tab that opens the message box.
+* Pro: Phone app — evening reminder (hour of your choice): tomorrow's orders that got no message yet.
 
 = 1.4.1 =
 * Pro: Phone app — "Mark as paid" for shops where customers pay directly (cash, transfer): unpaid orders get a badge, one tap marks them paid (with Undo); orders paid on delivery or by transfer count as unpaid until marked or completed.

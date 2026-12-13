@@ -4812,3 +4812,216 @@ msgstr "Označeno jako zaplaceno v aplikaci (%s)."
 msgid "Marked as not paid in the phone app by %s."
 msgstr "Označeno jako nezaplaceno v aplikaci (%s)."
 
+msgid "SMS from the site is not set up. Delivery calendar → Phone app → SMS from the site."
+msgstr "SMS z webu nejsou nastavené. Kalendář doručení → Aplikace do telefonu → SMS z webu."
+
+msgid "No phone number or no text."
+msgstr "Chybí telefonní číslo nebo text."
+
+msgid "The limit of SMS for today is reached. You can raise it on the Phone app page."
+msgstr "Dnešní limit SMS je vyčerpaný. Můžete ho zvýšit na stránce Aplikace do telefonu."
+
+msgid "The SMS was not sent: %s"
+msgstr "SMS se neodeslala: %s"
+
+msgid "This order has no phone number."
+msgstr "Tato objednávka nemá telefonní číslo."
+
+msgid "SMS from the site"
+msgstr "SMS z webu"
+
+msgid "With an account at an SMS service the site sends SMS by itself: the button \"SMS from the site\" in the app, and message templates set to go out automatically by SMS. Without it the app opens the messages on your phone and you tap Send."
+msgstr "S účtem u SMS služby posílá web SMS sám: tlačítko „Poslat SMS z webu“ v aplikaci a šablony zpráv, které odcházejí automaticky jako SMS. Bez toho aplikace otevře zprávy ve vašem telefonu a vy klepnete na Odeslat."
+
+msgid "Test SMS sent."
+msgstr "Testovací SMS odeslána."
+
+msgid "The test SMS was not sent."
+msgstr "Testovací SMS se neodeslala."
+
+msgid "SMS service"
+msgstr "SMS služba"
+
+msgid "None — SMS from my phone only"
+msgstr "Žádná — SMS jen z mého telefonu"
+
+msgid "SMSAPI.pl for Poland, SMSAPI.com or Twilio for other countries. The SMS are paid to the service from your own account."
+msgstr "SMSAPI.pl pro Polsko, SMSAPI.com nebo Twilio pro jiné země. SMS platíte službě z vlastního účtu."
+
+msgid "Twilio Account SID"
+msgstr "Twilio Account SID"
+
+msgid "Only for Twilio."
+msgstr "Jen pro Twilio."
+
+msgid "Token / Auth token"
+msgstr "Token / Auth token"
+
+msgid "saved — leave empty to keep it"
+msgstr "uloženo — nechte prázdné, aby zůstal"
+
+msgid "SMSAPI: Panel → API settings → OAuth tokens (with the right to send SMS). Twilio: Console → Account info."
+msgstr "SMSAPI: Panel → Nastavení API → Tokeny OAuth (s právem posílat SMS). Twilio: Console → Account info."
+
+msgid "Sender"
+msgstr "Odesílatel"
+
+msgid "SMSAPI: a sender name approved in your panel (empty = their default). Twilio: your Twilio phone number, e.g. +15551234567."
+msgstr "SMSAPI: jméno odesílatele schválené ve vašem panelu (prázdné = výchozí). Twilio: vaše číslo Twilio, např. +15551234567."
+
+msgid "At most SMS per day"
+msgstr "Nejvýše SMS za den"
+
+msgid "A safety limit: a mistake can never send more than this in one day."
+msgstr "Bezpečnostní limit: chyba nikdy nepošle víc než tolik za jeden den."
+
+msgid "Test SMS to"
+msgstr "Testovací SMS na"
+
+msgid "Save and send a test SMS"
+msgstr "Uložit a poslat testovací SMS"
+
+msgid "SMS from the site is on"
+msgstr "SMS z webu jsou zapnuté"
+
+msgid "Last SMS"
+msgstr "Poslední SMS"
+
+msgid "sent"
+msgstr "odesláno"
+
+msgid "Test SMS from %s. SMS from the site works."
+msgstr "Testovací SMS od %s. SMS z webu fungují."
+
+msgid "Write the text first."
+msgstr "Nejdřív napište text."
+
+msgid "Send SMS from the site"
+msgstr "Poslat SMS z webu"
+
+msgid "SMS sent."
+msgstr "SMS odeslána."
+
+msgid "Remind me to write"
+msgstr "Připomenout, ať napíšu"
+
+msgid "In 1 hour"
+msgstr "Za 1 hodinu"
+
+msgid "This evening 18:00"
+msgstr "Dnes večer 18:00"
+
+msgid "Tomorrow 9:00"
+msgstr "Zítra 9:00"
+
+msgid "Day before, 18:00"
+msgstr "Den předem, 18:00"
+
+msgid "Own time"
+msgstr "Vlastní čas"
+
+msgid "Remind"
+msgstr "Připomenout"
+
+msgid "Choose a time in the future."
+msgstr "Vyberte čas v budoucnu."
+
+msgid "Reminders waiting"
+msgstr "Čekající připomenutí"
+
+msgid "I will remind you: %1$s"
+msgstr "Připomenu vám: %1$s"
+
+msgid "Reminders"
+msgstr "Připomenutí"
+
+msgid "Write"
+msgstr "Napsat"
+
+msgid "Send by"
+msgstr "Poslat přes"
+
+msgid "e-mail and SMS"
+msgstr "e-mail a SMS"
+
+msgid "Evening reminder: tomorrow's customers without a message"
+msgstr "Večerní připomenutí: zítřejší zákazníci bez zprávy"
+
+msgid "Evening reminder at"
+msgstr "Večerní připomenutí v"
+
+msgid "SMS, automatic"
+msgstr "SMS, automaticky"
+
+msgid "Too many reminders waiting. Remove some first."
+msgstr "Příliš mnoho čekajících připomenutí. Nejdřív některá odstraňte."
+
+msgid "reminder"
+msgstr "připomenutí"
+
+msgid "Reminder: write to the customer"
+msgstr "Připomenutí: napište zákazníkovi"
+
+msgid "Tomorrow: %1$s orders, %2$s without a message yet. Tap to write to the customers."
+msgstr "Zítra: objednávky %1$s, bez zprávy %2$s. Klepněte a napište zákazníkům."
+
+msgid "Write to tomorrow's customers"
+msgstr "Napište zítřejším zákazníkům"
+
+msgid "In %1$s h"
+msgstr "Za %1$s h"
+
+msgid "Today %1$s"
+msgstr "Dnes %1$s"
+
+msgid "Tomorrow %1$s"
+msgstr "Zítra %1$s"
+
+msgid "%1$s d. before the delivery, %2$s"
+msgstr "%1$s d. před doručením, %2$s"
+
+msgid "%1$s h before the delivery"
+msgstr "%1$s h před doručením"
+
+msgid "Set up buttons"
+msgstr "Nastavit tlačítka"
+
+msgid "New button"
+msgstr "Nové tlačítko"
+
+msgid "Hours before the delivery time"
+msgstr "Hodiny před časem doručení"
+
+msgid "Days before the delivery, at a time"
+msgstr "Dny před doručením, v daný čas"
+
+msgid "In a few hours from now"
+msgstr "Za pár hodin od teď"
+
+msgid "Today at a time"
+msgstr "Dnes v daný čas"
+
+msgid "Tomorrow at a time"
+msgstr "Zítra v daný čas"
+
+msgid "How many"
+msgstr "Kolik"
+
+msgid "Add button"
+msgstr "Přidat tlačítko"
+
+msgid "Back to the standard buttons"
+msgstr "Zpět ke standardním tlačítkům"
+
+msgid "Automatically, hours before the delivery time"
+msgstr "Automaticky, hodiny před časem doručení"
+
+msgid "Hours before"
+msgstr "Hodin předem"
+
+msgid "%1$s h before the delivery time"
+msgstr "%1$s h před časem doručení"
+
+msgid "Automatic messages go by e-mail or by SMS from the site. WhatsApp and Instagram you send with one tap from the order."
+msgstr "Automatické zprávy odcházejí e-mailem nebo jako SMS z webu. WhatsApp a Instagram posíláte jedním klepnutím z objednávky."
+

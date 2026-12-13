@@ -4812,3 +4812,216 @@ msgstr "Отмечено как оплаченный в приложении (%s
 msgid "Marked as not paid in the phone app by %s."
 msgstr "Отмечено как неоплаченный в приложении (%s)."
 
+msgid "SMS from the site is not set up. Delivery calendar → Phone app → SMS from the site."
+msgstr "SMS с сайта не настроены. Календарь доставок → Приложение для телефона → SMS с сайта."
+
+msgid "No phone number or no text."
+msgstr "Нет номера телефона или текста."
+
+msgid "The limit of SMS for today is reached. You can raise it on the Phone app page."
+msgstr "Лимит SMS на сегодня исчерпан. Его можно увеличить на странице «Приложение для телефона»."
+
+msgid "The SMS was not sent: %s"
+msgstr "SMS не отправлено: %s"
+
+msgid "This order has no phone number."
+msgstr "У этого заказа нет номера телефона."
+
+msgid "SMS from the site"
+msgstr "SMS с сайта"
+
+msgid "With an account at an SMS service the site sends SMS by itself: the button \"SMS from the site\" in the app, and message templates set to go out automatically by SMS. Without it the app opens the messages on your phone and you tap Send."
+msgstr "С аккаунтом в SMS-сервисе сайт сам отправляет SMS: кнопка «Отправить SMS с сайта» в приложении и шаблоны сообщений, которые уходят автоматически по SMS. Без этого приложение открывает сообщения на вашем телефоне, а вы нажимаете «Отправить»."
+
+msgid "Test SMS sent."
+msgstr "Тестовое SMS отправлено."
+
+msgid "The test SMS was not sent."
+msgstr "Тестовое SMS не отправлено."
+
+msgid "SMS service"
+msgstr "SMS-сервис"
+
+msgid "None — SMS from my phone only"
+msgstr "Нет — SMS только с моего телефона"
+
+msgid "SMSAPI.pl for Poland, SMSAPI.com or Twilio for other countries. The SMS are paid to the service from your own account."
+msgstr "SMSAPI.pl для Польши, SMSAPI.com или Twilio для других стран. За SMS вы платите сервису со своего аккаунта."
+
+msgid "Twilio Account SID"
+msgstr "Twilio Account SID"
+
+msgid "Only for Twilio."
+msgstr "Только для Twilio."
+
+msgid "Token / Auth token"
+msgstr "Token / Auth token"
+
+msgid "saved — leave empty to keep it"
+msgstr "сохранён — оставьте пустым, чтобы не менять"
+
+msgid "SMSAPI: Panel → API settings → OAuth tokens (with the right to send SMS). Twilio: Console → Account info."
+msgstr "SMSAPI: Panel → Настройки API → Токены OAuth (с правом отправлять SMS). Twilio: Console → Account info."
+
+msgid "Sender"
+msgstr "Отправитель"
+
+msgid "SMSAPI: a sender name approved in your panel (empty = their default). Twilio: your Twilio phone number, e.g. +15551234567."
+msgstr "SMSAPI: имя отправителя, одобренное в вашей панели (пусто = стандартное). Twilio: ваш номер Twilio, напр. +15551234567."
+
+msgid "At most SMS per day"
+msgstr "Не больше SMS в день"
+
+msgid "A safety limit: a mistake can never send more than this in one day."
+msgstr "Защитный лимит: ошибка никогда не отправит больше за один день."
+
+msgid "Test SMS to"
+msgstr "Тестовое SMS на номер"
+
+msgid "Save and send a test SMS"
+msgstr "Сохранить и отправить тестовое SMS"
+
+msgid "SMS from the site is on"
+msgstr "SMS с сайта включены"
+
+msgid "Last SMS"
+msgstr "Последние SMS"
+
+msgid "sent"
+msgstr "отправлено"
+
+msgid "Test SMS from %s. SMS from the site works."
+msgstr "Тестовое SMS от %s. SMS с сайта работают."
+
+msgid "Write the text first."
+msgstr "Сначала напишите текст."
+
+msgid "Send SMS from the site"
+msgstr "Отправить SMS с сайта"
+
+msgid "SMS sent."
+msgstr "SMS отправлено."
+
+msgid "Remind me to write"
+msgstr "Напомнить написать"
+
+msgid "In 1 hour"
+msgstr "Через 1 час"
+
+msgid "This evening 18:00"
+msgstr "Сегодня вечером 18:00"
+
+msgid "Tomorrow 9:00"
+msgstr "Завтра 9:00"
+
+msgid "Day before, 18:00"
+msgstr "Накануне, 18:00"
+
+msgid "Own time"
+msgstr "Своё время"
+
+msgid "Remind"
+msgstr "Напомнить"
+
+msgid "Choose a time in the future."
+msgstr "Выберите время в будущем."
+
+msgid "Reminders waiting"
+msgstr "Ожидающие напоминания"
+
+msgid "I will remind you: %1$s"
+msgstr "Напомню: %1$s"
+
+msgid "Reminders"
+msgstr "Напоминания"
+
+msgid "Write"
+msgstr "Написать"
+
+msgid "Send by"
+msgstr "Отправлять через"
+
+msgid "e-mail and SMS"
+msgstr "e-mail и SMS"
+
+msgid "Evening reminder: tomorrow's customers without a message"
+msgstr "Вечернее напоминание: завтрашние клиенты без сообщения"
+
+msgid "Evening reminder at"
+msgstr "Вечернее напоминание в"
+
+msgid "SMS, automatic"
+msgstr "SMS, автоматически"
+
+msgid "Too many reminders waiting. Remove some first."
+msgstr "Слишком много ожидающих напоминаний. Сначала удалите несколько."
+
+msgid "reminder"
+msgstr "напоминание"
+
+msgid "Reminder: write to the customer"
+msgstr "Напоминание: напишите клиенту"
+
+msgid "Tomorrow: %1$s orders, %2$s without a message yet. Tap to write to the customers."
+msgstr "Завтра: заказов – %1$s, без сообщения – %2$s. Нажмите, чтобы написать клиентам."
+
+msgid "Write to tomorrow's customers"
+msgstr "Напишите завтрашним клиентам"
+
+msgid "In %1$s h"
+msgstr "Через %1$s ч"
+
+msgid "Today %1$s"
+msgstr "Сегодня %1$s"
+
+msgid "Tomorrow %1$s"
+msgstr "Завтра %1$s"
+
+msgid "%1$s d. before the delivery, %2$s"
+msgstr "За %1$s дн. до доставки, %2$s"
+
+msgid "%1$s h before the delivery"
+msgstr "За %1$s ч до доставки"
+
+msgid "Set up buttons"
+msgstr "Настроить кнопки"
+
+msgid "New button"
+msgstr "Новая кнопка"
+
+msgid "Hours before the delivery time"
+msgstr "Часы до времени доставки"
+
+msgid "Days before the delivery, at a time"
+msgstr "Дни до доставки, в определённое время"
+
+msgid "In a few hours from now"
+msgstr "Через несколько часов от сейчас"
+
+msgid "Today at a time"
+msgstr "Сегодня в определённое время"
+
+msgid "Tomorrow at a time"
+msgstr "Завтра в определённое время"
+
+msgid "How many"
+msgstr "Сколько"
+
+msgid "Add button"
+msgstr "Добавить кнопку"
+
+msgid "Back to the standard buttons"
+msgstr "Вернуть стандартные кнопки"
+
+msgid "Automatically, hours before the delivery time"
+msgstr "Автоматически, за несколько часов до времени доставки"
+
+msgid "Hours before"
+msgstr "Часов до"
+
+msgid "%1$s h before the delivery time"
+msgstr "За %1$s ч до времени доставки"
+
+msgid "Automatic messages go by e-mail or by SMS from the site. WhatsApp and Instagram you send with one tap from the order."
+msgstr "Автоматические сообщения уходят по e-mail или по SMS с сайта. WhatsApp и Instagram вы отправляете одним касанием из заказа."
+
